@@ -16,106 +16,1678 @@
 <script src="config.js"></script>
 <script>
 const P = {
-en: {title: "Privacy Policy", date: "Effective November 16, 2026", s: [
- ["Summary", "Simple Chess is made for children. It has no ads, no accounts, no analytics and no tracking. We do not collect names, email addresses, locations, photos, contacts or any other personal information."],
- ["What stays on the device", "Lesson stars, trophies, saved games and settings (sound, vibration, language) are stored only on your device. They are never sent to us. Deleting the app deletes this data, and you can also clear it in Settings with “Reset progress”."],
- ["Purchases", "The optional Full Version is a one-time In-App Purchase handled by Apple. We never see your payment details. To check whether the Full Version was bought, the app uses RevenueCat, a purchase service. RevenueCat receives a random, anonymous app ID and the purchase record from Apple. This is not linked to your identity and is used only to unlock the Full Version and to restore it. RevenueCat’s privacy policy: https://www.revenuecat.com/privacy"],
- ["Children’s privacy", "The app is designed for children and follows the Children’s Online Privacy Protection Act (COPPA) and the GDPR rules for children. We do not knowingly collect personal information from children. Purchases and links that leave the app are behind a parental gate that asks an adult to solve a math question."],
- ["Third parties", "There is no third-party advertising, analytics or social media in the app. Apart from the purchase check described above, the app does not connect to the internet."],
- ["Your rights", "Because we do not hold personal information about you or your child, there is nothing for us to access, correct or delete. If you have a question, contact us and we will reply."],
- ["Changes", "If this policy changes, we will update this page and the date above."],
- ["Contact", "Questions about privacy: {EMAIL}"]
-]},
-tr: {title: "Gizlilik Politikası", date: "Yürürlük tarihi: 16 Kasım 2026", s: [
- ["Özet", "Basit Satranç çocuklar için yapılmıştır. Reklam, hesap, analiz aracı ve takip yoktur. Ad, e-posta, konum, fotoğraf, rehber veya başka hiçbir kişisel bilgi toplamayız."],
- ["Cihazda kalanlar", "Ders yıldızları, kupalar, kayıtlı oyunlar ve ayarlar (ses, titreşim, dil) yalnızca cihazınızda saklanır ve bize asla gönderilmez. Uygulamayı silmek bu verileri siler; Ayarlar’daki “İlerlemeyi sıfırla” ile de temizleyebilirsiniz."],
- ["Satın alımlar", "İsteğe bağlı Tam Sürüm, Apple tarafından işlenen tek seferlik bir uygulama içi satın alımdır. Ödeme bilgilerinizi hiçbir zaman görmeyiz. Tam Sürüm’ün satın alınıp alınmadığını kontrol etmek için uygulama RevenueCat adlı satın alma hizmetini kullanır. RevenueCat rastgele ve anonim bir uygulama kimliği ile Apple’dan gelen satın alma kaydını alır. Bu bilgi kimliğinizle ilişkilendirilmez ve yalnızca Tam Sürüm’ü açmak ve geri yüklemek için kullanılır. RevenueCat gizlilik politikası: https://www.revenuecat.com/privacy"],
- ["Çocukların gizliliği", "Uygulama çocuklar için tasarlanmıştır ve COPPA (ABD Çocukların Çevrimiçi Gizliliğini Koruma Yasası) ile çocuklara yönelik GDPR kurallarına uyar. Çocuklardan bilerek kişisel bilgi toplamayız. Satın alımlar ve uygulama dışına çıkan bağlantılar, bir yetişkinin matematik sorusu çözmesini isteyen ebeveyn kapısının arkasındadır."],
- ["Üçüncü taraflar", "Uygulamada üçüncü taraf reklam, analiz veya sosyal medya yoktur. Yukarıdaki satın alma kontrolü dışında uygulama internete bağlanmaz."],
- ["Haklarınız", "Sizin veya çocuğunuz hakkında kişisel bilgi tutmadığımız için erişilecek, düzeltilecek veya silinecek bir veri yoktur. Sorularınız için bize yazabilirsiniz."],
- ["Değişiklikler", "Bu politika değişirse bu sayfayı ve yukarıdaki tarihi güncelleriz."],
- ["İletişim", "Gizlilikle ilgili sorular: {EMAIL}"]
-]},
-de: {title: "Datenschutzerklärung", date: "Gültig ab 16. November 2026", s: [
- ["Kurzfassung", "Einfach Schach ist für Kinder gemacht. Es gibt keine Werbung, keine Konten, keine Analyse und kein Tracking. Wir erheben keine Namen, E-Mail-Adressen, Standorte, Fotos, Kontakte oder andere personenbezogene Daten."],
- ["Was auf dem Gerät bleibt", "Sterne, Pokale, gespeicherte Spiele und Einstellungen (Ton, Vibration, Sprache) werden nur auf Ihrem Gerät gespeichert und nie an uns gesendet. Beim Löschen der App werden sie entfernt. Sie können sie auch in den Einstellungen mit „Fortschritt zurücksetzen“ löschen."],
- ["Käufe", "Die optionale Vollversion ist ein einmaliger In-App-Kauf, den Apple abwickelt. Ihre Zahlungsdaten sehen wir nie. Um zu prüfen, ob die Vollversion gekauft wurde, nutzt die App den Kaufdienst RevenueCat. RevenueCat erhält eine zufällige, anonyme App-ID und den Kaufbeleg von Apple. Diese Daten sind nicht mit Ihrer Identität verknüpft und dienen nur dazu, die Vollversion freizuschalten und wiederherzustellen. Datenschutz bei RevenueCat: https://www.revenuecat.com/privacy"],
- ["Datenschutz für Kinder", "Die App ist für Kinder gestaltet und beachtet COPPA sowie die DSGVO-Regeln für Kinder. Wir erheben wissentlich keine personenbezogenen Daten von Kindern. Käufe und Links, die die App verlassen, liegen hinter einer Elternsperre mit einer Rechenaufgabe."],
- ["Dritte", "Die App enthält keine Werbung, Analyse oder sozialen Netzwerke von Dritten. Abgesehen von der oben beschriebenen Kaufprüfung verbindet sich die App nicht mit dem Internet."],
- ["Ihre Rechte", "Da wir keine personenbezogenen Daten über Sie oder Ihr Kind speichern, gibt es nichts, was wir auskunften, berichtigen oder löschen könnten. Bei Fragen schreiben Sie uns gern."],
- ["Änderungen", "Wenn sich diese Erklärung ändert, aktualisieren wir diese Seite und das Datum oben."],
- ["Kontakt", "Fragen zum Datenschutz: {EMAIL}"]
-]},
-fr: {title: "Politique de confidentialité", date: "En vigueur le 16 novembre 2026", s: [
- ["En bref", "Échecs Faciles est conçu pour les enfants. Pas de publicité, pas de compte, pas d’analyse, pas de suivi. Nous ne collectons ni nom, ni e-mail, ni position, ni photo, ni contact, ni aucune autre donnée personnelle."],
- ["Ce qui reste sur l’appareil", "Les étoiles, trophées, parties enregistrées et réglages (son, vibrations, langue) sont stockés uniquement sur votre appareil et ne nous sont jamais envoyés. Supprimer l’app les efface ; vous pouvez aussi utiliser « Effacer la progression » dans les Réglages."],
- ["Achats", "La version complète facultative est un achat intégré unique géré par Apple. Nous ne voyons jamais vos données de paiement. Pour vérifier si la version complète a été achetée, l’app utilise RevenueCat, un service d’achats. RevenueCat reçoit un identifiant d’app aléatoire et anonyme ainsi que le reçu d’achat d’Apple. Ces données ne sont pas liées à votre identité et servent uniquement à débloquer et restaurer la version complète. Confidentialité de RevenueCat : https://www.revenuecat.com/privacy"],
- ["Confidentialité des enfants", "L’app est conçue pour les enfants et respecte la loi COPPA et les règles du RGPD pour les enfants. Nous ne collectons pas sciemment de données personnelles d’enfants. Les achats et les liens externes sont protégés par un contrôle parental qui demande à un adulte de résoudre un calcul."],
- ["Tiers", "L’app ne contient ni publicité, ni outil d’analyse, ni réseau social tiers. En dehors de la vérification d’achat décrite ci-dessus, l’app ne se connecte pas à Internet."],
- ["Vos droits", "Comme nous ne détenons aucune donnée personnelle sur vous ou votre enfant, il n’y a rien à consulter, corriger ou supprimer. Pour toute question, écrivez-nous."],
- ["Modifications", "Si cette politique change, nous mettrons à jour cette page et la date ci-dessus."],
- ["Contact", "Questions sur la confidentialité : {EMAIL}"]
-]},
-es: {title: "Política de privacidad", date: "Vigente desde el 16 de noviembre de 2026", s: [
- ["Resumen", "Ajedrez Fácil está hecho para niños. No tiene anuncios, cuentas, analíticas ni rastreo. No recopilamos nombres, correos, ubicación, fotos, contactos ni ningún otro dato personal."],
- ["Lo que se queda en el dispositivo", "Las estrellas, trofeos, partidas guardadas y ajustes (sonido, vibración, idioma) se guardan solo en tu dispositivo y nunca se nos envían. Al borrar la app se eliminan; también puedes usar «Borrar progreso» en Ajustes."],
- ["Compras", "La versión completa opcional es una compra única dentro de la app gestionada por Apple. Nunca vemos tus datos de pago. Para comprobar si se compró la versión completa, la app usa RevenueCat, un servicio de compras. RevenueCat recibe un identificador de app aleatorio y anónimo y el recibo de compra de Apple. No se vincula a tu identidad y solo sirve para desbloquear y restaurar la versión completa. Privacidad de RevenueCat: https://www.revenuecat.com/privacy"],
- ["Privacidad infantil", "La app está diseñada para niños y cumple la ley COPPA y las normas del RGPD para menores. No recopilamos a sabiendas datos personales de niños. Las compras y los enlaces externos están detrás de un control parental que pide a un adulto resolver una operación."],
- ["Terceros", "La app no incluye publicidad, analíticas ni redes sociales de terceros. Aparte de la comprobación de compra descrita arriba, la app no se conecta a Internet."],
- ["Tus derechos", "Como no guardamos datos personales tuyos ni de tu hijo, no hay nada que consultar, corregir o borrar. Si tienes preguntas, escríbenos."],
- ["Cambios", "Si esta política cambia, actualizaremos esta página y la fecha de arriba."],
- ["Contacto", "Preguntas sobre privacidad: {EMAIL}"]
-]},
-it: {title: "Informativa sulla privacy", date: "In vigore dal 16 novembre 2026", s: [
- ["In breve", "Scacchi Facili è fatto per i bambini. Niente pubblicità, account, analisi o tracciamento. Non raccogliamo nomi, email, posizione, foto, contatti o altri dati personali."],
- ["Cosa resta sul dispositivo", "Stelle, trofei, partite salvate e impostazioni (suono, vibrazione, lingua) restano solo sul tuo dispositivo e non ci vengono mai inviati. Eliminando l’app vengono cancellati; puoi anche usare «Azzera i progressi» nelle Impostazioni."],
- ["Acquisti", "La versione completa facoltativa è un acquisto in-app unico gestito da Apple. Non vediamo mai i tuoi dati di pagamento. Per verificare l’acquisto, l’app usa RevenueCat, un servizio per gli acquisti. RevenueCat riceve un ID app casuale e anonimo e la ricevuta d’acquisto di Apple. Questi dati non sono collegati alla tua identità e servono solo a sbloccare e ripristinare la versione completa. Privacy di RevenueCat: https://www.revenuecat.com/privacy"],
- ["Privacy dei bambini", "L’app è pensata per i bambini e rispetta la legge COPPA e le regole del GDPR per i minori. Non raccogliamo consapevolmente dati personali di bambini. Acquisti e link esterni sono protetti da un controllo per i genitori che chiede a un adulto di risolvere un calcolo."],
- ["Terze parti", "L’app non contiene pubblicità, strumenti di analisi o social network di terze parti. A parte la verifica dell’acquisto descritta sopra, l’app non si collega a Internet."],
- ["I tuoi diritti", "Poiché non conserviamo dati personali su di te o su tuo figlio, non c’è nulla da consultare, correggere o cancellare. Per domande, scrivici."],
- ["Modifiche", "Se questa informativa cambia, aggiorneremo questa pagina e la data qui sopra."],
- ["Contatti", "Domande sulla privacy: {EMAIL}"]
-]},
-"pt-BR": {title: "Política de Privacidade", date: "Em vigor desde 16 de novembro de 2026", s: [
- ["Resumo", "Xadrez Fácil é feito para crianças. Não tem anúncios, contas, análises nem rastreamento. Não coletamos nomes, e-mails, localização, fotos, contatos nem qualquer outro dado pessoal."],
- ["O que fica no aparelho", "Estrelas, troféus, partidas salvas e ajustes (som, vibração, idioma) ficam só no seu aparelho e nunca são enviados para nós. Apagar o app apaga esses dados; você também pode usar “Zerar progresso” nos Ajustes."],
- ["Compras", "A versão completa opcional é uma compra única dentro do app processada pela Apple. Nunca vemos seus dados de pagamento. Para verificar se a versão completa foi comprada, o app usa o RevenueCat, um serviço de compras. O RevenueCat recebe um identificador de app aleatório e anônimo e o recibo de compra da Apple. Isso não é vinculado à sua identidade e serve apenas para liberar e restaurar a versão completa. Privacidade do RevenueCat: https://www.revenuecat.com/privacy"],
- ["Privacidade das crianças", "O app foi feito para crianças e segue a lei COPPA, a LGPD e as regras do GDPR para menores. Não coletamos intencionalmente dados pessoais de crianças. Compras e links externos ficam atrás de um controle dos pais que pede a um adulto para resolver uma conta."],
- ["Terceiros", "O app não tem publicidade, análises nem redes sociais de terceiros. Além da verificação de compra descrita acima, o app não se conecta à internet."],
- ["Seus direitos", "Como não guardamos dados pessoais seus ou do seu filho, não há nada para acessar, corrigir ou apagar. Em caso de dúvida, fale conosco."],
- ["Alterações", "Se esta política mudar, atualizaremos esta página e a data acima."],
- ["Contato", "Dúvidas sobre privacidade: {EMAIL}"]
-]},
-ru: {title: "Политика конфиденциальности", date: "Действует с 16 ноября 2026 г.", s: [
- ["Кратко", "«Простые шахматы» созданы для детей. В приложении нет рекламы, аккаунтов, аналитики и отслеживания. Мы не собираем имена, e-mail, геопозицию, фото, контакты и другие персональные данные."],
- ["Что хранится на устройстве", "Звёзды, награды, сохранённые партии и настройки (звук, вибрация, язык) хранятся только на вашем устройстве и никогда нам не передаются. При удалении приложения они удаляются; их также можно стереть кнопкой «Сбросить прогресс» в настройках."],
- ["Покупки", "Необязательная полная версия — это разовая встроенная покупка, которую обрабатывает Apple. Мы никогда не видим ваши платёжные данные. Чтобы проверить покупку, приложение использует сервис RevenueCat. RevenueCat получает случайный анонимный идентификатор приложения и чек покупки от Apple. Эти данные не связаны с вашей личностью и нужны только для открытия и восстановления полной версии. Политика RevenueCat: https://www.revenuecat.com/privacy"],
- ["Конфиденциальность детей", "Приложение создано для детей и соответствует закону COPPA и правилам GDPR для детей. Мы сознательно не собираем персональные данные детей. Покупки и внешние ссылки закрыты родительским контролем: взрослому нужно решить пример."],
- ["Третьи стороны", "В приложении нет сторонней рекламы, аналитики и соцсетей. Кроме описанной выше проверки покупки, приложение не подключается к интернету."],
- ["Ваши права", "Поскольку мы не храним персональных данных о вас или вашем ребёнке, нам нечего предоставлять, исправлять или удалять. Если у вас есть вопросы, напишите нам."],
- ["Изменения", "Если политика изменится, мы обновим эту страницу и дату выше."],
- ["Контакты", "Вопросы о конфиденциальности: {EMAIL}"]
-]},
-ja: {title: "プライバシーポリシー", date: "2026年11月16日施行", s: [
- ["概要", "かんたんチェスは子ども向けのアプリです。広告、アカウント、分析ツール、トラッキングはありません。名前、メールアドレス、位置情報、写真、連絡先などの個人情報は一切収集しません。"],
- ["端末に保存されるもの", "レッスンのほし、トロフィー、保存した対戦、設定（サウンド、バイブレーション、言語）は端末の中だけに保存され、私たちに送信されることはありません。アプリを削除すると消去されます。設定の「進み具合をリセット」でも消去できます。"],
- ["購入について", "任意のフルバージョンはAppleが処理する買い切りのアプリ内課金です。支払い情報を私たちが見ることはありません。購入済みかどうかの確認にRevenueCatという購入管理サービスを使用します。RevenueCatが受け取るのは、ランダムで匿名のアプリIDとAppleからの購入記録のみです。これはお客様の身元とは結び付かず、フルバージョンの解放と復元にのみ使われます。RevenueCatのプライバシーポリシー：https://www.revenuecat.com/privacy"],
- ["子どものプライバシー", "本アプリは子ども向けに設計されており、COPPA（児童オンラインプライバシー保護法）およびGDPRの子どもに関する規定に従っています。子どもから意図的に個人情報を収集することはありません。購入とアプリ外へのリンクは、大人に計算問題を解いてもらう保護者ゲートの先にあります。"],
- ["第三者", "アプリには第三者の広告、分析ツール、SNSは含まれていません。上記の購入確認以外で、アプリがインターネットに接続することはありません。"],
- ["お客様の権利", "お客様やお子さまの個人情報を保持していないため、開示・訂正・削除の対象となるデータはありません。ご質問はお気軽にお問い合わせください。"],
- ["変更", "本ポリシーを変更する場合は、このページと上記の日付を更新します。"],
- ["お問い合わせ", "プライバシーに関するお問い合わせ：{EMAIL}"]
-]},
-ko: {title: "개인정보 처리방침", date: "시행일: 2026년 11월 16일", s: [
- ["요약", "쉬운 체스는 어린이를 위해 만든 앱입니다. 광고, 계정, 분석 도구, 추적이 없습니다. 이름, 이메일, 위치, 사진, 연락처 등 어떤 개인정보도 수집하지 않습니다."],
- ["기기에 저장되는 정보", "레슨 별, 트로피, 저장된 게임, 설정(소리, 진동, 언어)은 기기에만 저장되며 저희에게 전송되지 않습니다. 앱을 삭제하면 함께 삭제되며, 설정의 ‘진행 기록 초기화’로도 지울 수 있습니다."],
- ["구입", "선택 사항인 정식 버전은 Apple이 처리하는 1회성 앱 내 구입입니다. 저희는 결제 정보를 볼 수 없습니다. 정식 버전 구입 여부를 확인하기 위해 앱은 구입 관리 서비스인 RevenueCat을 사용합니다. RevenueCat은 무작위 익명 앱 ID와 Apple의 구입 기록만 받습니다. 이 정보는 사용자의 신원과 연결되지 않으며 정식 버전을 열고 복원하는 데에만 사용됩니다. RevenueCat 개인정보 처리방침: https://www.revenuecat.com/privacy"],
- ["어린이 개인정보", "이 앱은 어린이를 위해 설계되었으며 COPPA(미국 아동 온라인 개인정보 보호법)와 아동에 관한 GDPR 규정을 따릅니다. 어린이의 개인정보를 고의로 수집하지 않습니다. 구입과 앱 밖으로 나가는 링크는 어른이 계산 문제를 풀어야 하는 보호자 확인 뒤에 있습니다."],
- ["제3자", "앱에는 제3자 광고, 분석 도구, 소셜 미디어가 없습니다. 위에서 설명한 구입 확인 외에는 인터넷에 연결하지 않습니다."],
- ["이용자의 권리", "이용자나 자녀의 개인정보를 보관하지 않으므로 열람, 정정, 삭제할 데이터가 없습니다. 궁금한 점은 언제든 문의해 주세요."],
- ["변경", "이 방침이 변경되면 이 페이지와 위의 날짜를 업데이트합니다."],
- ["문의", "개인정보 관련 문의: {EMAIL}"]
-]}
+"en": {
+"title": "Privacy Policy",
+"date": "Effective December 9, 2026",
+"s": [
+[
+"Summary",
+"Simple Chess is made for children. It has no ads, no accounts, no analytics and no tracking. We do not collect names, email addresses, locations, photos, contacts or any other personal information."
+],
+[
+"What stays on the device",
+"Lesson stars, trophies, saved games and settings (sound, vibration, language) are stored only on your device. They are never sent to us. Deleting the app deletes this data, and you can also clear it in Settings with “Reset progress”. The first name and animal your child picks for the profile, and any reminder times, also stay on the device. Reminders are local notifications scheduled by iOS; nothing is sent to a server."
+],
+[
+"Purchases",
+"The optional Full Version is a one-time In-App Purchase handled by Apple. We never see your payment details. To check whether the Full Version was bought, the app uses RevenueCat, a purchase service. RevenueCat receives a random, anonymous app ID and the purchase record from Apple. This is not linked to your identity and is used only to unlock the Full Version and to restore it. RevenueCat’s privacy policy: https://www.revenuecat.com/privacy"
+],
+[
+"Children’s privacy",
+"The app is designed for children and follows the Children’s Online Privacy Protection Act (COPPA) and the GDPR rules for children. We do not knowingly collect personal information from children. Purchases and links that leave the app are behind a parental gate that asks an adult to solve a math question."
+],
+[
+"Third parties",
+"There is no third-party advertising, analytics or social media in the app. Apart from the purchase check described above, the app does not connect to the internet."
+],
+[
+"Your rights",
+"Because we do not hold personal information about you or your child, there is nothing for us to access, correct or delete. If you have a question, contact us and we will reply."
+],
+[
+"Changes",
+"If this policy changes, we will update this page and the date above."
+],
+[
+"Contact",
+"Questions about privacy: {EMAIL}"
+]
+]
+},
+"tr": {
+"title": "Gizlilik Politikası",
+"date": "Yürürlük tarihi: 9 Aralık 2026",
+"s": [
+[
+"Özet",
+"Basit Satranç çocuklar için yapılmıştır. Reklam, hesap, analiz aracı ve takip yoktur. Ad, e-posta, konum, fotoğraf, rehber veya başka hiçbir kişisel bilgi toplamayız."
+],
+[
+"Cihazda kalanlar",
+"Ders yıldızları, kupalar, kayıtlı oyunlar ve ayarlar (ses, titreşim, dil) yalnızca cihazınızda saklanır ve bize asla gönderilmez. Uygulamayı silmek bu verileri siler; Ayarlar’daki “İlerlemeyi sıfırla” ile de temizleyebilirsiniz. Çocuğunuzun profil için seçtiği ad ve hayvan ile hatırlatıcı saatleri de yalnızca cihazda kalır. Hatırlatıcılar iOS’un planladığı yerel bildirimlerdir; hiçbir sunucuya bir şey gönderilmez."
+],
+[
+"Satın alımlar",
+"İsteğe bağlı Tam Sürüm, Apple tarafından işlenen tek seferlik bir uygulama içi satın alımdır. Ödeme bilgilerinizi hiçbir zaman görmeyiz. Tam Sürüm’ün satın alınıp alınmadığını kontrol etmek için uygulama RevenueCat adlı satın alma hizmetini kullanır. RevenueCat rastgele ve anonim bir uygulama kimliği ile Apple’dan gelen satın alma kaydını alır. Bu bilgi kimliğinizle ilişkilendirilmez ve yalnızca Tam Sürüm’ü açmak ve geri yüklemek için kullanılır. RevenueCat gizlilik politikası: https://www.revenuecat.com/privacy"
+],
+[
+"Çocukların gizliliği",
+"Uygulama çocuklar için tasarlanmıştır ve COPPA (ABD Çocukların Çevrimiçi Gizliliğini Koruma Yasası) ile çocuklara yönelik GDPR kurallarına uyar. Çocuklardan bilerek kişisel bilgi toplamayız. Satın alımlar ve uygulama dışına çıkan bağlantılar, bir yetişkinin matematik sorusu çözmesini isteyen ebeveyn kapısının arkasındadır."
+],
+[
+"Üçüncü taraflar",
+"Uygulamada üçüncü taraf reklam, analiz veya sosyal medya yoktur. Yukarıdaki satın alma kontrolü dışında uygulama internete bağlanmaz."
+],
+[
+"Haklarınız",
+"Sizin veya çocuğunuz hakkında kişisel bilgi tutmadığımız için erişilecek, düzeltilecek veya silinecek bir veri yoktur. Sorularınız için bize yazabilirsiniz."
+],
+[
+"Değişiklikler",
+"Bu politika değişirse bu sayfayı ve yukarıdaki tarihi güncelleriz."
+],
+[
+"İletişim",
+"Gizlilikle ilgili sorular: {EMAIL}"
+]
+]
+},
+"de": {
+"title": "Datenschutzerklärung",
+"date": "Gültig ab 9. Dezember 2026",
+"s": [
+[
+"Kurzfassung",
+"Einfach Schach ist für Kinder gemacht. Es gibt keine Werbung, keine Konten, keine Analyse und kein Tracking. Wir erheben keine Namen, E-Mail-Adressen, Standorte, Fotos, Kontakte oder andere personenbezogene Daten."
+],
+[
+"Was auf dem Gerät bleibt",
+"Sterne, Pokale, gespeicherte Spiele und Einstellungen (Ton, Vibration, Sprache) werden nur auf Ihrem Gerät gespeichert und nie an uns gesendet. Beim Löschen der App werden sie entfernt. Sie können sie auch in den Einstellungen mit „Fortschritt zurücksetzen“ löschen. Auch der Vorname und das Tier, die Ihr Kind für das Profil wählt, sowie Erinnerungszeiten bleiben auf dem Gerät. Erinnerungen sind lokale Mitteilungen, die iOS plant; es wird nichts an einen Server gesendet."
+],
+[
+"Käufe",
+"Die optionale Vollversion ist ein einmaliger In-App-Kauf, den Apple abwickelt. Ihre Zahlungsdaten sehen wir nie. Um zu prüfen, ob die Vollversion gekauft wurde, nutzt die App den Kaufdienst RevenueCat. RevenueCat erhält eine zufällige, anonyme App-ID und den Kaufbeleg von Apple. Diese Daten sind nicht mit Ihrer Identität verknüpft und dienen nur dazu, die Vollversion freizuschalten und wiederherzustellen. Datenschutz bei RevenueCat: https://www.revenuecat.com/privacy"
+],
+[
+"Datenschutz für Kinder",
+"Die App ist für Kinder gestaltet und beachtet COPPA sowie die DSGVO-Regeln für Kinder. Wir erheben wissentlich keine personenbezogenen Daten von Kindern. Käufe und Links, die die App verlassen, liegen hinter einer Elternsperre mit einer Rechenaufgabe."
+],
+[
+"Dritte",
+"Die App enthält keine Werbung, Analyse oder sozialen Netzwerke von Dritten. Abgesehen von der oben beschriebenen Kaufprüfung verbindet sich die App nicht mit dem Internet."
+],
+[
+"Ihre Rechte",
+"Da wir keine personenbezogenen Daten über Sie oder Ihr Kind speichern, gibt es nichts, was wir auskunften, berichtigen oder löschen könnten. Bei Fragen schreiben Sie uns gern."
+],
+[
+"Änderungen",
+"Wenn sich diese Erklärung ändert, aktualisieren wir diese Seite und das Datum oben."
+],
+[
+"Kontakt",
+"Fragen zum Datenschutz: {EMAIL}"
+]
+]
+},
+"fr": {
+"title": "Politique de confidentialité",
+"date": "En vigueur le 9 décembre 2026",
+"s": [
+[
+"En bref",
+"Échecs Faciles est conçu pour les enfants. Pas de publicité, pas de compte, pas d’analyse, pas de suivi. Nous ne collectons ni nom, ni e-mail, ni position, ni photo, ni contact, ni aucune autre donnée personnelle."
+],
+[
+"Ce qui reste sur l’appareil",
+"Les étoiles, trophées, parties enregistrées et réglages (son, vibrations, langue) sont stockés uniquement sur votre appareil et ne nous sont jamais envoyés. Supprimer l’app les efface ; vous pouvez aussi utiliser « Effacer la progression » dans les Réglages. Le prénom et l’animal choisis par votre enfant pour son profil, ainsi que les heures de rappel, restent aussi sur l’appareil. Les rappels sont des notifications locales programmées par iOS ; rien n’est envoyé à un serveur."
+],
+[
+"Achats",
+"La version complète facultative est un achat intégré unique géré par Apple. Nous ne voyons jamais vos données de paiement. Pour vérifier si la version complète a été achetée, l’app utilise RevenueCat, un service d’achats. RevenueCat reçoit un identifiant d’app aléatoire et anonyme ainsi que le reçu d’achat d’Apple. Ces données ne sont pas liées à votre identité et servent uniquement à débloquer et restaurer la version complète. Confidentialité de RevenueCat : https://www.revenuecat.com/privacy"
+],
+[
+"Confidentialité des enfants",
+"L’app est conçue pour les enfants et respecte la loi COPPA et les règles du RGPD pour les enfants. Nous ne collectons pas sciemment de données personnelles d’enfants. Les achats et les liens externes sont protégés par un contrôle parental qui demande à un adulte de résoudre un calcul."
+],
+[
+"Tiers",
+"L’app ne contient ni publicité, ni outil d’analyse, ni réseau social tiers. En dehors de la vérification d’achat décrite ci-dessus, l’app ne se connecte pas à Internet."
+],
+[
+"Vos droits",
+"Comme nous ne détenons aucune donnée personnelle sur vous ou votre enfant, il n’y a rien à consulter, corriger ou supprimer. Pour toute question, écrivez-nous."
+],
+[
+"Modifications",
+"Si cette politique change, nous mettrons à jour cette page et la date ci-dessus."
+],
+[
+"Contact",
+"Questions sur la confidentialité : {EMAIL}"
+]
+]
+},
+"es": {
+"title": "Política de privacidad",
+"date": "Vigente desde el 9 de diciembre de 2026",
+"s": [
+[
+"Resumen",
+"Ajedrez Fácil está hecho para niños. No tiene anuncios, cuentas, analíticas ni rastreo. No recopilamos nombres, correos, ubicación, fotos, contactos ni ningún otro dato personal."
+],
+[
+"Lo que se queda en el dispositivo",
+"Las estrellas, trofeos, partidas guardadas y ajustes (sonido, vibración, idioma) se guardan solo en tu dispositivo y nunca se nos envían. Al borrar la app se eliminan; también puedes usar «Borrar progreso» en Ajustes. El nombre y el animal que tu hijo o hija elige para su perfil, y las horas de los recordatorios, también se quedan en el dispositivo. Los recordatorios son notificaciones locales que programa iOS; no se envía nada a ningún servidor."
+],
+[
+"Compras",
+"La versión completa opcional es una compra única dentro de la app gestionada por Apple. Nunca vemos tus datos de pago. Para comprobar si se compró la versión completa, la app usa RevenueCat, un servicio de compras. RevenueCat recibe un identificador de app aleatorio y anónimo y el recibo de compra de Apple. No se vincula a tu identidad y solo sirve para desbloquear y restaurar la versión completa. Privacidad de RevenueCat: https://www.revenuecat.com/privacy"
+],
+[
+"Privacidad infantil",
+"La app está diseñada para niños y cumple la ley COPPA y las normas del RGPD para menores. No recopilamos a sabiendas datos personales de niños. Las compras y los enlaces externos están detrás de un control parental que pide a un adulto resolver una operación."
+],
+[
+"Terceros",
+"La app no incluye publicidad, analíticas ni redes sociales de terceros. Aparte de la comprobación de compra descrita arriba, la app no se conecta a Internet."
+],
+[
+"Tus derechos",
+"Como no guardamos datos personales tuyos ni de tu hijo, no hay nada que consultar, corregir o borrar. Si tienes preguntas, escríbenos."
+],
+[
+"Cambios",
+"Si esta política cambia, actualizaremos esta página y la fecha de arriba."
+],
+[
+"Contacto",
+"Preguntas sobre privacidad: {EMAIL}"
+]
+]
+},
+"it": {
+"title": "Informativa sulla privacy",
+"date": "In vigore dal 9 dicembre 2026",
+"s": [
+[
+"In breve",
+"Scacchi Facili è fatto per i bambini. Niente pubblicità, account, analisi o tracciamento. Non raccogliamo nomi, email, posizione, foto, contatti o altri dati personali."
+],
+[
+"Cosa resta sul dispositivo",
+"Stelle, trofei, partite salvate e impostazioni (suono, vibrazione, lingua) restano solo sul tuo dispositivo e non ci vengono mai inviati. Eliminando l’app vengono cancellati; puoi anche usare «Azzera i progressi» nelle Impostazioni. Anche il nome e l’animale scelti da tuo figlio o tua figlia per il profilo e gli orari dei promemoria restano sul dispositivo. I promemoria sono notifiche locali programmate da iOS; nulla viene inviato a un server."
+],
+[
+"Acquisti",
+"La versione completa facoltativa è un acquisto in-app unico gestito da Apple. Non vediamo mai i tuoi dati di pagamento. Per verificare l’acquisto, l’app usa RevenueCat, un servizio per gli acquisti. RevenueCat riceve un ID app casuale e anonimo e la ricevuta d’acquisto di Apple. Questi dati non sono collegati alla tua identità e servono solo a sbloccare e ripristinare la versione completa. Privacy di RevenueCat: https://www.revenuecat.com/privacy"
+],
+[
+"Privacy dei bambini",
+"L’app è pensata per i bambini e rispetta la legge COPPA e le regole del GDPR per i minori. Non raccogliamo consapevolmente dati personali di bambini. Acquisti e link esterni sono protetti da un controllo per i genitori che chiede a un adulto di risolvere un calcolo."
+],
+[
+"Terze parti",
+"L’app non contiene pubblicità, strumenti di analisi o social network di terze parti. A parte la verifica dell’acquisto descritta sopra, l’app non si collega a Internet."
+],
+[
+"I tuoi diritti",
+"Poiché non conserviamo dati personali su di te o su tuo figlio, non c’è nulla da consultare, correggere o cancellare. Per domande, scrivici."
+],
+[
+"Modifiche",
+"Se questa informativa cambia, aggiorneremo questa pagina e la data qui sopra."
+],
+[
+"Contatti",
+"Domande sulla privacy: {EMAIL}"
+]
+]
+},
+"pt-BR": {
+"title": "Política de Privacidade",
+"date": "Em vigor desde 9 de dezembro de 2026",
+"s": [
+[
+"Resumo",
+"Xadrez Fácil é feito para crianças. Não tem anúncios, contas, análises nem rastreamento. Não coletamos nomes, e-mails, localização, fotos, contatos nem qualquer outro dado pessoal."
+],
+[
+"O que fica no aparelho",
+"Estrelas, troféus, partidas salvas e ajustes (som, vibração, idioma) ficam só no seu aparelho e nunca são enviados para nós. Apagar o app apaga esses dados; você também pode usar “Zerar progresso” nos Ajustes. O nome e o animal que a criança escolhe para o perfil e os horários dos lembretes também ficam no aparelho. Os lembretes são notificações locais agendadas pelo iOS; nada é enviado a um servidor."
+],
+[
+"Compras",
+"A versão completa opcional é uma compra única dentro do app processada pela Apple. Nunca vemos seus dados de pagamento. Para verificar se a versão completa foi comprada, o app usa o RevenueCat, um serviço de compras. O RevenueCat recebe um identificador de app aleatório e anônimo e o recibo de compra da Apple. Isso não é vinculado à sua identidade e serve apenas para liberar e restaurar a versão completa. Privacidade do RevenueCat: https://www.revenuecat.com/privacy"
+],
+[
+"Privacidade das crianças",
+"O app foi feito para crianças e segue a lei COPPA, a LGPD e as regras do GDPR para menores. Não coletamos intencionalmente dados pessoais de crianças. Compras e links externos ficam atrás de um controle dos pais que pede a um adulto para resolver uma conta."
+],
+[
+"Terceiros",
+"O app não tem publicidade, análises nem redes sociais de terceiros. Além da verificação de compra descrita acima, o app não se conecta à internet."
+],
+[
+"Seus direitos",
+"Como não guardamos dados pessoais seus ou do seu filho, não há nada para acessar, corrigir ou apagar. Em caso de dúvida, fale conosco."
+],
+[
+"Alterações",
+"Se esta política mudar, atualizaremos esta página e a data acima."
+],
+[
+"Contato",
+"Dúvidas sobre privacidade: {EMAIL}"
+]
+]
+},
+"ru": {
+"title": "Политика конфиденциальности",
+"date": "Действует с 9 декабря 2026 г.",
+"s": [
+[
+"Кратко",
+"«Простые шахматы» созданы для детей. В приложении нет рекламы, аккаунтов, аналитики и отслеживания. Мы не собираем имена, e-mail, геопозицию, фото, контакты и другие персональные данные."
+],
+[
+"Что хранится на устройстве",
+"Звёзды, награды, сохранённые партии и настройки (звук, вибрация, язык) хранятся только на вашем устройстве и никогда нам не передаются. При удалении приложения они удаляются; их также можно стереть кнопкой «Сбросить прогресс» в настройках. Имя и животное, которые ребёнок выбирает для профиля, и время напоминаний тоже хранятся только на устройстве. Напоминания — это локальные уведомления, которые планирует iOS; на сервер ничего не отправляется."
+],
+[
+"Покупки",
+"Необязательная полная версия — это разовая встроенная покупка, которую обрабатывает Apple. Мы никогда не видим ваши платёжные данные. Чтобы проверить покупку, приложение использует сервис RevenueCat. RevenueCat получает случайный анонимный идентификатор приложения и чек покупки от Apple. Эти данные не связаны с вашей личностью и нужны только для открытия и восстановления полной версии. Политика RevenueCat: https://www.revenuecat.com/privacy"
+],
+[
+"Конфиденциальность детей",
+"Приложение создано для детей и соответствует закону COPPA и правилам GDPR для детей. Мы сознательно не собираем персональные данные детей. Покупки и внешние ссылки закрыты родительским контролем: взрослому нужно решить пример."
+],
+[
+"Третьи стороны",
+"В приложении нет сторонней рекламы, аналитики и соцсетей. Кроме описанной выше проверки покупки, приложение не подключается к интернету."
+],
+[
+"Ваши права",
+"Поскольку мы не храним персональных данных о вас или вашем ребёнке, нам нечего предоставлять, исправлять или удалять. Если у вас есть вопросы, напишите нам."
+],
+[
+"Изменения",
+"Если политика изменится, мы обновим эту страницу и дату выше."
+],
+[
+"Контакты",
+"Вопросы о конфиденциальности: {EMAIL}"
+]
+]
+},
+"ja": {
+"title": "プライバシーポリシー",
+"date": "2026年12月9日施行",
+"s": [
+[
+"概要",
+"かんたんチェスは子ども向けのアプリです。広告、アカウント、分析ツール、トラッキングはありません。名前、メールアドレス、位置情報、写真、連絡先などの個人情報は一切収集しません。"
+],
+[
+"端末に保存されるもの",
+"レッスンのほし、トロフィー、保存した対戦、設定（サウンド、バイブレーション、言語）は端末の中だけに保存され、私たちに送信されることはありません。アプリを削除すると消去されます。設定の「進み具合をリセット」でも消去できます。 お子さまがプロフィール用に選んだ名前と動物、リマインダーの時刻も端末内だけに保存されます。リマインダーはiOSが予約するローカル通知で、サーバーには何も送信されません。"
+],
+[
+"購入について",
+"任意のフルバージョンはAppleが処理する買い切りのアプリ内課金です。支払い情報を私たちが見ることはありません。購入済みかどうかの確認にRevenueCatという購入管理サービスを使用します。RevenueCatが受け取るのは、ランダムで匿名のアプリIDとAppleからの購入記録のみです。これはお客様の身元とは結び付かず、フルバージョンの解放と復元にのみ使われます。RevenueCatのプライバシーポリシー：https://www.revenuecat.com/privacy"
+],
+[
+"子どものプライバシー",
+"本アプリは子ども向けに設計されており、COPPA（児童オンラインプライバシー保護法）およびGDPRの子どもに関する規定に従っています。子どもから意図的に個人情報を収集することはありません。購入とアプリ外へのリンクは、大人に計算問題を解いてもらう保護者ゲートの先にあります。"
+],
+[
+"第三者",
+"アプリには第三者の広告、分析ツール、SNSは含まれていません。上記の購入確認以外で、アプリがインターネットに接続することはありません。"
+],
+[
+"お客様の権利",
+"お客様やお子さまの個人情報を保持していないため、開示・訂正・削除の対象となるデータはありません。ご質問はお気軽にお問い合わせください。"
+],
+[
+"変更",
+"本ポリシーを変更する場合は、このページと上記の日付を更新します。"
+],
+[
+"お問い合わせ",
+"プライバシーに関するお問い合わせ：{EMAIL}"
+]
+]
+},
+"ko": {
+"title": "개인정보 처리방침",
+"date": "시행일: 2026년 12월 9일",
+"s": [
+[
+"요약",
+"쉬운 체스는 어린이를 위해 만든 앱입니다. 광고, 계정, 분석 도구, 추적이 없습니다. 이름, 이메일, 위치, 사진, 연락처 등 어떤 개인정보도 수집하지 않습니다."
+],
+[
+"기기에 저장되는 정보",
+"레슨 별, 트로피, 저장된 게임, 설정(소리, 진동, 언어)은 기기에만 저장되며 저희에게 전송되지 않습니다. 앱을 삭제하면 함께 삭제되며, 설정의 ‘진행 기록 초기화’로도 지울 수 있습니다. 아이가 프로필에 고른 이름과 동물, 알림 시간도 기기에만 저장됩니다. 알림은 iOS가 예약하는 로컬 알림이며 서버로 아무것도 보내지 않습니다."
+],
+[
+"구입",
+"선택 사항인 정식 버전은 Apple이 처리하는 1회성 앱 내 구입입니다. 저희는 결제 정보를 볼 수 없습니다. 정식 버전 구입 여부를 확인하기 위해 앱은 구입 관리 서비스인 RevenueCat을 사용합니다. RevenueCat은 무작위 익명 앱 ID와 Apple의 구입 기록만 받습니다. 이 정보는 사용자의 신원과 연결되지 않으며 정식 버전을 열고 복원하는 데에만 사용됩니다. RevenueCat 개인정보 처리방침: https://www.revenuecat.com/privacy"
+],
+[
+"어린이 개인정보",
+"이 앱은 어린이를 위해 설계되었으며 COPPA(미국 아동 온라인 개인정보 보호법)와 아동에 관한 GDPR 규정을 따릅니다. 어린이의 개인정보를 고의로 수집하지 않습니다. 구입과 앱 밖으로 나가는 링크는 어른이 계산 문제를 풀어야 하는 보호자 확인 뒤에 있습니다."
+],
+[
+"제3자",
+"앱에는 제3자 광고, 분석 도구, 소셜 미디어가 없습니다. 위에서 설명한 구입 확인 외에는 인터넷에 연결하지 않습니다."
+],
+[
+"이용자의 권리",
+"이용자나 자녀의 개인정보를 보관하지 않으므로 열람, 정정, 삭제할 데이터가 없습니다. 궁금한 점은 언제든 문의해 주세요."
+],
+[
+"변경",
+"이 방침이 변경되면 이 페이지와 위의 날짜를 업데이트합니다."
+],
+[
+"문의",
+"개인정보 관련 문의: {EMAIL}"
+]
+]
+},
+"nl": {
+"title": "Privacybeleid",
+"date": "Geldig vanaf 9 december 2026",
+"s": [
+[
+"Samenvatting",
+"Simpel Schaak is gemaakt voor kinderen. Er is geen reclame, geen account, geen analyse en geen tracking. We verzamelen geen namen, e-mailadressen, locaties, foto’s, contacten of andere persoonsgegevens."
+],
+[
+"Wat op het apparaat blijft",
+"Sterren, bekers, opgeslagen partijen en instellingen (geluid, trillen, taal) worden alleen op je apparaat bewaard en nooit naar ons gestuurd. De voornaam en het dier dat je kind voor het profiel kiest en de tijden van herinneringen blijven ook op het apparaat. Herinneringen zijn lokale meldingen die iOS inplant. Als je de app verwijdert, verdwijnen deze gegevens; je kunt ze ook wissen met ‘Wis voortgang’ in Instellingen."
+],
+[
+"Aankopen",
+"De optionele volledige versie is een eenmalige in-app-aankoop die Apple afhandelt. Wij zien je betaalgegevens nooit. Om te controleren of de volledige versie is gekocht, gebruikt de app de aankoopdienst RevenueCat. RevenueCat ontvangt een willekeurige, anonieme app-ID en het aankoopbewijs van Apple. Dit is niet aan je identiteit gekoppeld en wordt alleen gebruikt om de volledige versie te openen en te herstellen. Privacybeleid van RevenueCat: https://www.revenuecat.com/privacy"
+],
+[
+"Privacy van kinderen",
+"De app is gemaakt voor kinderen en volgt de Amerikaanse COPPA en de AVG-regels voor kinderen. We verzamelen niet bewust persoonsgegevens van kinderen. Aankopen en links die de app verlaten zitten achter een oudercontrole waarbij een volwassene een rekensom moet oplossen."
+],
+[
+"Derde partijen",
+"De app bevat geen reclame, analysediensten of sociale media van derden. Behalve de aankoopcontrole hierboven maakt de app geen verbinding met internet."
+],
+[
+"Je rechten",
+"Omdat we geen persoonsgegevens van jou of je kind hebben, is er niets om in te zien, te corrigeren of te verwijderen. Heb je een vraag? Neem contact op, dan antwoorden we."
+],
+[
+"Wijzigingen",
+"Als dit beleid verandert, passen we deze pagina en de datum hierboven aan."
+],
+[
+"Contact",
+"Vragen over privacy: {EMAIL}"
+]
+]
+},
+"pl": {
+"title": "Polityka prywatności",
+"date": "Obowiązuje od 9 grudnia 2026 r.",
+"s": [
+[
+"Podsumowanie",
+"Proste Szachy są stworzone dla dzieci. Nie ma reklam, kont, analityki ani śledzenia. Nie zbieramy imion, adresów e-mail, lokalizacji, zdjęć, kontaktów ani żadnych innych danych osobowych."
+],
+[
+"Co zostaje na urządzeniu",
+"Gwiazdki, puchary, zapisane partie i ustawienia (dźwięk, wibracje, język) są przechowywane tylko na urządzeniu i nigdy do nas nie trafiają. Imię i zwierzątko wybrane przez dziecko do profilu oraz godziny przypomnień również zostają na urządzeniu. Przypomnienia to lokalne powiadomienia planowane przez iOS. Usunięcie aplikacji usuwa te dane; można je też skasować przyciskiem „Wyzeruj postępy” w Ustawienia."
+],
+[
+"Zakupy",
+"Opcjonalna pełna wersja to jednorazowy zakup w aplikacji obsługiwany przez Apple. Nigdy nie widzimy danych płatniczych. Aby sprawdzić, czy pełna wersja została kupiona, aplikacja korzysta z usługi RevenueCat. RevenueCat otrzymuje losowy, anonimowy identyfikator aplikacji i potwierdzenie zakupu od Apple. Nie jest to powiązane z tożsamością i służy tylko do odblokowania i przywrócenia pełnej wersji. Polityka prywatności RevenueCat: https://www.revenuecat.com/privacy"
+],
+[
+"Prywatność dzieci",
+"Aplikacja jest przeznaczona dla dzieci i przestrzega amerykańskiej ustawy COPPA oraz zasad RODO dotyczących dzieci. Świadomie nie zbieramy danych osobowych dzieci. Zakupy i linki prowadzące poza aplikację są chronione bramką dla rodziców, w której dorosły rozwiązuje zadanie z mnożenia."
+],
+[
+"Podmioty trzecie",
+"W aplikacji nie ma reklam, analityki ani mediów społecznościowych firm trzecich. Poza opisanym wyżej sprawdzeniem zakupu aplikacja nie łączy się z internetem."
+],
+[
+"Twoje prawa",
+"Nie przechowujemy danych osobowych Twoich ani Twojego dziecka, więc nie ma czego udostępniać, poprawiać ani usuwać. W razie pytań napisz do nas, odpowiemy."
+],
+[
+"Zmiany",
+"Jeśli polityka się zmieni, zaktualizujemy tę stronę i datę powyżej."
+],
+[
+"Kontakt",
+"Pytania o prywatność: {EMAIL}"
+]
+]
+},
+"sv": {
+"title": "Integritetspolicy",
+"date": "Gäller från 9 december 2026",
+"s": [
+[
+"Sammanfattning",
+"Enkelt Schack är gjort för barn. Det finns ingen reklam, inga konton, ingen analys och ingen spårning. Vi samlar inte in namn, e-postadresser, platser, bilder, kontakter eller andra personuppgifter."
+],
+[
+"Det som stannar på enheten",
+"Stjärnor, troféer, sparade partier och inställningar (ljud, vibration, språk) sparas bara på enheten och skickas aldrig till oss. Förnamnet och djuret som barnet väljer till profilen och tiderna för påminnelser stannar också på enheten. Påminnelser är lokala notiser som iOS schemalägger. Tar du bort appen försvinner uppgifterna; du kan också radera dem med ”Nollställ framsteg” i Inställningar."
+],
+[
+"Köp",
+"Den valfria fullversionen är ett engångsköp i appen som Apple hanterar. Vi ser aldrig dina betalningsuppgifter. För att kontrollera om fullversionen är köpt använder appen köptjänsten RevenueCat. RevenueCat får ett slumpmässigt, anonymt app-ID och köpkvittot från Apple. Det kopplas inte till din identitet och används bara för att låsa upp och återställa fullversionen. RevenueCats integritetspolicy: https://www.revenuecat.com/privacy"
+],
+[
+"Barns integritet",
+"Appen är gjord för barn och följer amerikanska COPPA och GDPR-reglerna för barn. Vi samlar inte medvetet in personuppgifter från barn. Köp och länkar som leder ut ur appen ligger bakom en föräldraspärr där en vuxen löser ett mattetal."
+],
+[
+"Tredje parter",
+"Appen har ingen reklam, analys eller sociala medier från tredje part. Utöver köpkontrollen ovan ansluter appen inte till internet."
+],
+[
+"Dina rättigheter",
+"Eftersom vi inte har några personuppgifter om dig eller ditt barn finns det inget att visa, rätta eller radera. Har du en fråga är du välkommen att kontakta oss."
+],
+[
+"Ändringar",
+"Om policyn ändras uppdaterar vi den här sidan och datumet ovan."
+],
+[
+"Kontakt",
+"Frågor om integritet: {EMAIL}"
+]
+]
+},
+"nb": {
+"title": "Personvernerklæring",
+"date": "Gjelder fra 9. desember 2026",
+"s": [
+[
+"Sammendrag",
+"Enkel Sjakk er laget for barn. Det finnes ingen reklame, ingen kontoer, ingen analyse og ingen sporing. Vi samler ikke inn navn, e-postadresser, posisjon, bilder, kontakter eller andre personopplysninger."
+],
+[
+"Det som blir på enheten",
+"Stjerner, trofeer, lagrede partier og innstillinger (lyd, vibrasjon, språk) lagres bare på enheten og sendes aldri til oss. Fornavnet og dyret barnet velger til profilen og tidspunktene for påminnelser blir også på enheten. Påminnelser er lokale varsler som iOS planlegger. Sletter du appen, slettes dataene; du kan også fjerne dem med «Nullstill fremgang» i Innstillinger."
+],
+[
+"Kjøp",
+"Den valgfrie fullversjonen er et engangskjøp i appen som Apple håndterer. Vi ser aldri betalingsopplysningene dine. For å sjekke om fullversjonen er kjøpt, bruker appen kjøpstjenesten RevenueCat. RevenueCat får en tilfeldig, anonym app-ID og kjøpskvitteringen fra Apple. Dette knyttes ikke til identiteten din og brukes bare til å låse opp og gjenopprette fullversjonen. RevenueCats personvernerklæring: https://www.revenuecat.com/privacy"
+],
+[
+"Barns personvern",
+"Appen er laget for barn og følger amerikanske COPPA og GDPR-reglene for barn. Vi samler ikke bevisst inn personopplysninger fra barn. Kjøp og lenker ut av appen ligger bak en foreldresperre der en voksen må løse et regnestykke."
+],
+[
+"Tredjeparter",
+"Appen har ingen reklame, analyse eller sosiale medier fra tredjeparter. Utenom kjøpssjekken over kobler appen seg ikke til internett."
+],
+[
+"Dine rettigheter",
+"Siden vi ikke har personopplysninger om deg eller barnet ditt, er det ingenting å se, rette eller slette. Har du spørsmål, kontakt oss, så svarer vi."
+],
+[
+"Endringer",
+"Hvis erklæringen endres, oppdaterer vi denne siden og datoen over."
+],
+[
+"Kontakt",
+"Spørsmål om personvern: {EMAIL}"
+]
+]
+},
+"da": {
+"title": "Privatlivspolitik",
+"date": "Gælder fra 9. december 2026",
+"s": [
+[
+"Kort fortalt",
+"Nem Skak er lavet til børn. Der er ingen reklamer, ingen konti, ingen analyse og ingen sporing. Vi indsamler ikke navne, e-mailadresser, placeringer, billeder, kontakter eller andre personoplysninger."
+],
+[
+"Det, der bliver på enheden",
+"Stjerner, trofæer, gemte partier og indstillinger (lyd, vibration, sprog) gemmes kun på enheden og sendes aldrig til os. Fornavnet og dyret, dit barn vælger til profilen, og tidspunkterne for påmindelser bliver også på enheden. Påmindelser er lokale notifikationer, som iOS planlægger. Sletter du appen, slettes dataene; du kan også rydde dem med “Nulstil fremskridt” i Indstillinger."
+],
+[
+"Køb",
+"Den valgfri fulde version er et engangskøb i appen, som Apple står for. Vi ser aldrig dine betalingsoplysninger. For at tjekke, om den fulde version er købt, bruger appen købstjenesten RevenueCat. RevenueCat modtager et tilfældigt, anonymt app-id og købskvitteringen fra Apple. Det knyttes ikke til din identitet og bruges kun til at låse op for og gendanne den fulde version. RevenueCats privatlivspolitik: https://www.revenuecat.com/privacy"
+],
+[
+"Børns privatliv",
+"Appen er lavet til børn og følger den amerikanske COPPA og GDPR-reglerne for børn. Vi indsamler ikke bevidst personoplysninger fra børn. Køb og links ud af appen ligger bag en forældrespærre, hvor en voksen skal løse et regnestykke."
+],
+[
+"Tredjeparter",
+"Appen har ingen reklamer, analyse eller sociale medier fra tredjeparter. Ud over købstjekket ovenfor forbinder appen sig ikke til internettet."
+],
+[
+"Dine rettigheder",
+"Da vi ikke har personoplysninger om dig eller dit barn, er der intet at se, rette eller slette. Har du spørgsmål, så skriv til os, så svarer vi."
+],
+[
+"Ændringer",
+"Hvis politikken ændres, opdaterer vi denne side og datoen ovenfor."
+],
+[
+"Kontakt",
+"Spørgsmål om privatliv: {EMAIL}"
+]
+]
+},
+"fi": {
+"title": "Tietosuojakäytäntö",
+"date": "Voimassa 9.12.2026 alkaen",
+"s": [
+[
+"Tiivistelmä",
+"Helppo Shakki on tehty lapsille. Siinä ei ole mainoksia, tilejä, analytiikkaa eikä seurantaa. Emme kerää nimiä, sähköpostiosoitteita, sijainteja, kuvia, yhteystietoja tai muita henkilötietoja."
+],
+[
+"Mikä jää laitteelle",
+"Tähdet, pokaalit, tallennetut pelit ja asetukset (ääni, värinä, kieli) tallennetaan vain laitteelle, eikä niitä koskaan lähetetä meille. Myös lapsen profiiliin valitsema etunimi ja eläin sekä muistutusten ajat jäävät laitteelle. Muistutukset ovat iOS:n ajastamia paikallisia ilmoituksia. Sovelluksen poistaminen poistaa tiedot; voit myös tyhjentää ne kohdasta ”Nollaa edistyminen” (Asetukset)."
+],
+[
+"Ostot",
+"Valinnainen täysi versio on kertaluonteinen sovelluksen sisäinen osto, jonka Apple käsittelee. Emme koskaan näe maksutietojasi. Sovellus tarkistaa täyden version oston RevenueCat-palvelun avulla. RevenueCat saa satunnaisen, nimettömän sovellustunnisteen ja Applen ostokuitin. Tietoa ei yhdistetä henkilöllisyyteesi, ja sitä käytetään vain täyden version avaamiseen ja palauttamiseen. RevenueCatin tietosuojakäytäntö: https://www.revenuecat.com/privacy"
+],
+[
+"Lasten yksityisyys",
+"Sovellus on tehty lapsille, ja se noudattaa Yhdysvaltain COPPA-lakia ja GDPR:n lapsia koskevia sääntöjä. Emme tietoisesti kerää lasten henkilötietoja. Ostot ja sovelluksesta ulos vievät linkit ovat vanhempien lukon takana: aikuisen pitää ratkaista laskutehtävä."
+],
+[
+"Kolmannet osapuolet",
+"Sovelluksessa ei ole kolmansien osapuolten mainoksia, analytiikkaa tai sosiaalista mediaa. Yllä kuvattua ostotarkistusta lukuun ottamatta sovellus ei muodosta yhteyttä internetiin."
+],
+[
+"Oikeutesi",
+"Koska meillä ei ole henkilötietoja sinusta tai lapsestasi, ei ole mitään nähtävää, korjattavaa tai poistettavaa. Jos sinulla on kysyttävää, ota yhteyttä."
+],
+[
+"Muutokset",
+"Jos käytäntö muuttuu, päivitämme tämän sivun ja yllä olevan päivämäärän."
+],
+[
+"Yhteystiedot",
+"Kysymykset tietosuojasta: {EMAIL}"
+]
+]
+},
+"cs": {
+"title": "Zásady ochrany soukromí",
+"date": "Platné od 9. prosince 2026",
+"s": [
+[
+"Shrnutí",
+"Šachy hravě jsou určené dětem. Nejsou v nich reklamy, účty, analytika ani sledování. Nesbíráme jména, e-mailové adresy, polohu, fotky, kontakty ani žádné jiné osobní údaje."
+],
+[
+"Co zůstává v zařízení",
+"Hvězdičky, poháry, uložené partie a nastavení (zvuk, vibrace, jazyk) se ukládají jen v zařízení a nikdy se k nám neposílají. Jméno a zvířátko, které si dítě vybere do profilu, a časy připomínek také zůstávají v zařízení. Připomínky jsou místní oznámení naplánovaná systémem iOS. Smazáním aplikace se data smažou; můžete je vymazat i volbou „Vynulovat pokrok“ v sekci Nastavení."
+],
+[
+"Nákupy",
+"Volitelná plná verze je jednorázový nákup v aplikaci, který zpracovává Apple. Platební údaje nikdy nevidíme. K ověření, zda byla plná verze zakoupena, aplikace používá službu RevenueCat. RevenueCat dostane náhodný anonymní identifikátor aplikace a doklad o nákupu od Applu. Nic z toho není spojeno s vaší identitou a slouží jen k odemčení a obnovení plné verze. Zásady ochrany soukromí RevenueCat: https://www.revenuecat.com/privacy"
+],
+[
+"Soukromí dětí",
+"Aplikace je určená dětem a dodržuje americký zákon COPPA a pravidla GDPR pro děti. Vědomě nesbíráme osobní údaje dětí. Nákupy a odkazy mimo aplikaci chrání rodičovská pojistka, kde dospělý musí vyřešit příklad."
+],
+[
+"Třetí strany",
+"V aplikaci nejsou reklamy, analytika ani sociální sítě třetích stran. Kromě výše popsané kontroly nákupu se aplikace nepřipojuje k internetu."
+],
+[
+"Vaše práva",
+"Protože o vás ani o vašem dítěti nemáme žádné osobní údaje, není co zpřístupnit, opravit ani smazat. Máte-li dotaz, napište nám."
+],
+[
+"Změny",
+"Pokud se zásady změní, aktualizujeme tuto stránku i datum výše."
+],
+[
+"Kontakt",
+"Dotazy k soukromí: {EMAIL}"
+]
+]
+},
+"sk": {
+"title": "Zásady ochrany súkromia",
+"date": "Platné od 9. decembra 2026",
+"s": [
+[
+"Zhrnutie",
+"Šach hravo je určený deťom. Nie sú v ňom reklamy, účty, analytika ani sledovanie. Nezbierame mená, e-mailové adresy, polohu, fotky, kontakty ani žiadne iné osobné údaje."
+],
+[
+"Čo zostáva v zariadení",
+"Hviezdičky, poháre, uložené partie a nastavenia (zvuk, vibrácie, jazyk) sa ukladajú len v zariadení a nikdy sa k nám neposielajú. Meno a zvieratko, ktoré si dieťa vyberie do profilu, a časy pripomienok tiež zostávajú v zariadení. Pripomienky sú miestne upozornenia naplánované systémom iOS. Vymazaním aplikácie sa údaje vymažú; môžete ich vymazať aj voľbou „Vynulovať pokrok“ v sekcii Nastavenia."
+],
+[
+"Nákupy",
+"Voliteľná plná verzia je jednorazový nákup v aplikácii, ktorý spracúva Apple. Platobné údaje nikdy nevidíme. Na overenie, či bola plná verzia kúpená, aplikácia používa službu RevenueCat. RevenueCat dostane náhodný anonymný identifikátor aplikácie a doklad o nákupe od Applu. Nič z toho nie je spojené s vašou identitou a slúži len na odomknutie a obnovenie plnej verzie. Zásady ochrany súkromia RevenueCat: https://www.revenuecat.com/privacy"
+],
+[
+"Súkromie detí",
+"Aplikácia je určená deťom a dodržiava americký zákon COPPA a pravidlá GDPR pre deti. Vedome nezbierame osobné údaje detí. Nákupy a odkazy mimo aplikácie chráni rodičovská poistka, kde dospelý musí vyriešiť príklad."
+],
+[
+"Tretie strany",
+"V aplikácii nie sú reklamy, analytika ani sociálne siete tretích strán. Okrem kontroly nákupu opísanej vyššie sa aplikácia nepripája na internet."
+],
+[
+"Vaše práva",
+"Keďže o vás ani o vašom dieťati nemáme žiadne osobné údaje, nie je čo sprístupniť, opraviť ani vymazať. Ak máte otázku, napíšte nám."
+],
+[
+"Zmeny",
+"Ak sa zásady zmenia, aktualizujeme túto stránku aj dátum vyššie."
+],
+[
+"Kontakt",
+"Otázky o súkromí: {EMAIL}"
+]
+]
+},
+"hu": {
+"title": "Adatvédelmi irányelvek",
+"date": "Hatályos: 2026. december 9.",
+"s": [
+[
+"Összefoglalás",
+"A Könnyű Sakk gyerekeknek készült. Nincs benne reklám, fiók, elemzés és követés. Nem gyűjtünk neveket, e-mail-címeket, helyadatokat, fotókat, névjegyeket vagy más személyes adatot."
+],
+[
+"Ami a készüléken marad",
+"A csillagok, kupák, mentett játszmák és beállítások (hang, rezgés, nyelv) csak a készüléken tárolódnak, hozzánk soha nem kerülnek. A gyerek által a profilhoz választott keresztnév és állat, valamint az emlékeztetők időpontjai is a készüléken maradnak. Az emlékeztetők az iOS által ütemezett helyi értesítések. Az app törlésével ezek az adatok is törlődnek; a(z) Beállítások menü „Eredmények törlése” pontjával is törölhetők."
+],
+[
+"Vásárlás",
+"A választható teljes verzió egyszeri, appon belüli vásárlás, amelyet az Apple kezel. A fizetési adatokat sosem látjuk. Annak ellenőrzésére, hogy a teljes verziót megvették-e, az app a RevenueCat szolgáltatást használja. A RevenueCat egy véletlenszerű, névtelen alkalmazásazonosítót és az Apple vásárlási igazolását kapja meg. Ez nem kapcsolódik a személyazonossághoz, és csak a teljes verzió feloldására és visszaállítására szolgál. A RevenueCat adatvédelmi irányelvei: https://www.revenuecat.com/privacy"
+],
+[
+"Gyerekek adatvédelme",
+"Az app gyerekeknek készült, és betartja az amerikai COPPA-t és a GDPR gyerekekre vonatkozó szabályait. Tudatosan nem gyűjtünk személyes adatot gyerekektől. A vásárlás és az appból kivezető linkek szülői zár mögött vannak, ahol egy felnőttnek meg kell oldania egy szorzást."
+],
+[
+"Harmadik felek",
+"Az appban nincs harmadik féltől származó reklám, elemzés vagy közösségi média. A fenti vásárlás-ellenőrzésen kívül az app nem csatlakozik az internethez."
+],
+[
+"Jogaid",
+"Mivel nincs rólad vagy a gyerekedről személyes adatunk, nincs mit kiadni, javítani vagy törölni. Ha kérdésed van, írj nekünk."
+],
+[
+"Változások",
+"Ha az irányelvek változnak, frissítjük ezt az oldalt és a fenti dátumot."
+],
+[
+"Kapcsolat",
+"Adatvédelmi kérdések: {EMAIL}"
+]
+]
+},
+"ro": {
+"title": "Politica de confidențialitate",
+"date": "În vigoare din 9 decembrie 2026",
+"s": [
+[
+"Pe scurt",
+"Șah Ușor este făcut pentru copii. Nu are reclame, conturi, analize sau urmărire. Nu colectăm nume, adrese de e-mail, locații, fotografii, contacte sau alte date personale."
+],
+[
+"Ce rămâne pe dispozitiv",
+"Stelele, trofeele, partidele salvate și setările (sunet, vibrații, limbă) sunt păstrate doar pe dispozitiv și nu ne sunt trimise niciodată. Prenumele și animalul alese de copil pentru profil și orele mementourilor rămân tot pe dispozitiv. Mementourile sunt notificări locale programate de iOS. Ștergerea aplicației șterge aceste date; le puteți șterge și cu „Resetează progresul” din Setări."
+],
+[
+"Cumpărături",
+"Versiunea completă, opțională, este o achiziție unică în aplicație, procesată de Apple. Nu vedem niciodată datele de plată. Pentru a verifica dacă versiunea completă a fost cumpărată, aplicația folosește serviciul RevenueCat. RevenueCat primește un ID de aplicație aleatoriu și anonim și dovada de cumpărare de la Apple. Acestea nu sunt legate de identitatea dvs. și sunt folosite doar pentru deblocarea și restaurarea versiunii complete. Politica de confidențialitate RevenueCat: https://www.revenuecat.com/privacy"
+],
+[
+"Confidențialitatea copiilor",
+"Aplicația este făcută pentru copii și respectă legea americană COPPA și regulile GDPR pentru copii. Nu colectăm intenționat date personale de la copii. Cumpărăturile și linkurile care duc în afara aplicației sunt protejate de o verificare pentru părinți, în care un adult rezolvă o înmulțire."
+],
+[
+"Terți",
+"Aplicația nu are reclame, analize sau rețele sociale de la terți. În afară de verificarea cumpărăturii descrisă mai sus, aplicația nu se conectează la internet."
+],
+[
+"Drepturile dvs.",
+"Pentru că nu deținem date personale despre dvs. sau copilul dvs., nu există nimic de accesat, corectat sau șters. Dacă aveți întrebări, scrieți-ne."
+],
+[
+"Modificări",
+"Dacă politica se schimbă, vom actualiza această pagină și data de mai sus."
+],
+[
+"Contact",
+"Întrebări despre confidențialitate: {EMAIL}"
+]
+]
+},
+"hr": {
+"title": "Pravila privatnosti",
+"date": "Na snazi od 9. prosinca 2026.",
+"s": [
+[
+"Ukratko",
+"Lagani Šah napravljen je za djecu. Nema reklama, računa, analitike ni praćenja. Ne prikupljamo imena, e-adrese, lokacije, fotografije, kontakte ni druge osobne podatke."
+],
+[
+"Što ostaje na uređaju",
+"Zvjezdice, pehari, spremljene partije i postavke (zvuk, vibracija, jezik) spremaju se samo na uređaju i nikad nam se ne šalju. Ime i životinja koje dijete odabere za profil te vremena podsjetnika također ostaju na uređaju. Podsjetnici su lokalne obavijesti koje zakazuje iOS. Brisanjem aplikacije brišu se i ti podaci; možete ih obrisati i opcijom „Poništi napredak“ u izborniku Postavke."
+],
+[
+"Kupnje",
+"Neobavezna puna verzija jednokratna je kupnja unutar aplikacije koju obrađuje Apple. Nikad ne vidimo podatke o plaćanju. Kako bi provjerila je li puna verzija kupljena, aplikacija koristi uslugu RevenueCat. RevenueCat dobiva nasumični, anonimni ID aplikacije i potvrdu o kupnji od Applea. To nije povezano s vašim identitetom i služi samo za otključavanje i vraćanje pune verzije. Pravila privatnosti usluge RevenueCat: https://www.revenuecat.com/privacy"
+],
+[
+"Privatnost djece",
+"Aplikacija je napravljena za djecu i poštuje američki zakon COPPA i pravila GDPR-a za djecu. Svjesno ne prikupljamo osobne podatke djece. Kupnje i poveznice izvan aplikacije zaštićene su roditeljskom provjerom u kojoj odrasla osoba rješava zadatak množenja."
+],
+[
+"Treće strane",
+"U aplikaciji nema reklama, analitike ni društvenih mreža trećih strana. Osim gore opisane provjere kupnje, aplikacija se ne spaja na internet."
+],
+[
+"Vaša prava",
+"Budući da nemamo osobne podatke o vama ni o vašem djetetu, nema se čemu pristupiti, ispraviti ni obrisati. Ako imate pitanje, javite nam se."
+],
+[
+"Promjene",
+"Ako se pravila promijene, ažurirat ćemo ovu stranicu i datum iznad."
+],
+[
+"Kontakt",
+"Pitanja o privatnosti: {EMAIL}"
+]
+]
+},
+"sl": {
+"title": "Pravilnik o zasebnosti",
+"date": "Velja od 9. decembra 2026",
+"s": [
+[
+"Povzetek",
+"Lahki Šah je narejen za otroke. Nima oglasov, računov, analitike ali sledenja. Ne zbiramo imen, e-poštnih naslovov, lokacij, fotografij, stikov ali drugih osebnih podatkov."
+],
+[
+"Kaj ostane v napravi",
+"Zvezdice, pokali, shranjene partije in nastavitve (zvok, vibriranje, jezik) se hranijo samo v napravi in nam jih nikoli ne pošljete. Ime in žival, ki ju otrok izbere za profil, ter časi opomnikov prav tako ostanejo v napravi. Opomniki so lokalna obvestila, ki jih načrtuje iOS. Z izbrisom aplikacije se podatki izbrišejo; izbrišete jih lahko tudi z možnostjo »Ponastavi napredek« v razdelku Nastavitve."
+],
+[
+"Nakupi",
+"Neobvezna polna različica je enkratni nakup v aplikaciji, ki ga obdela Apple. Plačilnih podatkov nikoli ne vidimo. Za preverjanje, ali je bila polna različica kupljena, aplikacija uporablja storitev RevenueCat. RevenueCat prejme naključen, anonimen ID aplikacije in potrdilo o nakupu od Appla. To ni povezano z vašo identiteto in služi samo za odklep in obnovitev polne različice. Pravilnik o zasebnosti RevenueCat: https://www.revenuecat.com/privacy"
+],
+[
+"Zasebnost otrok",
+"Aplikacija je narejena za otroke in upošteva ameriški zakon COPPA ter pravila GDPR za otroke. Osebnih podatkov otrok zavestno ne zbiramo. Nakupi in povezave iz aplikacije so za starševsko zaporo, kjer mora odrasla oseba rešiti račun množenja."
+],
+[
+"Tretje osebe",
+"V aplikaciji ni oglasov, analitike ali družbenih omrežij tretjih oseb. Razen zgoraj opisanega preverjanja nakupa se aplikacija ne povezuje z internetom."
+],
+[
+"Vaše pravice",
+"Ker o vas ali vašem otroku nimamo osebnih podatkov, ni ničesar za vpogled, popravek ali izbris. Če imate vprašanje, nam pišite."
+],
+[
+"Spremembe",
+"Če se pravilnik spremeni, bomo posodobili to stran in datum zgoraj."
+],
+[
+"Stik",
+"Vprašanja o zasebnosti: {EMAIL}"
+]
+]
+},
+"el": {
+"title": "Πολιτική απορρήτου",
+"date": "Ισχύει από 9 Δεκεμβρίου 2026",
+"s": [
+[
+"Σε συντομία",
+"Το Εύκολο Σκάκι είναι φτιαγμένο για παιδιά. Δεν έχει διαφημίσεις, λογαριασμούς, αναλύσεις ή παρακολούθηση. Δεν συλλέγουμε ονόματα, email, τοποθεσίες, φωτογραφίες, επαφές ή άλλα προσωπικά δεδομένα."
+],
+[
+"Τι μένει στη συσκευή",
+"Τα αστέρια, τα κύπελλα, τα αποθηκευμένα παιχνίδια και οι ρυθμίσεις (ήχος, δόνηση, γλώσσα) αποθηκεύονται μόνο στη συσκευή και δεν μας στέλνονται ποτέ. Το όνομα και το ζωάκι που διαλέγει το παιδί για το προφίλ, καθώς και οι ώρες των υπενθυμίσεων, μένουν επίσης στη συσκευή. Οι υπενθυμίσεις είναι τοπικές ειδοποιήσεις που προγραμματίζει το iOS. Αν διαγράψετε την εφαρμογή, διαγράφονται και τα δεδομένα· μπορείτε επίσης να τα σβήσετε με την επιλογή «Μηδενισμός προόδου» στις Ρυθμίσεις."
+],
+[
+"Αγορές",
+"Η προαιρετική πλήρης έκδοση είναι μια εφάπαξ αγορά μέσα στην εφαρμογή που τη διαχειρίζεται η Apple. Δεν βλέπουμε ποτέ τα στοιχεία πληρωμής. Για να ελέγξει αν αγοράστηκε η πλήρης έκδοση, η εφαρμογή χρησιμοποιεί την υπηρεσία RevenueCat. Η RevenueCat λαμβάνει ένα τυχαίο, ανώνυμο αναγνωριστικό εφαρμογής και την απόδειξη αγοράς από την Apple. Αυτά δεν συνδέονται με την ταυτότητά σας και χρησιμοποιούνται μόνο για το ξεκλείδωμα και την επαναφορά της πλήρους έκδοσης. Πολιτική απορρήτου της RevenueCat: https://www.revenuecat.com/privacy"
+],
+[
+"Απόρρητο των παιδιών",
+"Η εφαρμογή είναι φτιαγμένη για παιδιά και τηρεί τον αμερικανικό νόμο COPPA και τους κανόνες του GDPR για τα παιδιά. Δεν συλλέγουμε εν γνώσει μας προσωπικά δεδομένα παιδιών. Οι αγορές και οι σύνδεσμοι εκτός εφαρμογής προστατεύονται από έλεγχο γονέα, όπου ένας ενήλικας λύνει έναν πολλαπλασιασμό."
+],
+[
+"Τρίτοι",
+"Η εφαρμογή δεν έχει διαφημίσεις, αναλύσεις ή μέσα κοινωνικής δικτύωσης τρίτων. Εκτός από τον έλεγχο αγοράς που περιγράφεται παραπάνω, η εφαρμογή δεν συνδέεται στο ίντερνετ."
+],
+[
+"Τα δικαιώματά σας",
+"Επειδή δεν έχουμε προσωπικά δεδομένα για εσάς ή το παιδί σας, δεν υπάρχει τίποτα για πρόσβαση, διόρθωση ή διαγραφή. Αν έχετε ερώτηση, γράψτε μας."
+],
+[
+"Αλλαγές",
+"Αν αλλάξει η πολιτική, θα ενημερώσουμε αυτή τη σελίδα και την ημερομηνία παραπάνω."
+],
+[
+"Επικοινωνία",
+"Ερωτήσεις για το απόρρητο: {EMAIL}"
+]
+]
+},
+"uk": {
+"title": "Політика конфіденційності",
+"date": "Діє з 9 грудня 2026 р.",
+"s": [
+[
+"Коротко",
+"Легкі шахи створено для дітей. Тут немає реклами, акаунтів, аналітики й стеження. Ми не збираємо імена, електронні адреси, місцеположення, фото, контакти чи інші персональні дані."
+],
+[
+"Що лишається на пристрої",
+"Зірочки, кубки, збережені партії та налаштування (звук, вібрація, мова) зберігаються лише на пристрої й ніколи не надсилаються нам. Ім'я та звірятко, які дитина обирає для профілю, і час нагадувань теж лишаються на пристрої. Нагадування — це локальні сповіщення, які планує iOS. Якщо видалити застосунок, ці дані зникнуть; також їх можна стерти кнопкою «Скинути прогрес» у розділі Налаштування."
+],
+[
+"Покупки",
+"Необов'язкова повна версія — це разова покупка в застосунку, яку обробляє Apple. Ми ніколи не бачимо платіжних даних. Щоб перевірити, чи куплено повну версію, застосунок використовує сервіс RevenueCat. RevenueCat отримує випадковий анонімний ідентифікатор застосунку та підтвердження покупки від Apple. Це не пов'язано з вашою особою і використовується лише для відкриття та відновлення повної версії. Політика конфіденційності RevenueCat: https://www.revenuecat.com/privacy"
+],
+[
+"Конфіденційність дітей",
+"Застосунок створено для дітей, він дотримується американського закону COPPA та правил GDPR щодо дітей. Ми свідомо не збираємо персональні дані дітей. Покупки та посилання за межі застосунку захищені батьківським контролем, де дорослий має розв'язати приклад на множення."
+],
+[
+"Треті сторони",
+"У застосунку немає реклами, аналітики чи соцмереж третіх сторін. Окрім описаної вище перевірки покупки, застосунок не під'єднується до інтернету."
+],
+[
+"Ваші права",
+"Оскільки ми не маємо персональних даних про вас чи вашу дитину, немає чого надавати, виправляти чи видаляти. Якщо маєте запитання, напишіть нам."
+],
+[
+"Зміни",
+"Якщо політика зміниться, ми оновимо цю сторінку й дату вгорі."
+],
+[
+"Контакти",
+"Питання щодо конфіденційності: {EMAIL}"
+]
+]
+},
+"ca": {
+"title": "Política de privacitat",
+"date": "Vigent des del 9 de desembre de 2026",
+"s": [
+[
+"Resum",
+"Escacs Fàcils està fet per a infants. No té anuncis, comptes, analítiques ni seguiment. No recollim noms, adreces electròniques, ubicacions, fotos, contactes ni cap altra dada personal."
+],
+[
+"Què es queda al dispositiu",
+"Les estrelles, els trofeus, les partides desades i els ajustos (so, vibració, idioma) només es guarden al dispositiu i mai no ens arriben. El nom i l'animal que l'infant tria per al perfil i les hores dels recordatoris també es queden al dispositiu. Els recordatoris són notificacions locals que programa l'iOS. Si elimineu l'app, s'eliminen aquestes dades; també les podeu esborrar amb «Restableix el progrés» a Configuració."
+],
+[
+"Compres",
+"La versió completa opcional és una compra única dins l'app gestionada per Apple. Mai no veiem les dades de pagament. Per comprovar si s'ha comprat la versió completa, l'app fa servir el servei RevenueCat. RevenueCat rep un identificador d'app aleatori i anònim i el comprovant de compra d'Apple. Això no està vinculat a la vostra identitat i només serveix per desbloquejar i restaurar la versió completa. Política de privacitat de RevenueCat: https://www.revenuecat.com/privacy"
+],
+[
+"Privacitat dels infants",
+"L'app està pensada per a infants i compleix la llei nord-americana COPPA i les normes del RGPD per a infants. No recollim conscientment dades personals d'infants. Les compres i els enllaços que surten de l'app estan protegits per un control parental en què un adult ha de resoldre una multiplicació."
+],
+[
+"Tercers",
+"L'app no té anuncis, analítiques ni xarxes socials de tercers. A part de la comprovació de compra descrita més amunt, l'app no es connecta a internet."
+],
+[
+"Els vostres drets",
+"Com que no tenim dades personals vostres ni del vostre infant, no hi ha res a consultar, corregir o esborrar. Si teniu cap pregunta, escriviu-nos."
+],
+[
+"Canvis",
+"Si aquesta política canvia, actualitzarem aquesta pàgina i la data de dalt."
+],
+[
+"Contacte",
+"Preguntes sobre privacitat: {EMAIL}"
+]
+]
+},
+"pt-PT": {
+"title": "Política de privacidade",
+"date": "Em vigor desde 9 de dezembro de 2026",
+"s": [
+[
+"Resumo",
+"O Xadrez Fácil foi feito para crianças. Não tem anúncios, contas, análises nem rastreio. Não recolhemos nomes, endereços de e-mail, localizações, fotografias, contactos nem quaisquer outros dados pessoais."
+],
+[
+"O que fica no dispositivo",
+"As estrelas, os troféus, os jogos guardados e as definições (som, vibração, idioma) ficam apenas no dispositivo e nunca nos são enviados. O nome e o animal que a criança escolhe para o perfil e as horas dos lembretes também ficam no dispositivo. Os lembretes são notificações locais agendadas pelo iOS. Ao apagar a app, estes dados são apagados; também os pode apagar com «Repor progresso» em Definições."
+],
+[
+"Compras",
+"A versão completa opcional é uma compra única na app, processada pela Apple. Nunca vemos os seus dados de pagamento. Para verificar se a versão completa foi comprada, a app usa o serviço RevenueCat. A RevenueCat recebe um identificador de app aleatório e anónimo e o comprovativo de compra da Apple. Isto não está associado à sua identidade e serve apenas para desbloquear e restaurar a versão completa. Política de privacidade da RevenueCat: https://www.revenuecat.com/privacy"
+],
+[
+"Privacidade das crianças",
+"A app foi feita para crianças e cumpre a lei norte-americana COPPA e as regras do RGPD para crianças. Não recolhemos intencionalmente dados pessoais de crianças. As compras e as ligações para fora da app estão protegidas por um controlo parental em que um adulto resolve uma multiplicação."
+],
+[
+"Terceiros",
+"A app não tem anúncios, análises nem redes sociais de terceiros. Além da verificação de compra descrita acima, a app não se liga à internet."
+],
+[
+"Os seus direitos",
+"Como não temos dados pessoais seus nem da sua criança, não há nada para consultar, corrigir ou apagar. Se tiver alguma dúvida, escreva-nos."
+],
+[
+"Alterações",
+"Se esta política mudar, atualizaremos esta página e a data acima."
+],
+[
+"Contacto",
+"Questões sobre privacidade: {EMAIL}"
+]
+]
+},
+"id": {
+"title": "Kebijakan Privasi",
+"date": "Berlaku sejak 9 Desember 2026",
+"s": [
+[
+"Ringkasan",
+"Catur Mudah dibuat untuk anak-anak. Tidak ada iklan, akun, analitik, atau pelacakan. Kami tidak mengumpulkan nama, alamat email, lokasi, foto, kontak, atau data pribadi lainnya."
+],
+[
+"Yang tetap di perangkat",
+"Bintang, piala, permainan tersimpan, dan pengaturan (suara, getar, bahasa) hanya disimpan di perangkat dan tidak pernah dikirim kepada kami. Nama dan hewan yang dipilih anak untuk profil serta jam pengingat juga tetap di perangkat. Pengingat adalah notifikasi lokal yang dijadwalkan iOS. Menghapus aplikasi akan menghapus data ini; Anda juga bisa menghapusnya lewat “Atur ulang kemajuan” di Pengaturan."
+],
+[
+"Pembelian",
+"Versi lengkap yang opsional adalah pembelian sekali bayar di dalam aplikasi yang diproses Apple. Kami tidak pernah melihat data pembayaran Anda. Untuk memeriksa apakah versi lengkap sudah dibeli, aplikasi memakai layanan RevenueCat. RevenueCat menerima ID aplikasi acak yang anonim dan bukti pembelian dari Apple. Data ini tidak terkait dengan identitas Anda dan hanya dipakai untuk membuka dan memulihkan versi lengkap. Kebijakan privasi RevenueCat: https://www.revenuecat.com/privacy"
+],
+[
+"Privasi anak",
+"Aplikasi ini dibuat untuk anak dan mematuhi COPPA (AS) serta aturan GDPR untuk anak. Kami tidak dengan sengaja mengumpulkan data pribadi anak. Pembelian dan tautan ke luar aplikasi dilindungi gerbang orang tua yang meminta orang dewasa menjawab soal perkalian."
+],
+[
+"Pihak ketiga",
+"Tidak ada iklan, analitik, atau media sosial pihak ketiga di aplikasi. Selain pemeriksaan pembelian di atas, aplikasi tidak terhubung ke internet."
+],
+[
+"Hak Anda",
+"Karena kami tidak menyimpan data pribadi Anda atau anak Anda, tidak ada yang perlu diakses, diperbaiki, atau dihapus. Jika ada pertanyaan, hubungi kami."
+],
+[
+"Perubahan",
+"Jika kebijakan ini berubah, kami akan memperbarui halaman ini dan tanggal di atas."
+],
+[
+"Kontak",
+"Pertanyaan tentang privasi: {EMAIL}"
+]
+]
+},
+"ms": {
+"title": "Dasar Privasi",
+"date": "Berkuat kuasa mulai 9 Disember 2026",
+"s": [
+[
+"Ringkasan",
+"Catur Mudah dibina untuk kanak-kanak. Tiada iklan, akaun, analitik atau penjejakan. Kami tidak mengumpul nama, alamat e-mel, lokasi, foto, kenalan atau sebarang data peribadi lain."
+],
+[
+"Apa yang kekal dalam peranti",
+"Bintang, trofi, permainan yang disimpan dan tetapan (bunyi, getaran, bahasa) disimpan dalam peranti sahaja dan tidak pernah dihantar kepada kami. Nama dan haiwan yang dipilih anak untuk profil serta waktu peringatan juga kekal dalam peranti. Peringatan ialah pemberitahuan setempat yang dijadualkan oleh iOS. Memadam aplikasi akan memadam data ini; anda juga boleh memadamnya melalui “Set semula kemajuan” dalam Tetapan."
+],
+[
+"Pembelian",
+"Versi penuh yang pilihan ialah pembelian sekali dalam aplikasi yang diuruskan oleh Apple. Kami tidak pernah melihat butiran pembayaran anda. Untuk menyemak sama ada versi penuh telah dibeli, aplikasi menggunakan perkhidmatan RevenueCat. RevenueCat menerima ID aplikasi rawak tanpa nama dan resit pembelian daripada Apple. Ia tidak dikaitkan dengan identiti anda dan hanya digunakan untuk membuka dan memulihkan versi penuh. Dasar privasi RevenueCat: https://www.revenuecat.com/privacy"
+],
+[
+"Privasi kanak-kanak",
+"Aplikasi ini direka untuk kanak-kanak dan mematuhi COPPA (AS) serta peraturan GDPR untuk kanak-kanak. Kami tidak sengaja mengumpul data peribadi kanak-kanak. Pembelian dan pautan ke luar aplikasi dilindungi pintu ibu bapa yang meminta orang dewasa menjawab soalan darab."
+],
+[
+"Pihak ketiga",
+"Tiada iklan, analitik atau media sosial pihak ketiga dalam aplikasi. Selain semakan pembelian di atas, aplikasi tidak bersambung ke internet."
+],
+[
+"Hak anda",
+"Oleh sebab kami tidak menyimpan data peribadi anda atau anak anda, tiada apa-apa untuk diakses, dibetulkan atau dipadam. Jika ada soalan, hubungi kami."
+],
+[
+"Perubahan",
+"Jika dasar ini berubah, kami akan mengemas kini halaman ini dan tarikh di atas."
+],
+[
+"Hubungi",
+"Soalan tentang privasi: {EMAIL}"
+]
+]
+},
+"vi": {
+"title": "Chính sách quyền riêng tư",
+"date": "Có hiệu lực từ ngày 9 tháng 12 năm 2026",
+"s": [
+[
+"Tóm tắt",
+"Cờ Vua Dễ được làm cho trẻ em. Không có quảng cáo, tài khoản, phân tích hay theo dõi. Chúng tôi không thu thập tên, email, vị trí, ảnh, danh bạ hay bất kỳ dữ liệu cá nhân nào khác."
+],
+[
+"Những gì ở lại trên máy",
+"Ngôi sao, cúp, ván cờ đã lưu và cài đặt (âm thanh, rung, ngôn ngữ) chỉ được lưu trên máy và không bao giờ gửi cho chúng tôi. Tên và con vật bé chọn cho hồ sơ cùng giờ nhắc nhở cũng ở lại trên máy. Nhắc nhở là thông báo cục bộ do iOS lên lịch. Xóa ứng dụng sẽ xóa các dữ liệu này; bạn cũng có thể xóa bằng “Đặt lại tiến độ” trong Cài đặt."
+],
+[
+"Mua hàng",
+"Bản đầy đủ (không bắt buộc) là giao dịch mua một lần trong ứng dụng do Apple xử lý. Chúng tôi không bao giờ thấy thông tin thanh toán của bạn. Để kiểm tra bản đầy đủ đã được mua hay chưa, ứng dụng dùng dịch vụ RevenueCat. RevenueCat nhận một mã ứng dụng ngẫu nhiên, ẩn danh và biên nhận mua hàng từ Apple. Thông tin này không gắn với danh tính của bạn và chỉ dùng để mở khóa và khôi phục bản đầy đủ. Chính sách quyền riêng tư của RevenueCat: https://www.revenuecat.com/privacy"
+],
+[
+"Quyền riêng tư của trẻ",
+"Ứng dụng được làm cho trẻ em và tuân thủ luật COPPA của Mỹ cùng các quy định GDPR dành cho trẻ em. Chúng tôi không cố ý thu thập dữ liệu cá nhân của trẻ. Việc mua hàng và các liên kết ra ngoài ứng dụng được bảo vệ bằng cổng phụ huynh, yêu cầu người lớn giải một phép nhân."
+],
+[
+"Bên thứ ba",
+"Ứng dụng không có quảng cáo, phân tích hay mạng xã hội của bên thứ ba. Ngoài việc kiểm tra mua hàng nói trên, ứng dụng không kết nối internet."
+],
+[
+"Quyền của bạn",
+"Vì chúng tôi không giữ dữ liệu cá nhân nào của bạn hay của bé, nên không có gì để truy cập, sửa hay xóa. Nếu có câu hỏi, hãy liên hệ với chúng tôi."
+],
+[
+"Thay đổi",
+"Nếu chính sách thay đổi, chúng tôi sẽ cập nhật trang này và ngày ở trên."
+],
+[
+"Liên hệ",
+"Câu hỏi về quyền riêng tư: {EMAIL}"
+]
+]
+},
+"th": {
+"title": "นโยบายความเป็นส่วนตัว",
+"date": "มีผลตั้งแต่วันที่ 9 ธันวาคม 2026",
+"s": [
+[
+"สรุป",
+"หมากรุกง่ายๆ ทำขึ้นสำหรับเด็ก ไม่มีโฆษณา ไม่มีบัญชี ไม่มีการวิเคราะห์ และไม่มีการติดตาม เราไม่เก็บชื่อ อีเมล ตำแหน่ง รูปภาพ รายชื่อติดต่อ หรือข้อมูลส่วนตัวอื่นใด"
+],
+[
+"ข้อมูลที่อยู่ในเครื่อง",
+"ดาว ถ้วยรางวัล เกมที่บันทึกไว้ และการตั้งค่า (เสียง การสั่น ภาษา) เก็บไว้ในเครื่องเท่านั้นและไม่เคยส่งมาให้เรา ชื่อและสัตว์ที่เด็กเลือกสำหรับโปรไฟล์ รวมถึงเวลาแจ้งเตือน ก็อยู่ในเครื่องเช่นกัน การแจ้งเตือนเป็นการแจ้งเตือนในเครื่องที่ iOS ตั้งเวลาไว้ การลบแอปจะลบข้อมูลเหล่านี้ หรือจะล้างด้วย “รีเซ็ตความคืบหน้า” ในการตั้งค่าก็ได้"
+],
+[
+"การซื้อ",
+"เวอร์ชันเต็มเป็นการซื้อในแอปครั้งเดียวที่ไม่บังคับ ซึ่ง Apple เป็นผู้ดำเนินการ เราไม่เคยเห็นข้อมูลการชำระเงินของคุณ เพื่อตรวจสอบว่าซื้อเวอร์ชันเต็มแล้วหรือยัง แอปใช้บริการ RevenueCat ซึ่งได้รับรหัสแอปแบบสุ่มที่ไม่ระบุตัวตนและหลักฐานการซื้อจาก Apple ข้อมูลนี้ไม่เชื่อมโยงกับตัวตนของคุณ และใช้เพื่อปลดล็อกและกู้คืนเวอร์ชันเต็มเท่านั้น นโยบายความเป็นส่วนตัวของ RevenueCat: https://www.revenuecat.com/privacy"
+],
+[
+"ความเป็นส่วนตัวของเด็ก",
+"แอปนี้ออกแบบมาสำหรับเด็ก และปฏิบัติตามกฎหมาย COPPA ของสหรัฐฯ และกฎ GDPR สำหรับเด็ก เราไม่เก็บข้อมูลส่วนตัวของเด็กโดยเจตนา การซื้อและลิงก์ที่ออกจากแอปอยู่หลังด่านผู้ปกครองที่ให้ผู้ใหญ่ตอบโจทย์คูณ"
+],
+[
+"บุคคลที่สาม",
+"ในแอปไม่มีโฆษณา การวิเคราะห์ หรือโซเชียลมีเดียจากบุคคลที่สาม นอกจากการตรวจสอบการซื้อข้างต้นแล้ว แอปไม่ได้เชื่อมต่ออินเทอร์เน็ต"
+],
+[
+"สิทธิ์ของคุณ",
+"เนื่องจากเราไม่มีข้อมูลส่วนตัวของคุณหรือบุตรหลาน จึงไม่มีสิ่งใดให้เข้าถึง แก้ไข หรือลบ หากมีคำถาม ติดต่อเราได้เลย"
+],
+[
+"การเปลี่ยนแปลง",
+"หากนโยบายนี้เปลี่ยน เราจะอัปเดตหน้านี้และวันที่ด้านบน"
+],
+[
+"ติดต่อ",
+"คำถามเรื่องความเป็นส่วนตัว: {EMAIL}"
+]
+]
+},
+"hi": {
+"title": "गोपनीयता नीति",
+"date": "9 दिसंबर 2026 से लागू",
+"s": [
+[
+"सारांश",
+"आसान शतरंज बच्चों के लिए बना है। इसमें न विज्ञापन हैं, न अकाउंट, न एनालिटिक्स, न ट्रैकिंग। हम नाम, ईमेल, लोकेशन, फ़ोटो, कॉन्टैक्ट या कोई और निजी जानकारी इकट्ठा नहीं करते।"
+],
+[
+"डिवाइस पर क्या रहता है",
+"सितारे, ट्रॉफ़ियाँ, सेव किए गए खेल और सेटिंग्स (आवाज़, कंपन, भाषा) सिर्फ़ आपके डिवाइस पर रहते हैं और हमें कभी नहीं भेजे जाते। बच्चा प्रोफ़ाइल के लिए जो नाम और जानवर चुनता है, और रिमाइंडर का समय भी डिवाइस पर ही रहता है। रिमाइंडर iOS द्वारा तय की गई लोकल सूचनाएँ हैं। ऐप हटाने पर यह डेटा भी हट जाता है; आप सेटिंग्स में ‘प्रगति रीसेट करें’ से भी इसे मिटा सकते हैं।"
+],
+[
+"ख़रीदारी",
+"पूरा वर्ज़न एक वैकल्पिक, एक बार की इन-ऐप ख़रीदारी है जिसे Apple संभालता है। हम आपकी भुगतान जानकारी कभी नहीं देखते। पूरा वर्ज़न ख़रीदा गया है या नहीं, यह जाँचने के लिए ऐप RevenueCat सेवा का इस्तेमाल करता है। RevenueCat को एक रैंडम, गुमनाम ऐप ID और Apple से ख़रीद की रसीद मिलती है। यह आपकी पहचान से नहीं जुड़ती और सिर्फ़ पूरा वर्ज़न खोलने और वापस लाने के लिए इस्तेमाल होती है। RevenueCat की गोपनीयता नीति: https://www.revenuecat.com/privacy"
+],
+[
+"बच्चों की गोपनीयता",
+"यह ऐप बच्चों के लिए बना है और अमेरिका के COPPA क़ानून और बच्चों से जुड़े GDPR नियमों का पालन करता है। हम जान-बूझकर बच्चों की निजी जानकारी इकट्ठा नहीं करते। ख़रीदारी और ऐप से बाहर जाने वाले लिंक माता-पिता के गेट के पीछे हैं, जहाँ किसी बड़े को गुणा का सवाल हल करना होता है।"
+],
+[
+"तीसरे पक्ष",
+"ऐप में किसी तीसरे पक्ष के विज्ञापन, एनालिटिक्स या सोशल मीडिया नहीं हैं। ऊपर बताई गई ख़रीद-जाँच के अलावा ऐप इंटरनेट से नहीं जुड़ता।"
+],
+[
+"आपके अधिकार",
+"क्योंकि हमारे पास आपकी या आपके बच्चे की कोई निजी जानकारी नहीं है, इसलिए देखने, सुधारने या मिटाने के लिए कुछ नहीं है। कोई सवाल हो तो हमें लिखें।"
+],
+[
+"बदलाव",
+"अगर यह नीति बदलती है, तो हम यह पेज और ऊपर की तारीख़ अपडेट करेंगे।"
+],
+[
+"संपर्क",
+"गोपनीयता से जुड़े सवाल: {EMAIL}"
+]
+]
+},
+"ar": {
+"title": "سياسة الخصوصية",
+"date": "سارية من 9 ديسمبر 2026",
+"s": [
+[
+"ملخص",
+"شطرنج سهل مصمَّم للأطفال. لا إعلانات ولا حسابات ولا تحليلات ولا تتبّع. لا نجمع الأسماء أو عناوين البريد الإلكتروني أو المواقع أو الصور أو جهات الاتصال أو أي معلومات شخصية أخرى."
+],
+[
+"ما يبقى على الجهاز",
+"تُحفظ النجوم والكؤوس والمباريات المحفوظة والإعدادات (الصوت والاهتزاز واللغة) على جهازك فقط ولا تُرسل إلينا أبدًا. ويبقى على الجهاز أيضًا الاسم والحيوان اللذان يختارهما طفلك للملف الشخصي ومواعيد التذكير. التذكيرات إشعارات محلية يجدولها نظام iOS. حذف التطبيق يحذف هذه البيانات، ويمكنك أيضًا مسحها عبر «مسح التقدّم» في الإعدادات."
+],
+[
+"المشتريات",
+"النسخة الكاملة الاختيارية عملية شراء واحدة داخل التطبيق تتولاها Apple. لا نرى بيانات الدفع أبدًا. للتحقق من شراء النسخة الكاملة يستخدم التطبيق خدمة RevenueCat، التي تتلقى معرّف تطبيق عشوائيًا ومجهولًا وإيصال الشراء من Apple. لا يرتبط ذلك بهويتك ويُستخدم فقط لفتح النسخة الكاملة واستعادتها. سياسة خصوصية RevenueCat: https://www.revenuecat.com/privacy"
+],
+[
+"خصوصية الأطفال",
+"التطبيق مصمَّم للأطفال ويلتزم بقانون COPPA الأمريكي وقواعد اللائحة العامة لحماية البيانات (GDPR) الخاصة بالأطفال. لا نجمع عن قصد أي معلومات شخصية من الأطفال. المشتريات والروابط التي تخرج من التطبيق محمية ببوابة للوالدين تطلب من شخص بالغ حل مسألة ضرب."
+],
+[
+"الأطراف الثالثة",
+"لا توجد في التطبيق إعلانات أو تحليلات أو وسائل تواصل اجتماعي من أطراف ثالثة. وباستثناء التحقق من الشراء المذكور أعلاه، لا يتصل التطبيق بالإنترنت."
+],
+[
+"حقوقك",
+"لأننا لا نحتفظ بأي معلومات شخصية عنك أو عن طفلك، فلا يوجد ما يمكن الاطلاع عليه أو تصحيحه أو حذفه. إذا كان لديك سؤال، راسلنا وسنرد عليك."
+],
+[
+"التغييرات",
+"إذا تغيّرت هذه السياسة، سنحدّث هذه الصفحة والتاريخ أعلاه."
+],
+[
+"التواصل",
+"أسئلة حول الخصوصية: {EMAIL}"
+]
+]
+},
+"he": {
+"title": "מדיניות פרטיות",
+"date": "בתוקף מ־9 בדצמבר 2026",
+"s": [
+[
+"בקצרה",
+"שחמט פשוט נבנה לילדים. אין בו פרסומות, חשבונות, ניתוח נתונים או מעקב. אנחנו לא אוספים שמות, כתובות אימייל, מיקום, תמונות, אנשי קשר או כל מידע אישי אחר."
+],
+[
+"מה נשאר במכשיר",
+"כוכבים, גביעים, משחקים שמורים והגדרות (צליל, רטט, שפה) נשמרים רק במכשיר ולעולם לא נשלחים אלינו. גם השם והחיה שהילד או הילדה בוחרים לפרופיל, וזמני התזכורות, נשארים במכשיר. התזכורות הן התראות מקומיות ש־iOS מתזמן. מחיקת האפליקציה מוחקת את המידע הזה; אפשר גם למחוק אותו בעזרת „איפוס ההתקדמות” בהגדרות."
+],
+[
+"רכישות",
+"הגרסה המלאה היא רכישה חד־פעמית ורשותית בתוך האפליקציה, שמטופלת על ידי Apple. אנחנו אף פעם לא רואים את פרטי התשלום. כדי לבדוק אם הגרסה המלאה נרכשה, האפליקציה משתמשת בשירות RevenueCat. RevenueCat מקבל מזהה אפליקציה אקראי ואנונימי ואת אישור הרכישה מ־Apple. המידע לא מקושר לזהות שלכם ומשמש רק לפתיחת הגרסה המלאה ולשחזורה. מדיניות הפרטיות של RevenueCat: https://www.revenuecat.com/privacy"
+],
+[
+"פרטיות ילדים",
+"האפליקציה נבנתה לילדים ועומדת בחוק COPPA האמריקאי ובכללי ה־GDPR לגבי ילדים. אנחנו לא אוספים ביודעין מידע אישי מילדים. רכישות וקישורים שיוצאים מהאפליקציה מוגנים בשער להורים, שבו מבוגר צריך לפתור תרגיל כפל."
+],
+[
+"צדדים שלישיים",
+"אין באפליקציה פרסומות, ניתוח נתונים או רשתות חברתיות של צד שלישי. מלבד בדיקת הרכישה שתוארה למעלה, האפליקציה לא מתחברת לאינטרנט."
+],
+[
+"הזכויות שלכם",
+"מכיוון שאין לנו מידע אישי עליכם או על ילדכם, אין מה לעיין בו, לתקן או למחוק. יש לכם שאלה? כתבו לנו ונענה."
+],
+[
+"שינויים",
+"אם המדיניות תשתנה, נעדכן את הדף הזה ואת התאריך למעלה."
+],
+[
+"יצירת קשר",
+"שאלות על פרטיות: {EMAIL}"
+]
+]
+},
+"bn": {
+"title": "গোপনীয়তা নীতি",
+"date": "৯ ডিসেম্বর ২০২৬ থেকে কার্যকর",
+"s": [
+[
+"সংক্ষেপে",
+"সহজ দাবা শিশুদের জন্য তৈরি। এতে কোনো বিজ্ঞাপন, অ্যাকাউন্ট, অ্যানালিটিক্স বা ট্র্যাকিং নেই। আমরা নাম, ইমেল, লোকেশন, ছবি, কন্ট্যাক্ট বা অন্য কোনো ব্যক্তিগত তথ্য সংগ্রহ করি না।"
+],
+[
+"ডিভাইসে যা থাকে",
+"তারা, ট্রফি, সেভ করা খেলা ও সেটিংস (শব্দ, কম্পন, ভাষা) শুধু আপনার ডিভাইসে থাকে, কখনো আমাদের কাছে পাঠানো হয় না। শিশু প্রোফাইলের জন্য যে নাম ও প্রাণী বেছে নেয় এবং রিমাইন্ডারের সময়ও ডিভাইসেই থাকে। রিমাইন্ডার হলো iOS-এর নির্ধারণ করা লোকাল নোটিফিকেশন। অ্যাপ মুছলে এসব তথ্যও মুছে যায়; সেটিংস-এ ‘অগ্রগতি রিসেট করুন’ দিয়েও মুছতে পারেন।"
+],
+[
+"কেনাকাটা",
+"পূর্ণ সংস্করণ একটি ঐচ্ছিক, একবারের ইন-অ্যাপ কেনাকাটা, যা Apple পরিচালনা করে। আমরা কখনো আপনার পেমেন্টের তথ্য দেখি না। পূর্ণ সংস্করণ কেনা হয়েছে কি না তা যাচাই করতে অ্যাপটি RevenueCat সেবা ব্যবহার করে। RevenueCat একটি এলোমেলো, বেনামি অ্যাপ আইডি আর Apple-এর কেনার রসিদ পায়। এটি আপনার পরিচয়ের সাথে যুক্ত নয় এবং শুধু পূর্ণ সংস্করণ খোলা ও ফিরিয়ে আনার জন্য ব্যবহৃত হয়। RevenueCat-এর গোপনীয়তা নীতি: https://www.revenuecat.com/privacy"
+],
+[
+"শিশুদের গোপনীয়তা",
+"অ্যাপটি শিশুদের জন্য তৈরি এবং যুক্তরাষ্ট্রের COPPA আইন ও শিশুদের জন্য GDPR-এর নিয়ম মেনে চলে। আমরা জেনেশুনে শিশুদের কোনো ব্যক্তিগত তথ্য সংগ্রহ করি না। কেনাকাটা ও অ্যাপের বাইরে যাওয়া লিংক অভিভাবকের গেটের পেছনে থাকে, যেখানে একজন বড়কে গুণের অঙ্ক কষতে হয়।"
+],
+[
+"তৃতীয় পক্ষ",
+"অ্যাপে তৃতীয় পক্ষের কোনো বিজ্ঞাপন, অ্যানালিটিক্স বা সোশ্যাল মিডিয়া নেই। উপরের কেনাকাটা যাচাই ছাড়া অ্যাপটি ইন্টারনেটে যুক্ত হয় না।"
+],
+[
+"আপনার অধিকার",
+"আমাদের কাছে আপনার বা আপনার শিশুর কোনো ব্যক্তিগত তথ্য নেই, তাই দেখার, সংশোধনের বা মোছার কিছু নেই। কোনো প্রশ্ন থাকলে আমাদের লিখুন।"
+],
+[
+"পরিবর্তন",
+"নীতি বদলালে আমরা এই পেজ ও উপরের তারিখ হালনাগাদ করব।"
+],
+[
+"যোগাযোগ",
+"গোপনীয়তা নিয়ে প্রশ্ন: {EMAIL}"
+]
+]
+},
+"mr": {
+"title": "गोपनीयता धोरण",
+"date": "9 डिसेंबर 2026 पासून लागू",
+"s": [
+[
+"थोडक्यात",
+"सोपे बुद्धिबळ मुलांसाठी बनवले आहे. यात जाहिराती, अकाउंट, ॲनालिटिक्स किंवा ट्रॅकिंग नाही. आम्ही नाव, ईमेल, ठिकाण, फोटो, संपर्क किंवा इतर कोणतीही वैयक्तिक माहिती गोळा करत नाही."
+],
+[
+"डिव्हाइसवर काय राहते",
+"तारे, ट्रॉफी, सेव्ह केलेले खेळ आणि सेटिंग्ज (आवाज, कंपन, भाषा) फक्त तुमच्या डिव्हाइसवर राहतात, आम्हाला कधीही पाठवले जात नाहीत. मूल प्रोफाइलसाठी निवडते ते नाव आणि प्राणी, तसेच रिमाइंडरच्या वेळाही डिव्हाइसवरच राहतात. रिमाइंडर म्हणजे iOS ने ठरवलेल्या लोकल सूचना. ॲप काढल्यावर ही माहितीही जाते; सेटिंग्ज मधील ‘प्रगती रीसेट करा’ वापरूनही ती पुसता येते."
+],
+[
+"खरेदी",
+"पूर्ण आवृत्ती ही ऐच्छिक, एकदाच करायची ॲप-मधील खरेदी आहे, जी Apple हाताळते. आम्ही तुमची पेमेंट माहिती कधीही पाहत नाही. पूर्ण आवृत्ती खरेदी झाली आहे का हे तपासण्यासाठी ॲप RevenueCat सेवा वापरते. RevenueCat ला एक यादृच्छिक, निनावी ॲप ID आणि Apple कडून खरेदीची पावती मिळते. ही माहिती तुमच्या ओळखीशी जोडलेली नसते आणि फक्त पूर्ण आवृत्ती उघडण्यासाठी व परत मिळवण्यासाठी वापरली जाते. RevenueCat चे गोपनीयता धोरण: https://www.revenuecat.com/privacy"
+],
+[
+"मुलांची गोपनीयता",
+"हे ॲप मुलांसाठी बनवले आहे आणि अमेरिकेचा COPPA कायदा व मुलांसाठीचे GDPR नियम पाळते. आम्ही जाणूनबुजून मुलांची वैयक्तिक माहिती गोळा करत नाही. खरेदी आणि ॲपबाहेर नेणाऱ्या लिंक पालकांच्या गेटमागे आहेत, जिथे मोठ्या व्यक्तीला गुणाकाराचे उदाहरण सोडवावे लागते."
+],
+[
+"तृतीय पक्ष",
+"ॲपमध्ये तृतीय पक्षाच्या जाहिराती, ॲनालिटिक्स किंवा सोशल मीडिया नाही. वर सांगितलेल्या खरेदी-तपासणीशिवाय ॲप इंटरनेटशी जोडले जात नाही."
+],
+[
+"तुमचे अधिकार",
+"आमच्याकडे तुमची किंवा तुमच्या मुलाची कोणतीही वैयक्तिक माहिती नाही, त्यामुळे पाहण्यासाठी, दुरुस्त करण्यासाठी किंवा पुसण्यासाठी काहीच नाही. काही प्रश्न असल्यास आम्हाला लिहा."
+],
+[
+"बदल",
+"हे धोरण बदलल्यास आम्ही हे पान आणि वरची तारीख अपडेट करू."
+],
+[
+"संपर्क",
+"गोपनीयतेबद्दल प्रश्न: {EMAIL}"
+]
+]
+},
+"gu": {
+"title": "ગોપનીયતા નીતિ",
+"date": "9 ડિસેમ્બર 2026થી અમલમાં",
+"s": [
+[
+"ટૂંકમાં",
+"સરળ શતરંજ બાળકો માટે બનાવેલી છે. તેમાં કોઈ જાહેરાત, એકાઉન્ટ, એનાલિટિક્સ કે ટ્રેકિંગ નથી. અમે નામ, ઈમેલ, લોકેશન, ફોટા, સંપર્કો કે બીજી કોઈ અંગત માહિતી એકઠી કરતા નથી."
+],
+[
+"ડિવાઇસ પર શું રહે છે",
+"તારા, ટ્રોફી, સેવ કરેલી રમતો અને સેટિંગ્સ (અવાજ, કંપન, ભાષા) ફક્ત તમારા ડિવાઇસ પર રહે છે અને ક્યારેય અમને મોકલાતાં નથી. બાળક પ્રોફાઇલ માટે જે નામ અને પ્રાણી પસંદ કરે છે, અને રિમાઇન્ડરના સમય પણ ડિવાઇસ પર જ રહે છે. રિમાઇન્ડર એ iOS દ્વારા નક્કી થતાં લોકલ નોટિફિકેશન છે. એપ કાઢી નાખવાથી આ માહિતી પણ નીકળી જાય છે; સેટિંગ્સમાં ‘પ્રગતિ રીસેટ કરો’ વડે પણ તેને ભૂંસી શકો છો."
+],
+[
+"ખરીદી",
+"પૂર્ણ વર્ઝન એક વૈકલ્પિક, એક જ વારની ઇન-એપ ખરીદી છે, જે Apple સંભાળે છે. અમે ક્યારેય તમારી ચુકવણીની માહિતી જોતા નથી. પૂર્ણ વર્ઝન ખરીદાયું છે કે નહીં તે ચકાસવા એપ RevenueCat સેવા વાપરે છે. RevenueCatને એક રેન્ડમ, અનામી એપ ID અને Apple તરફથી ખરીદીની રસીદ મળે છે. તે તમારી ઓળખ સાથે જોડાયેલી નથી અને ફક્ત પૂર્ણ વર્ઝન ખોલવા અને પાછું મેળવવા વપરાય છે. RevenueCatની ગોપનીયતા નીતિ: https://www.revenuecat.com/privacy"
+],
+[
+"બાળકોની ગોપનીયતા",
+"એપ બાળકો માટે બનાવેલી છે અને અમેરિકાના COPPA કાયદા તથા બાળકો માટેના GDPR નિયમોનું પાલન કરે છે. અમે જાણી જોઈને બાળકોની અંગત માહિતી એકઠી કરતા નથી. ખરીદી અને એપની બહાર લઈ જતી લિંક માતાપિતાના ગેટ પાછળ છે, જ્યાં કોઈ મોટાએ ગુણાકારનો દાખલો ઉકેલવો પડે છે."
+],
+[
+"ત્રીજા પક્ષો",
+"એપમાં ત્રીજા પક્ષની કોઈ જાહેરાત, એનાલિટિક્સ કે સોશિયલ મીડિયા નથી. ઉપર જણાવેલી ખરીદીની ચકાસણી સિવાય એપ ઇન્ટરનેટ સાથે જોડાતી નથી."
+],
+[
+"તમારા અધિકારો",
+"અમારી પાસે તમારી કે તમારા બાળકની કોઈ અંગત માહિતી નથી, તેથી જોવા, સુધારવા કે ભૂંસવા જેવું કંઈ નથી. કોઈ પ્રશ્ન હોય તો અમને લખો."
+],
+[
+"ફેરફારો",
+"આ નીતિ બદલાશે તો અમે આ પેજ અને ઉપરની તારીખ અપડેટ કરીશું."
+],
+[
+"સંપર્ક",
+"ગોપનીયતા અંગે પ્રશ્નો: {EMAIL}"
+]
+]
+},
+"pa": {
+"title": "ਪਰਦੇਦਾਰੀ ਨੀਤੀ",
+"date": "9 ਦਸੰਬਰ 2026 ਤੋਂ ਲਾਗੂ",
+"s": [
+[
+"ਸੰਖੇਪ ਵਿੱਚ",
+"ਆਸਾਨ ਸ਼ਤਰੰਜ ਬੱਚਿਆਂ ਲਈ ਬਣਾਈ ਗਈ ਹੈ। ਇਸ ਵਿੱਚ ਨਾ ਇਸ਼ਤਿਹਾਰ ਹਨ, ਨਾ ਖਾਤਾ, ਨਾ ਐਨਾਲਿਟਿਕਸ, ਨਾ ਟਰੈਕਿੰਗ। ਅਸੀਂ ਨਾਂ, ਈਮੇਲ, ਟਿਕਾਣਾ, ਫ਼ੋਟੋਆਂ, ਸੰਪਰਕ ਜਾਂ ਕੋਈ ਹੋਰ ਨਿੱਜੀ ਜਾਣਕਾਰੀ ਇਕੱਠੀ ਨਹੀਂ ਕਰਦੇ।"
+],
+[
+"ਡਿਵਾਈਸ ਉੱਤੇ ਕੀ ਰਹਿੰਦਾ ਹੈ",
+"ਤਾਰੇ, ਟਰਾਫ਼ੀਆਂ, ਸੰਭਾਲੀਆਂ ਖੇਡਾਂ ਅਤੇ ਸੈਟਿੰਗਾਂ (ਆਵਾਜ਼, ਕੰਬਣੀ, ਭਾਸ਼ਾ) ਸਿਰਫ਼ ਤੁਹਾਡੀ ਡਿਵਾਈਸ ਉੱਤੇ ਰਹਿੰਦੀਆਂ ਹਨ ਅਤੇ ਕਦੇ ਸਾਨੂੰ ਨਹੀਂ ਭੇਜੀਆਂ ਜਾਂਦੀਆਂ। ਬੱਚਾ ਪ੍ਰੋਫ਼ਾਈਲ ਲਈ ਜੋ ਨਾਂ ਅਤੇ ਜਾਨਵਰ ਚੁਣਦਾ ਹੈ, ਅਤੇ ਯਾਦ-ਦਹਾਨੀ ਦੇ ਸਮੇਂ ਵੀ ਡਿਵਾਈਸ ਉੱਤੇ ਹੀ ਰਹਿੰਦੇ ਹਨ। ਯਾਦ-ਦਹਾਨੀਆਂ iOS ਵੱਲੋਂ ਤੈਅ ਕੀਤੀਆਂ ਲੋਕਲ ਸੂਚਨਾਵਾਂ ਹਨ। ਐਪ ਮਿਟਾਉਣ ਨਾਲ ਇਹ ਜਾਣਕਾਰੀ ਵੀ ਮਿਟ ਜਾਂਦੀ ਹੈ; ਸੈਟਿੰਗਾਂ ਵਿੱਚ ‘ਤਰੱਕੀ ਰੀਸੈੱਟ ਕਰੋ’ ਨਾਲ ਵੀ ਇਸ ਨੂੰ ਮਿਟਾ ਸਕਦੇ ਹੋ।"
+],
+[
+"ਖ਼ਰੀਦਦਾਰੀ",
+"ਪੂਰਾ ਵਰਜ਼ਨ ਇੱਕ ਮਰਜ਼ੀ ਦੀ, ਇੱਕ ਵਾਰ ਦੀ ਇਨ-ਐਪ ਖ਼ਰੀਦ ਹੈ, ਜਿਸ ਨੂੰ Apple ਸੰਭਾਲਦਾ ਹੈ। ਅਸੀਂ ਕਦੇ ਤੁਹਾਡੀ ਭੁਗਤਾਨ ਜਾਣਕਾਰੀ ਨਹੀਂ ਦੇਖਦੇ। ਪੂਰਾ ਵਰਜ਼ਨ ਖ਼ਰੀਦਿਆ ਗਿਆ ਹੈ ਜਾਂ ਨਹੀਂ, ਇਹ ਜਾਂਚਣ ਲਈ ਐਪ RevenueCat ਸੇਵਾ ਵਰਤਦੀ ਹੈ। RevenueCat ਨੂੰ ਇੱਕ ਬੇਤਰਤੀਬ, ਗੁਮਨਾਮ ਐਪ ID ਅਤੇ Apple ਤੋਂ ਖ਼ਰੀਦ ਦੀ ਰਸੀਦ ਮਿਲਦੀ ਹੈ। ਇਹ ਤੁਹਾਡੀ ਪਛਾਣ ਨਾਲ ਨਹੀਂ ਜੁੜਦੀ ਅਤੇ ਸਿਰਫ਼ ਪੂਰਾ ਵਰਜ਼ਨ ਖੋਲ੍ਹਣ ਅਤੇ ਮੁੜ ਪ੍ਰਾਪਤ ਕਰਨ ਲਈ ਵਰਤੀ ਜਾਂਦੀ ਹੈ। RevenueCat ਦੀ ਪਰਦੇਦਾਰੀ ਨੀਤੀ: https://www.revenuecat.com/privacy"
+],
+[
+"ਬੱਚਿਆਂ ਦੀ ਪਰਦੇਦਾਰੀ",
+"ਐਪ ਬੱਚਿਆਂ ਲਈ ਬਣਾਈ ਗਈ ਹੈ ਅਤੇ ਅਮਰੀਕਾ ਦੇ COPPA ਕਾਨੂੰਨ ਅਤੇ ਬੱਚਿਆਂ ਲਈ GDPR ਨਿਯਮਾਂ ਦੀ ਪਾਲਣਾ ਕਰਦੀ ਹੈ। ਅਸੀਂ ਜਾਣ-ਬੁੱਝ ਕੇ ਬੱਚਿਆਂ ਦੀ ਨਿੱਜੀ ਜਾਣਕਾਰੀ ਇਕੱਠੀ ਨਹੀਂ ਕਰਦੇ। ਖ਼ਰੀਦਦਾਰੀ ਅਤੇ ਐਪ ਤੋਂ ਬਾਹਰ ਜਾਣ ਵਾਲੇ ਲਿੰਕ ਮਾਪਿਆਂ ਦੇ ਗੇਟ ਪਿੱਛੇ ਹਨ, ਜਿੱਥੇ ਕਿਸੇ ਵੱਡੇ ਨੂੰ ਗੁਣਾ ਦਾ ਸਵਾਲ ਹੱਲ ਕਰਨਾ ਪੈਂਦਾ ਹੈ।"
+],
+[
+"ਤੀਜੀਆਂ ਧਿਰਾਂ",
+"ਐਪ ਵਿੱਚ ਤੀਜੀ ਧਿਰ ਦੇ ਇਸ਼ਤਿਹਾਰ, ਐਨਾਲਿਟਿਕਸ ਜਾਂ ਸੋਸ਼ਲ ਮੀਡੀਆ ਨਹੀਂ ਹਨ। ਉੱਪਰ ਦੱਸੀ ਖ਼ਰੀਦ-ਜਾਂਚ ਤੋਂ ਇਲਾਵਾ ਐਪ ਇੰਟਰਨੈੱਟ ਨਾਲ ਨਹੀਂ ਜੁੜਦੀ।"
+],
+[
+"ਤੁਹਾਡੇ ਅਧਿਕਾਰ",
+"ਸਾਡੇ ਕੋਲ ਤੁਹਾਡੀ ਜਾਂ ਤੁਹਾਡੇ ਬੱਚੇ ਦੀ ਕੋਈ ਨਿੱਜੀ ਜਾਣਕਾਰੀ ਨਹੀਂ ਹੈ, ਇਸ ਲਈ ਦੇਖਣ, ਸੋਧਣ ਜਾਂ ਮਿਟਾਉਣ ਲਈ ਕੁਝ ਨਹੀਂ ਹੈ। ਕੋਈ ਸਵਾਲ ਹੋਵੇ ਤਾਂ ਸਾਨੂੰ ਲਿਖੋ।"
+],
+[
+"ਬਦਲਾਅ",
+"ਜੇ ਇਹ ਨੀਤੀ ਬਦਲਦੀ ਹੈ ਤਾਂ ਅਸੀਂ ਇਹ ਪੰਨਾ ਅਤੇ ਉੱਪਰਲੀ ਤਾਰੀਖ਼ ਅੱਪਡੇਟ ਕਰਾਂਗੇ।"
+],
+[
+"ਸੰਪਰਕ",
+"ਪਰਦੇਦਾਰੀ ਬਾਰੇ ਸਵਾਲ: {EMAIL}"
+]
+]
+},
+"ta": {
+"title": "தனியுரிமைக் கொள்கை",
+"date": "9 டிசம்பர் 2026 முதல் அமலில்",
+"s": [
+[
+"சுருக்கமாக",
+"எளிய சதுரங்கம் குழந்தைகளுக்காக உருவாக்கப்பட்டது. இதில் விளம்பரம், கணக்கு, பகுப்பாய்வு, கண்காணிப்பு எதுவும் இல்லை. பெயர், மின்னஞ்சல், இருப்பிடம், படங்கள், தொடர்புகள் அல்லது வேறு எந்தத் தனிப்பட்ட தகவலையும் நாங்கள் சேகரிப்பதில்லை."
+],
+[
+"சாதனத்திலேயே இருப்பவை",
+"நட்சத்திரங்கள், கோப்பைகள், சேமித்த ஆட்டங்கள், அமைப்புகள் (ஒலி, அதிர்வு, மொழி) உங்கள் சாதனத்தில் மட்டுமே சேமிக்கப்படும்; எங்களுக்கு ஒருபோதும் அனுப்பப்படாது. குழந்தை சுயவிவரத்துக்குத் தேர்ந்தெடுக்கும் பெயரும் விலங்கும், நினைவூட்டல் நேரங்களும் சாதனத்திலேயே இருக்கும். நினைவூட்டல்கள் iOS திட்டமிடும் உள்ளூர் அறிவிப்புகள். செயலியை நீக்கினால் இந்தத் தரவும் நீங்கும்; அமைப்புகள்-இல் ‘முன்னேற்றத்தை மீட்டமை’ மூலமும் அழிக்கலாம்."
+],
+[
+"வாங்குதல்",
+"முழுப் பதிப்பு என்பது விருப்பத்துக்குரிய, ஒருமுறை மட்டுமான செயலிக்குள் வாங்குதல்; அதை Apple கையாளுகிறது. உங்கள் கட்டண விவரங்களை நாங்கள் ஒருபோதும் பார்ப்பதில்லை. முழுப் பதிப்பு வாங்கப்பட்டதா என்று சரிபார்க்க செயலி RevenueCat சேவையைப் பயன்படுத்துகிறது. RevenueCat-க்கு ஒரு சீரற்ற, அநாமதேயச் செயலி ID-யும் Apple-இன் வாங்குதல் ரசீதும் கிடைக்கும். இது உங்கள் அடையாளத்துடன் இணைக்கப்படாது; முழுப் பதிப்பைத் திறக்கவும் மீட்டெடுக்கவும் மட்டுமே பயன்படும். RevenueCat தனியுரிமைக் கொள்கை: https://www.revenuecat.com/privacy"
+],
+[
+"குழந்தைகளின் தனியுரிமை",
+"இந்தச் செயலி குழந்தைகளுக்காக வடிவமைக்கப்பட்டது; அமெரிக்காவின் COPPA சட்டத்தையும் குழந்தைகளுக்கான GDPR விதிகளையும் பின்பற்றுகிறது. குழந்தைகளிடமிருந்து தெரிந்தே தனிப்பட்ட தகவலைச் சேகரிப்பதில்லை. வாங்குதலும் செயலிக்கு வெளியே செல்லும் இணைப்புகளும் பெற்றோர் வாயிலுக்குப் பின்னால் உள்ளன; அங்கே ஒரு பெரியவர் பெருக்கல் கணக்கைத் தீர்க்க வேண்டும்."
+],
+[
+"மூன்றாம் தரப்பினர்",
+"செயலியில் மூன்றாம் தரப்பு விளம்பரம், பகுப்பாய்வு அல்லது சமூக ஊடகம் எதுவும் இல்லை. மேலே சொன்ன வாங்குதல் சரிபார்ப்பைத் தவிர, செயலி இணையத்துடன் இணைவதில்லை."
+],
+[
+"உங்கள் உரிமைகள்",
+"உங்களைப் பற்றியோ உங்கள் குழந்தையைப் பற்றியோ எந்தத் தனிப்பட்ட தகவலும் எங்களிடம் இல்லை; எனவே பார்க்க, திருத்த அல்லது அழிக்க எதுவும் இல்லை. கேள்விகள் இருந்தால் எங்களுக்கு எழுதுங்கள்."
+],
+[
+"மாற்றங்கள்",
+"இந்தக் கொள்கை மாறினால், இந்தப் பக்கத்தையும் மேலே உள்ள தேதியையும் புதுப்பிப்போம்."
+],
+[
+"தொடர்பு",
+"தனியுரிமை பற்றிய கேள்விகள்: {EMAIL}"
+]
+]
+},
+"te": {
+"title": "గోప్యతా విధానం",
+"date": "9 డిసెంబర్ 2026 నుంచి అమలులో",
+"s": [
+[
+"క్లుప్తంగా",
+"సులభ చదరంగం పిల్లల కోసం తయారైంది. ఇందులో ప్రకటనలు, ఖాతాలు, అనలిటిక్స్, ట్రాకింగ్ ఏవీ లేవు. పేర్లు, ఈమెయిల్, లొకేషన్, ఫోటోలు, కాంటాక్ట్‌లు లేదా ఇతర వ్యక్తిగత సమాచారం ఏదీ మేము సేకరించం."
+],
+[
+"పరికరంలోనే ఉండేవి",
+"నక్షత్రాలు, ట్రోఫీలు, దాచిన ఆటలు, సెట్టింగ్‌లు (శబ్దం, వైబ్రేషన్, భాష) మీ పరికరంలో మాత్రమే ఉంటాయి, మాకు ఎప్పుడూ పంపబడవు. పిల్లలు ప్రొఫైల్ కోసం ఎంచుకునే పేరు, జంతువు, రిమైండర్ సమయాలు కూడా పరికరంలోనే ఉంటాయి. రిమైండర్‌లు iOS షెడ్యూల్ చేసే లోకల్ నోటిఫికేషన్‌లు. యాప్ తొలగిస్తే ఈ సమాచారం కూడా పోతుంది; సెట్టింగ్‌లులో ‘ప్రగతిని రీసెట్ చేయి’ ద్వారా కూడా చెరిపేయవచ్చు."
+],
+[
+"కొనుగోళ్లు",
+"పూర్తి వెర్షన్ అనేది ఐచ్ఛికమైన, ఒక్కసారి చేసే యాప్‌లో కొనుగోలు; దాన్ని Apple నిర్వహిస్తుంది. మీ చెల్లింపు వివరాలు మేము ఎప్పుడూ చూడం. పూర్తి వెర్షన్ కొన్నారో లేదో తనిఖీ చేయడానికి యాప్ RevenueCat సేవను వాడుతుంది. RevenueCatకు ఒక యాదృచ్ఛిక, అనామక యాప్ ID, Apple నుంచి కొనుగోలు రసీదు అందుతాయి. ఇది మీ గుర్తింపుతో ముడిపడి ఉండదు, పూర్తి వెర్షన్ తెరవడానికి, పునరుద్ధరించడానికి మాత్రమే వాడబడుతుంది. RevenueCat గోప్యతా విధానం: https://www.revenuecat.com/privacy"
+],
+[
+"పిల్లల గోప్యత",
+"ఈ యాప్ పిల్లల కోసం రూపొందించబడింది, అమెరికా COPPA చట్టాన్ని, పిల్లలకు సంబంధించిన GDPR నియమాలను పాటిస్తుంది. పిల్లల వ్యక్తిగత సమాచారాన్ని మేము తెలిసి సేకరించం. కొనుగోళ్లు, యాప్ బయటికి వెళ్లే లింక్‌లు తల్లిదండ్రుల గేట్ వెనుక ఉంటాయి; అక్కడ పెద్దవాళ్లు ఒక గుణకారం లెక్క చేయాలి."
+],
+[
+"మూడో పక్షాలు",
+"యాప్‌లో మూడో పక్షం ప్రకటనలు, అనలిటిక్స్, సోషల్ మీడియా ఏవీ లేవు. పైన చెప్పిన కొనుగోలు తనిఖీ తప్ప, యాప్ ఇంటర్నెట్‌కు కనెక్ట్ అవ్వదు."
+],
+[
+"మీ హక్కులు",
+"మీ గురించి గానీ మీ పిల్లల గురించి గానీ వ్యక్తిగత సమాచారం మా దగ్గర లేదు కాబట్టి చూడటానికి, సరిదిద్దడానికి, తొలగించడానికి ఏమీ లేదు. ప్రశ్నలుంటే మాకు రాయండి."
+],
+[
+"మార్పులు",
+"ఈ విధానం మారితే ఈ పేజీని, పైన ఉన్న తేదీని అప్‌డేట్ చేస్తాం."
+],
+[
+"సంప్రదింపు",
+"గోప్యత గురించి ప్రశ్నలు: {EMAIL}"
+]
+]
+},
+"kn": {
+"title": "ಗೌಪ್ಯತಾ ನೀತಿ",
+"date": "9 ಡಿಸೆಂಬರ್ 2026ರಿಂದ ಜಾರಿ",
+"s": [
+[
+"ಸಂಕ್ಷಿಪ್ತವಾಗಿ",
+"ಸುಲಭ ಚದುರಂಗ ಮಕ್ಕಳಿಗಾಗಿ ತಯಾರಾಗಿದೆ. ಇದರಲ್ಲಿ ಜಾಹೀರಾತು, ಖಾತೆ, ಅನಲಿಟಿಕ್ಸ್ ಅಥವಾ ಟ್ರ್ಯಾಕಿಂಗ್ ಇಲ್ಲ. ನಾವು ಹೆಸರು, ಇಮೇಲ್, ಸ್ಥಳ, ಫೋಟೋ, ಸಂಪರ್ಕಗಳು ಅಥವಾ ಬೇರೆ ಯಾವುದೇ ವೈಯಕ್ತಿಕ ಮಾಹಿತಿಯನ್ನು ಸಂಗ್ರಹಿಸುವುದಿಲ್ಲ."
+],
+[
+"ಸಾಧನದಲ್ಲೇ ಉಳಿಯುವುದು",
+"ನಕ್ಷತ್ರಗಳು, ಟ್ರೋಫಿಗಳು, ಉಳಿಸಿದ ಆಟಗಳು ಮತ್ತು ಸೆಟ್ಟಿಂಗ್‌ಗಳು (ಧ್ವನಿ, ಕಂಪನ, ಭಾಷೆ) ನಿಮ್ಮ ಸಾಧನದಲ್ಲಿ ಮಾತ್ರ ಇರುತ್ತವೆ, ನಮಗೆ ಎಂದಿಗೂ ಕಳುಹಿಸಲ್ಪಡುವುದಿಲ್ಲ. ಮಗು ಪ್ರೊಫೈಲ್‌ಗಾಗಿ ಆರಿಸುವ ಹೆಸರು ಮತ್ತು ಪ್ರಾಣಿ, ಹಾಗೂ ಜ್ಞಾಪನೆಯ ಸಮಯಗಳೂ ಸಾಧನದಲ್ಲೇ ಇರುತ್ತವೆ. ಜ್ಞಾಪನೆಗಳು iOS ನಿಗದಿಪಡಿಸುವ ಸ್ಥಳೀಯ ಅಧಿಸೂಚನೆಗಳು. ಆ್ಯಪ್ ಅಳಿಸಿದರೆ ಈ ಮಾಹಿತಿಯೂ ಹೋಗುತ್ತದೆ; ಸೆಟ್ಟಿಂಗ್‌ಗಳುನಲ್ಲಿ ‘ಪ್ರಗತಿ ಮರುಹೊಂದಿಸಿ’ ಮೂಲಕವೂ ಅಳಿಸಬಹುದು."
+],
+[
+"ಖರೀದಿಗಳು",
+"ಪೂರ್ಣ ಆವೃತ್ತಿ ಐಚ್ಛಿಕವಾದ, ಒಂದೇ ಬಾರಿಯ ಆ್ಯಪ್‌ನೊಳಗಿನ ಖರೀದಿ; ಅದನ್ನು Apple ನಿರ್ವಹಿಸುತ್ತದೆ. ನಿಮ್ಮ ಪಾವತಿ ವಿವರಗಳನ್ನು ನಾವು ಎಂದಿಗೂ ನೋಡುವುದಿಲ್ಲ. ಪೂರ್ಣ ಆವೃತ್ತಿ ಖರೀದಿಯಾಗಿದೆಯೇ ಎಂದು ಪರೀಕ್ಷಿಸಲು ಆ್ಯಪ್ RevenueCat ಸೇವೆಯನ್ನು ಬಳಸುತ್ತದೆ. RevenueCatಗೆ ಒಂದು ಯಾದೃಚ್ಛಿಕ, ಅನಾಮಧೇಯ ಆ್ಯಪ್ ID ಮತ್ತು Apple ನಿಂದ ಖರೀದಿಯ ರಸೀದಿ ಸಿಗುತ್ತದೆ. ಇದು ನಿಮ್ಮ ಗುರುತಿಗೆ ಜೋಡಣೆಯಾಗಿಲ್ಲ ಮತ್ತು ಪೂರ್ಣ ಆವೃತ್ತಿಯನ್ನು ತೆರೆಯಲು ಹಾಗೂ ಮರುಸ್ಥಾಪಿಸಲು ಮಾತ್ರ ಬಳಕೆಯಾಗುತ್ತದೆ. RevenueCat ಗೌಪ್ಯತಾ ನೀತಿ: https://www.revenuecat.com/privacy"
+],
+[
+"ಮಕ್ಕಳ ಗೌಪ್ಯತೆ",
+"ಆ್ಯಪ್ ಮಕ್ಕಳಿಗಾಗಿ ವಿನ್ಯಾಸಗೊಂಡಿದೆ ಮತ್ತು ಅಮೆರಿಕದ COPPA ಕಾನೂನು ಹಾಗೂ ಮಕ್ಕಳಿಗಾಗಿನ GDPR ನಿಯಮಗಳನ್ನು ಪಾಲಿಸುತ್ತದೆ. ನಾವು ತಿಳಿದೂ ಮಕ್ಕಳ ವೈಯಕ್ತಿಕ ಮಾಹಿತಿಯನ್ನು ಸಂಗ್ರಹಿಸುವುದಿಲ್ಲ. ಖರೀದಿಗಳು ಮತ್ತು ಆ್ಯಪ್‌ನಿಂದ ಹೊರಗೆ ಹೋಗುವ ಲಿಂಕ್‌ಗಳು ಪೋಷಕರ ಗೇಟ್ ಹಿಂದೆ ಇವೆ; ಅಲ್ಲಿ ದೊಡ್ಡವರು ಗುಣಾಕಾರದ ಲೆಕ್ಕ ಬಿಡಿಸಬೇಕು."
+],
+[
+"ಮೂರನೇ ಪಕ್ಷಗಳು",
+"ಆ್ಯಪ್‌ನಲ್ಲಿ ಮೂರನೇ ಪಕ್ಷದ ಜಾಹೀರಾತು, ಅನಲಿಟಿಕ್ಸ್ ಅಥವಾ ಸಾಮಾಜಿಕ ಮಾಧ್ಯಮ ಇಲ್ಲ. ಮೇಲೆ ಹೇಳಿದ ಖರೀದಿ ಪರಿಶೀಲನೆ ಬಿಟ್ಟರೆ ಆ್ಯಪ್ ಇಂಟರ್ನೆಟ್‌ಗೆ ಸಂಪರ್ಕಿಸುವುದಿಲ್ಲ."
+],
+[
+"ನಿಮ್ಮ ಹಕ್ಕುಗಳು",
+"ನಿಮ್ಮ ಅಥವಾ ನಿಮ್ಮ ಮಗುವಿನ ಯಾವುದೇ ವೈಯಕ್ತಿಕ ಮಾಹಿತಿ ನಮ್ಮ ಬಳಿ ಇಲ್ಲ, ಹಾಗಾಗಿ ನೋಡಲು, ತಿದ್ದಲು ಅಥವಾ ಅಳಿಸಲು ಏನೂ ಇಲ್ಲ. ಪ್ರಶ್ನೆಗಳಿದ್ದರೆ ನಮಗೆ ಬರೆಯಿರಿ."
+],
+[
+"ಬದಲಾವಣೆಗಳು",
+"ಈ ನೀತಿ ಬದಲಾದರೆ ಈ ಪುಟ ಮತ್ತು ಮೇಲಿನ ದಿನಾಂಕವನ್ನು ನವೀಕರಿಸುತ್ತೇವೆ."
+],
+[
+"ಸಂಪರ್ಕ",
+"ಗೌಪ್ಯತೆಯ ಬಗ್ಗೆ ಪ್ರಶ್ನೆಗಳು: {EMAIL}"
+]
+]
+},
+"ml": {
+"title": "സ്വകാര്യതാ നയം",
+"date": "2026 ഡിസംബർ 9 മുതൽ പ്രാബല്യത്തിൽ",
+"s": [
+[
+"ചുരുക്കത്തിൽ",
+"എളുപ്പം ചെസ് കുട്ടികൾക്കായി നിർമ്മിച്ചതാണ്. ഇതിൽ പരസ്യങ്ങളോ അക്കൗണ്ടുകളോ അനലിറ്റിക്സോ ട്രാക്കിംഗോ ഇല്ല. പേരുകൾ, ഇമെയിൽ, ലൊക്കേഷൻ, ഫോട്ടോകൾ, കോൺടാക്റ്റുകൾ തുടങ്ങിയ ഒരു വ്യക്തിഗത വിവരവും ഞങ്ങൾ ശേഖരിക്കുന്നില്ല."
+],
+[
+"ഉപകരണത്തിൽത്തന്നെ നിൽക്കുന്നവ",
+"നക്ഷത്രങ്ങൾ, ട്രോഫികൾ, സേവ് ചെയ്ത കളികൾ, ക്രമീകരണങ്ങൾ (ശബ്ദം, വൈബ്രേഷൻ, ഭാഷ) എന്നിവ നിങ്ങളുടെ ഉപകരണത്തിൽ മാത്രമേ സൂക്ഷിക്കൂ; ഒരിക്കലും ഞങ്ങൾക്ക് അയയ്ക്കില്ല. കുട്ടി പ്രൊഫൈലിനായി തിരഞ്ഞെടുക്കുന്ന പേരും മൃഗവും ഓർമ്മപ്പെടുത്തൽ സമയങ്ങളും ഉപകരണത്തിൽത്തന്നെ നിൽക്കും. ഓർമ്മപ്പെടുത്തലുകൾ iOS ഷെഡ്യൂൾ ചെയ്യുന്ന ലോക്കൽ അറിയിപ്പുകളാണ്. ആപ്പ് നീക്കം ചെയ്താൽ ഈ വിവരങ്ങളും പോകും; ക്രമീകരണങ്ങൾ-ൽ ‘പുരോഗതി റീസെറ്റ് ചെയ്യുക’ വഴിയും മായ്ക്കാം."
+],
+[
+"വാങ്ങലുകൾ",
+"പൂർണ്ണ പതിപ്പ് ഐച്ഛികമായ, ഒറ്റത്തവണ ആപ്പിനുള്ളിലെ വാങ്ങലാണ്; അത് Apple കൈകാര്യം ചെയ്യുന്നു. നിങ്ങളുടെ പേയ്‌മെന്റ് വിവരങ്ങൾ ഞങ്ങൾ ഒരിക്കലും കാണുന്നില്ല. പൂർണ്ണ പതിപ്പ് വാങ്ങിയോ എന്ന് പരിശോധിക്കാൻ ആപ്പ് RevenueCat സേവനം ഉപയോഗിക്കുന്നു. RevenueCat-ന് ക്രമരഹിതവും അജ്ഞാതവുമായ ഒരു ആപ്പ് ID-യും Apple-ൽ നിന്നുള്ള വാങ്ങൽ രസീതും ലഭിക്കും. ഇത് നിങ്ങളുടെ വ്യക്തിത്വവുമായി ബന്ധിപ്പിക്കില്ല; പൂർണ്ണ പതിപ്പ് തുറക്കാനും പുനഃസ്ഥാപിക്കാനും മാത്രം ഉപയോഗിക്കുന്നു. RevenueCat സ്വകാര്യതാ നയം: https://www.revenuecat.com/privacy"
+],
+[
+"കുട്ടികളുടെ സ്വകാര്യത",
+"ആപ്പ് കുട്ടികൾക്കായി രൂപകൽപ്പന ചെയ്തതാണ്; അമേരിക്കയിലെ COPPA നിയമവും കുട്ടികൾക്കുള്ള GDPR നിയമങ്ങളും പാലിക്കുന്നു. കുട്ടികളിൽ നിന്ന് ഞങ്ങൾ അറിഞ്ഞുകൊണ്ട് വ്യക്തിഗത വിവരങ്ങൾ ശേഖരിക്കുന്നില്ല. വാങ്ങലുകളും ആപ്പിന് പുറത്തേക്കുള്ള ലിങ്കുകളും മാതാപിതാക്കളുടെ ഗേറ്റിന് പിന്നിലാണ്; അവിടെ ഒരു മുതിർന്നയാൾ ഗുണനക്കണക്ക് ചെയ്യണം."
+],
+[
+"മൂന്നാം കക്ഷികൾ",
+"ആപ്പിൽ മൂന്നാം കക്ഷി പരസ്യങ്ങളോ അനലിറ്റിക്സോ സോഷ്യൽ മീഡിയയോ ഇല്ല. മുകളിൽ പറഞ്ഞ വാങ്ങൽ പരിശോധന ഒഴികെ ആപ്പ് ഇന്റർനെറ്റുമായി ബന്ധിപ്പിക്കുന്നില്ല."
+],
+[
+"നിങ്ങളുടെ അവകാശങ്ങൾ",
+"നിങ്ങളുടെയോ കുട്ടിയുടെയോ ഒരു വ്യക്തിഗത വിവരവും ഞങ്ങളുടെ പക്കലില്ലാത്തതിനാൽ കാണാനോ തിരുത്താനോ മായ്ക്കാനോ ഒന്നുമില്ല. ചോദ്യങ്ങളുണ്ടെങ്കിൽ ഞങ്ങൾക്ക് എഴുതൂ."
+],
+[
+"മാറ്റങ്ങൾ",
+"ഈ നയം മാറിയാൽ ഈ പേജും മുകളിലെ തീയതിയും പുതുക്കും."
+],
+[
+"ബന്ധപ്പെടുക",
+"സ്വകാര്യതയെക്കുറിച്ചുള്ള ചോദ്യങ്ങൾ: {EMAIL}"
+]
+]
+},
+"or": {
+"title": "ଗୋପନୀୟତା ନୀତି",
+"date": "9 ଡିସେମ୍ବର 2026ରୁ ଲାଗୁ",
+"s": [
+[
+"ସଂକ୍ଷେପରେ",
+"ସହଜ ଚେସ୍ ପିଲାଙ୍କ ପାଇଁ ତିଆରି। ଏଥିରେ ବିଜ୍ଞାପନ, ଆକାଉଣ୍ଟ, ଆନାଲିଟିକ୍ସ କିମ୍ବା ଟ୍ରାକିଂ ନାହିଁ। ଆମେ ନାମ, ଇମେଲ, ଅବସ୍ଥାନ, ଫଟୋ, ସମ୍ପର୍କ କିମ୍ବା ଅନ୍ୟ କୌଣସି ବ୍ୟକ୍ତିଗତ ତଥ୍ୟ ସଂଗ୍ରହ କରୁନାହୁଁ।"
+],
+[
+"ଡିଭାଇସରେ କ'ଣ ରହେ",
+"ତାରା, ଟ୍ରଫି, ସେଭ୍ ହୋଇଥିବା ଖେଳ ଓ ସେଟିଂସ୍ (ଶବ୍ଦ, କମ୍ପନ, ଭାଷା) କେବଳ ଆପଣଙ୍କ ଡିଭାଇସରେ ରହେ, କେବେ ବି ଆମକୁ ପଠାଯାଏ ନାହିଁ। ପିଲା ପ୍ରୋଫାଇଲ୍ ପାଇଁ ବାଛୁଥିବା ନାମ ଓ ପଶୁ, ଏବଂ ମନେପକାଇବା ସମୟ ମଧ୍ୟ ଡିଭାଇସରେ ହିଁ ରହେ। ମନେପକାଇବା ହେଉଛି iOS ସ୍ଥିର କରୁଥିବା ସ୍ଥାନୀୟ ବିଜ୍ଞପ୍ତି। ଆପ୍ ହଟାଇଲେ ଏହି ତଥ୍ୟ ମଧ୍ୟ ଚାଲିଯାଏ; ସେଟିଂସ୍ରେ ‘ପ୍ରଗତି ରିସେଟ୍ କରନ୍ତୁ’ ଦ୍ୱାରା ମଧ୍ୟ ଲିଭାଇ ପାରିବେ।"
+],
+[
+"କିଣାକିଣି",
+"ପୂର୍ଣ୍ଣ ସଂସ୍କରଣ ଏକ ଇଚ୍ଛାଧୀନ, ଥରକର ଆପ୍-ଭିତର କିଣାକିଣି, ଯାହାକୁ Apple ପରିଚାଳନା କରେ। ଆମେ କେବେ ବି ଆପଣଙ୍କ ପେମେଣ୍ଟ ତଥ୍ୟ ଦେଖୁନାହୁଁ। ପୂର୍ଣ୍ଣ ସଂସ୍କରଣ କିଣାଯାଇଛି କି ନାହିଁ ଯାଞ୍ଚ କରିବାକୁ ଆପ୍ RevenueCat ସେବା ବ୍ୟବହାର କରେ। RevenueCat ଏକ ଅନିୟମିତ, ଅଜ୍ଞାତ ଆପ୍ ID ଓ Appleରୁ କିଣାକିଣି ରସିଦ ପାଏ। ଏହା ଆପଣଙ୍କ ପରିଚୟ ସହ ଯୋଡ଼ା ନୁହେଁ ଏବଂ କେବଳ ପୂର୍ଣ୍ଣ ସଂସ୍କରଣ ଖୋଲିବା ଓ ଫେରାଇବା ପାଇଁ ବ୍ୟବହୃତ ହୁଏ। RevenueCatର ଗୋପନୀୟତା ନୀତି: https://www.revenuecat.com/privacy"
+],
+[
+"ପିଲାଙ୍କ ଗୋପନୀୟତା",
+"ଆପ୍‌ଟି ପିଲାଙ୍କ ପାଇଁ ତିଆରି ଏବଂ ଆମେରିକାର COPPA ଆଇନ ଓ ପିଲାଙ୍କ ପାଇଁ GDPR ନିୟମ ମାନେ। ଆମେ ଜାଣିଶୁଣି ପିଲାଙ୍କ ବ୍ୟକ୍ତିଗତ ତଥ୍ୟ ସଂଗ୍ରହ କରୁନାହୁଁ। କିଣାକିଣି ଓ ଆପ୍ ବାହାରକୁ ଯାଉଥିବା ଲିଙ୍କ୍ ବାପାମାଆଙ୍କ ଗେଟ୍ ପଛରେ ଅଛି, ଯେଉଁଠି ଜଣେ ବଡ଼ଙ୍କୁ ଗୁଣନର ପ୍ରଶ୍ନ ସମାଧାନ କରିବାକୁ ପଡ଼େ।"
+],
+[
+"ତୃତୀୟ ପକ୍ଷ",
+"ଆପ୍‌ରେ ତୃତୀୟ ପକ୍ଷର ବିଜ୍ଞାପନ, ଆନାଲିଟିକ୍ସ କିମ୍ବା ସୋସିଆଲ୍ ମିଡିଆ ନାହିଁ। ଉପରେ କୁହାଯାଇଥିବା କିଣାକିଣି ଯାଞ୍ଚ ବ୍ୟତୀତ ଆପ୍ ଇଣ୍ଟରନେଟ୍ ସହ ସଂଯୋଗ ହୁଏ ନାହିଁ।"
+],
+[
+"ଆପଣଙ୍କ ଅଧିକାର",
+"ଆମ ପାଖରେ ଆପଣଙ୍କର କିମ୍ବା ଆପଣଙ୍କ ପିଲାର କୌଣସି ବ୍ୟକ୍ତିଗତ ତଥ୍ୟ ନାହିଁ, ତେଣୁ ଦେଖିବା, ସୁଧାରିବା କିମ୍ବା ଲିଭାଇବା ପାଇଁ କିଛି ନାହିଁ। ପ୍ରଶ୍ନ ଥିଲେ ଆମକୁ ଲେଖନ୍ତୁ।"
+],
+[
+"ପରିବର୍ତ୍ତନ",
+"ଏହି ନୀତି ବଦଳିଲେ ଆମେ ଏହି ପୃଷ୍ଠା ଓ ଉପର ତାରିଖ ଅଦ୍ୟତନ କରିବୁ।"
+],
+[
+"ଯୋଗାଯୋଗ",
+"ଗୋପନୀୟତା ବିଷୟରେ ପ୍ରଶ୍ନ: {EMAIL}"
+]
+]
+},
+"ur": {
+"title": "رازداری کی پالیسی",
+"date": "9 دسمبر 2026 سے نافذ",
+"s": [
+[
+"خلاصہ",
+"آسان شطرنج بچوں کے لیے بنایا گیا ہے۔ اس میں نہ اشتہار ہیں، نہ اکاؤنٹ، نہ اینالیٹکس اور نہ ٹریکنگ۔ ہم نام، ای میل، مقام، تصاویر، رابطے یا کوئی اور ذاتی معلومات جمع نہیں کرتے۔"
+],
+[
+"ڈیوائس پر کیا رہتا ہے",
+"ستارے، ٹرافیاں، محفوظ کھیل اور ترتیبات (آواز، تھرتھراہٹ، زبان) صرف آپ کی ڈیوائس پر رہتی ہیں اور کبھی ہمیں نہیں بھیجی جاتیں۔ بچہ پروفائل کے لیے جو نام اور جانور چنتا ہے، اور یاد دہانی کے اوقات بھی ڈیوائس پر ہی رہتے ہیں۔ یاد دہانیاں iOS کی طے کردہ مقامی اطلاعات ہیں۔ ایپ حذف کرنے سے یہ معلومات بھی ختم ہو جاتی ہیں؛ آپ ترتیبات میں ‘پیش رفت ری سیٹ کریں’ سے بھی انہیں مٹا سکتے ہیں۔"
+],
+[
+"خریداری",
+"مکمل ورژن ایک اختیاری، ایک بار کی ان ایپ خریداری ہے جسے Apple سنبھالتا ہے۔ ہم آپ کی ادائیگی کی معلومات کبھی نہیں دیکھتے۔ مکمل ورژن خریدا گیا ہے یا نہیں، یہ جانچنے کے لیے ایپ RevenueCat سروس استعمال کرتی ہے۔ RevenueCat کو ایک بے ترتیب، گمنام ایپ ID اور Apple سے خریداری کی رسید ملتی ہے۔ یہ آپ کی شناخت سے منسلک نہیں اور صرف مکمل ورژن کھولنے اور بحال کرنے کے لیے استعمال ہوتی ہے۔ RevenueCat کی رازداری کی پالیسی: https://www.revenuecat.com/privacy"
+],
+[
+"بچوں کی رازداری",
+"یہ ایپ بچوں کے لیے بنائی گئی ہے اور امریکہ کے COPPA قانون اور بچوں سے متعلق GDPR کے اصولوں کی پابندی کرتی ہے۔ ہم جان بوجھ کر بچوں کی ذاتی معلومات جمع نہیں کرتے۔ خریداری اور ایپ سے باہر جانے والے لنکس والدین کے گیٹ کے پیچھے ہیں، جہاں کسی بڑے کو ضرب کا سوال حل کرنا ہوتا ہے۔"
+],
+[
+"فریقِ ثالث",
+"ایپ میں کسی فریقِ ثالث کے اشتہار، اینالیٹکس یا سوشل میڈیا نہیں۔ اوپر بیان کردہ خریداری کی جانچ کے سوا ایپ انٹرنیٹ سے نہیں جڑتی۔"
+],
+[
+"آپ کے حقوق",
+"چونکہ ہمارے پاس آپ کی یا آپ کے بچے کی کوئی ذاتی معلومات نہیں، اس لیے دیکھنے، درست کرنے یا مٹانے کو کچھ نہیں۔ کوئی سوال ہو تو ہمیں لکھیں۔"
+],
+[
+"تبدیلیاں",
+"اگر یہ پالیسی بدلی تو ہم یہ صفحہ اور اوپر کی تاریخ اپ ڈیٹ کر دیں گے۔"
+],
+[
+"رابطہ",
+"رازداری سے متعلق سوالات: {EMAIL}"
+]
+]
+},
+"es-419": {
+"title": "Política de privacidad",
+"date": "Vigente desde el 9 de diciembre de 2026",
+"s": [
+[
+"Resumen",
+"Ajedrez Fácil está hecho para niños. No tiene anuncios, cuentas, analíticas ni rastreo. No recopilamos nombres, correos, ubicación, fotos, contactos ni ningún otro dato personal."
+],
+[
+"Lo que se queda en el dispositivo",
+"Las estrellas, trofeos, partidas guardadas y ajustes (sonido, vibración, idioma) se guardan solo en tu dispositivo y nunca se nos envían. Al borrar la app se eliminan; también puedes usar «Borrar progreso» en Ajustes. El nombre y el animal que tu hijo o hija elige para su perfil, y las horas de los recordatorios, también se quedan en el dispositivo. Los recordatorios son notificaciones locales que programa iOS; no se envía nada a ningún servidor."
+],
+[
+"Compras",
+"La versión completa opcional es una compra única dentro de la app gestionada por Apple. Nunca vemos tus datos de pago. Para comprobar si se compró la versión completa, la app usa RevenueCat, un servicio de compras. RevenueCat recibe un identificador de app aleatorio y anónimo y el recibo de compra de Apple. No se vincula a tu identidad y solo sirve para desbloquear y restaurar la versión completa. Privacidad de RevenueCat: https://www.revenuecat.com/privacy"
+],
+[
+"Privacidad infantil",
+"La app está diseñada para niños y cumple la ley COPPA y las normas del RGPD para menores. No recopilamos a sabiendas datos personales de niños. Las compras y los enlaces externos están detrás de un control parental que pide a un adulto resolver una operación."
+],
+[
+"Terceros",
+"La app no incluye publicidad, analíticas ni redes sociales de terceros. Aparte de la comprobación de compra descrita arriba, la app no se conecta a Internet."
+],
+[
+"Tus derechos",
+"Como no guardamos datos personales tuyos ni de tu hijo, no hay nada que consultar, corregir o borrar. Si tienes preguntas, escríbenos."
+],
+[
+"Cambios",
+"Si esta política cambia, actualizaremos esta página y la fecha de arriba."
+],
+[
+"Contacto",
+"Preguntas sobre privacidad: {EMAIL}"
+]
+]
+}
 };
 renderPage(P);
 </script>

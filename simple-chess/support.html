@@ -16,96 +16,1502 @@
 <script src="config.js"></script>
 <script>
 const P = {
-en: {title: "Help & Contact", date: "We usually reply within two working days.", s: [
- ["Contact us", "Email: {EMAIL}. Please tell us your device model and what happened."],
- ["How do I restore the Full Version?", "Open Settings in the app, tap “Restore Purchases” and answer the grown-up question. Use the same Apple Account that bought the Full Version."],
- ["Can my other children use the Full Version?", "Yes. Family Sharing is on, so everyone in your Apple family group gets the Full Version for free."],
- ["What is free?", "The Pawn and Knight lessons, practice mode and the Easy computer level are free. The Full Version is a one-time purchase with no subscription."],
- ["How do I change the language?", "Open Settings in the app and choose one of the 10 languages."],
- ["How do I start over?", "Open Settings and tap “Reset progress”. Stars, lessons and saved games are erased."],
- ["Privacy", "No ads, no accounts, no tracking. Read the full privacy policy: <a href=\"privacy.html\">Privacy Policy</a>."]
-]},
-tr: {title: "Yardım ve İletişim", date: "Genellikle iki iş günü içinde yanıt veririz.", s: [
- ["Bize ulaşın", "E-posta: {EMAIL}. Lütfen cihaz modelinizi ve ne olduğunu yazın."],
- ["Tam Sürüm’ü nasıl geri yüklerim?", "Uygulamada Ayarlar’ı açın, “Satın Alımları Geri Yükle”ye dokunun ve büyüklere yönelik soruyu yanıtlayın. Tam Sürüm’ü satın alan Apple Hesabı’nı kullanın."],
- ["Diğer çocuklarım da Tam Sürüm’ü kullanabilir mi?", "Evet. Aile Paylaşımı açık; Apple aile grubunuzdaki herkes Tam Sürüm’ü ücretsiz kullanır."],
- ["Neler ücretsiz?", "Piyon ve At dersleri, alıştırma modu ve Kolay seviye ücretsizdir. Tam Sürüm tek seferlik bir satın alımdır, abonelik yoktur."],
- ["Dili nasıl değiştiririm?", "Uygulamada Ayarlar’ı açın ve 10 dilden birini seçin."],
- ["Baştan nasıl başlarım?", "Ayarlar’da “İlerlemeyi sıfırla”ya dokunun. Yıldızlar, dersler ve kayıtlı oyunlar silinir."],
- ["Gizlilik", "Reklam yok, hesap yok, takip yok. Tüm ayrıntılar: <a href=\"privacy.html#tr\">Gizlilik Politikası</a>."]
-]},
-de: {title: "Hilfe & Kontakt", date: "Wir antworten meist innerhalb von zwei Werktagen.", s: [
- ["Kontakt", "E-Mail: {EMAIL}. Bitte nennen Sie Ihr Gerätemodell und was passiert ist."],
- ["Wie stelle ich die Vollversion wieder her?", "Öffnen Sie in der App die Einstellungen, tippen Sie auf „Käufe wiederherstellen“ und beantworten Sie die Elternfrage. Verwenden Sie den Apple Account, mit dem gekauft wurde."],
- ["Können meine anderen Kinder die Vollversion nutzen?", "Ja. Die Familienfreigabe ist aktiv, alle in Ihrer Apple-Familie erhalten die Vollversion kostenlos."],
- ["Was ist kostenlos?", "Die Lektionen zu Bauer und Springer, der Übungsmodus und die Stufe Leicht. Die Vollversion ist ein einmaliger Kauf ohne Abo."],
- ["Wie ändere ich die Sprache?", "Öffnen Sie die Einstellungen in der App und wählen Sie eine der 10 Sprachen."],
- ["Wie fange ich von vorn an?", "Tippen Sie in den Einstellungen auf „Fortschritt zurücksetzen“. Sterne, Lektionen und gespeicherte Spiele werden gelöscht."],
- ["Datenschutz", "Keine Werbung, keine Konten, kein Tracking. Alle Details: <a href=\"privacy.html#de\">Datenschutzerklärung</a>."]
-]},
-fr: {title: "Aide et contact", date: "Nous répondons en général sous deux jours ouvrés.", s: [
- ["Nous contacter", "E-mail : {EMAIL}. Indiquez le modèle de votre appareil et ce qui s’est passé."],
- ["Comment restaurer la version complète ?", "Ouvrez les Réglages de l’app, touchez « Restaurer les achats » et répondez à la question pour les parents. Utilisez le compte Apple qui a fait l’achat."],
- ["Mes autres enfants peuvent-ils en profiter ?", "Oui. Le partage familial est activé : toute votre famille Apple obtient la version complète gratuitement."],
- ["Qu’est-ce qui est gratuit ?", "Les leçons du pion et du cavalier, le mode entraînement et le niveau Facile. La version complète est un achat unique, sans abonnement."],
- ["Comment changer de langue ?", "Ouvrez les Réglages de l’app et choisissez l’une des 10 langues."],
- ["Comment recommencer ?", "Dans les Réglages, touchez « Effacer la progression ». Étoiles, leçons et parties enregistrées sont effacées."],
- ["Confidentialité", "Pas de pub, pas de compte, pas de suivi. Tous les détails : <a href=\"privacy.html#fr\">Politique de confidentialité</a>."]
-]},
-es: {title: "Ayuda y contacto", date: "Solemos responder en dos días laborables.", s: [
- ["Contáctanos", "Correo: {EMAIL}. Indícanos el modelo de tu dispositivo y qué ocurrió."],
- ["¿Cómo restauro la versión completa?", "Abre Ajustes en la app, toca «Restaurar compras» y responde la pregunta para adultos. Usa la misma cuenta de Apple con la que compraste."],
- ["¿Pueden usarla mis otros hijos?", "Sí. En familia está activado: todo tu grupo familiar de Apple obtiene la versión completa gratis."],
- ["¿Qué es gratis?", "Las lecciones del peón y del caballo, el modo práctica y el nivel Fácil. La versión completa es un pago único, sin suscripción."],
- ["¿Cómo cambio el idioma?", "Abre Ajustes en la app y elige uno de los 10 idiomas."],
- ["¿Cómo empiezo de nuevo?", "En Ajustes, toca «Borrar progreso». Se borran estrellas, lecciones y partidas guardadas."],
- ["Privacidad", "Sin anuncios, sin cuentas, sin rastreo. Todos los detalles: <a href=\"privacy.html#es\">Política de privacidad</a>."]
-]},
-it: {title: "Aiuto e contatti", date: "Di solito rispondiamo entro due giorni lavorativi.", s: [
- ["Contattaci", "Email: {EMAIL}. Indica il modello del dispositivo e cosa è successo."],
- ["Come ripristino la versione completa?", "Apri le Impostazioni nell’app, tocca «Ripristina acquisti» e rispondi alla domanda per i genitori. Usa lo stesso account Apple dell’acquisto."],
- ["Possono usarla anche gli altri miei figli?", "Sì. In famiglia è attivo: tutto il tuo gruppo famiglia Apple riceve la versione completa gratis."],
- ["Cosa è gratis?", "Le lezioni su pedone e cavallo, l’allenamento e il livello Facile. La versione completa è un acquisto unico, senza abbonamento."],
- ["Come cambio lingua?", "Apri le Impostazioni nell’app e scegli una delle 10 lingue."],
- ["Come ricomincio da capo?", "Nelle Impostazioni tocca «Azzera i progressi». Stelle, lezioni e partite salvate vengono cancellate."],
- ["Privacy", "Niente pubblicità, account o tracciamento. Tutti i dettagli: <a href=\"privacy.html#it\">Informativa sulla privacy</a>."]
-]},
-"pt-BR": {title: "Ajuda e contato", date: "Costumamos responder em até dois dias úteis.", s: [
- ["Fale conosco", "E-mail: {EMAIL}. Conte o modelo do seu aparelho e o que aconteceu."],
- ["Como restauro a versão completa?", "Abra os Ajustes no app, toque em “Restaurar compras” e responda à pergunta para adultos. Use a mesma Conta Apple que fez a compra."],
- ["Meus outros filhos podem usar?", "Sim. O Compartilhamento Familiar está ativo: todos do seu grupo familiar Apple recebem a versão completa de graça."],
- ["O que é grátis?", "As lições do peão e do cavalo, o modo treino e o nível Fácil. A versão completa é uma compra única, sem assinatura."],
- ["Como mudo o idioma?", "Abra os Ajustes no app e escolha um dos 10 idiomas."],
- ["Como começo de novo?", "Nos Ajustes, toque em “Zerar progresso”. Estrelas, lições e partidas salvas são apagadas."],
- ["Privacidade", "Sem anúncios, sem contas, sem rastreamento. Todos os detalhes: <a href=\"privacy.html#pt-BR\">Política de Privacidade</a>."]
-]},
-ru: {title: "Помощь и связь", date: "Обычно отвечаем в течение двух рабочих дней.", s: [
- ["Связаться с нами", "E-mail: {EMAIL}. Укажите модель устройства и опишите, что произошло."],
- ["Как восстановить полную версию?", "Откройте настройки в приложении, нажмите «Восстановить покупки» и ответьте на вопрос для взрослых. Используйте тот же Apple Account, с которого была покупка."],
- ["Могут ли другие мои дети пользоваться полной версией?", "Да. Семейный доступ включён: вся ваша семейная группа Apple получает полную версию бесплатно."],
- ["Что бесплатно?", "Уроки про пешку и коня, тренировка и уровень «Лёгкий». Полная версия — разовая покупка без подписки."],
- ["Как сменить язык?", "Откройте настройки в приложении и выберите один из 10 языков."],
- ["Как начать заново?", "В настройках нажмите «Сбросить прогресс». Звёзды, уроки и сохранённые партии будут удалены."],
- ["Конфиденциальность", "Без рекламы, аккаунтов и отслеживания. Подробнее: <a href=\"privacy.html#ru\">Политика конфиденциальности</a>."]
-]},
-ja: {title: "ヘルプとお問い合わせ", date: "通常2営業日以内に返信します。", s: [
- ["お問い合わせ", "メール：{EMAIL}　お使いの端末の機種と、起きたことを教えてください。"],
- ["フルバージョンを復元するには？", "アプリの「せってい」を開き、「購入を復元」をタップして保護者向けの質問に答えてください。購入時と同じApple Accountを使ってください。"],
- ["ほかの子どもも使えますか？", "はい。ファミリー共有に対応しているので、Appleのファミリーグループ全員が追加料金なしで使えます。"],
- ["無料で使えるのは？", "ポーンとナイトのレッスン、練習モード、「かんたん」レベルです。フルバージョンは買い切りで、サブスクリプションではありません。"],
- ["言語を変えるには？", "アプリの「せってい」を開き、10言語から選んでください。"],
- ["最初からやり直すには？", "「せってい」で「進み具合をリセット」をタップします。ほし、レッスン、保存した対戦が消去されます。"],
- ["プライバシー", "広告なし・アカウントなし・トラッキングなし。詳しくは<a href=\"privacy.html#ja\">プライバシーポリシー</a>をご覧ください。"]
-]},
-ko: {title: "도움말 및 문의", date: "보통 영업일 기준 2일 이내에 답변드립니다.", s: [
- ["문의하기", "이메일: {EMAIL}. 기기 모델과 어떤 일이 있었는지 알려 주세요."],
- ["정식 버전은 어떻게 복원하나요?", "앱의 설정을 열고 ‘구입 항목 복원’을 누른 뒤 보호자 질문에 답해 주세요. 구입할 때 사용한 Apple 계정을 사용해야 합니다."],
- ["다른 자녀도 쓸 수 있나요?", "네. 가족 공유가 켜져 있어 Apple 가족 그룹 모두가 정식 버전을 무료로 사용할 수 있어요."],
- ["무료로 쓸 수 있는 것은?", "폰과 나이트 레슨, 연습 모드, 쉬움 단계예요. 정식 버전은 구독이 아닌 1회 구입입니다."],
- ["언어는 어떻게 바꾸나요?", "앱의 설정을 열고 10개 언어 중 하나를 고르세요."],
- ["처음부터 다시 하려면?", "설정에서 ‘진행 기록 초기화’를 누르세요. 별, 레슨, 저장된 게임이 지워집니다."],
- ["개인정보", "광고, 계정, 추적이 없어요. 자세한 내용: <a href=\"privacy.html#ko\">개인정보 처리방침</a>."]
-]}
+"en": {
+"title": "Help & Contact",
+"date": "We usually reply within two working days.",
+"s": [
+[
+"Contact us",
+"Email: {EMAIL}. Please tell us your device model and what happened."
+],
+[
+"How do I restore the Full Version?",
+"Open Settings in the app, tap “Restore Purchases” and answer the grown-up question. Use the same Apple Account that bought the Full Version."
+],
+[
+"Can my other children use the Full Version?",
+"Yes. Family Sharing is on, so everyone in your Apple family group gets the Full Version for free."
+],
+[
+"What is free?",
+"The Pawn and Knight lessons, practice mode, the Easy computer level and level 1 of every puzzle pack are free. The Full Version is a one-time purchase with no subscription."
+],
+[
+"How do I change the language?",
+"Open Settings in the app and choose one of the 44 languages."
+],
+[
+"How do I start over?",
+"Open Settings and tap “Reset progress”. Stars, lessons and saved games are erased."
+],
+[
+"Privacy",
+"No ads, no accounts, no tracking. Read the full privacy policy: <a href=\"privacy.html\">Privacy Policy</a>."
+]
+]
+},
+"tr": {
+"title": "Yardım ve İletişim",
+"date": "Genellikle iki iş günü içinde yanıt veririz.",
+"s": [
+[
+"Bize ulaşın",
+"E-posta: {EMAIL}. Lütfen cihaz modelinizi ve ne olduğunu yazın."
+],
+[
+"Tam Sürüm’ü nasıl geri yüklerim?",
+"Uygulamada Ayarlar’ı açın, “Satın Alımları Geri Yükle”ye dokunun ve büyüklere yönelik soruyu yanıtlayın. Tam Sürüm’ü satın alan Apple Hesabı’nı kullanın."
+],
+[
+"Diğer çocuklarım da Tam Sürüm’ü kullanabilir mi?",
+"Evet. Aile Paylaşımı açık; Apple aile grubunuzdaki herkes Tam Sürüm’ü ücretsiz kullanır."
+],
+[
+"Neler ücretsiz?",
+"Piyon ve At dersleri, alıştırma modu ve Kolay seviye ile her bulmaca paketinin 1. seviyesi ücretsizdir. Tam Sürüm tek seferlik bir satın alımdır, abonelik yoktur."
+],
+[
+"Dili nasıl değiştiririm?",
+"Uygulamada Ayarlar’ı açın ve 44 dilden birini seçin."
+],
+[
+"Baştan nasıl başlarım?",
+"Ayarlar’da “İlerlemeyi sıfırla”ya dokunun. Yıldızlar, dersler ve kayıtlı oyunlar silinir."
+],
+[
+"Gizlilik",
+"Reklam yok, hesap yok, takip yok. Tüm ayrıntılar: <a href=\"privacy.html#tr\">Gizlilik Politikası</a>."
+]
+]
+},
+"de": {
+"title": "Hilfe & Kontakt",
+"date": "Wir antworten meist innerhalb von zwei Werktagen.",
+"s": [
+[
+"Kontakt",
+"E-Mail: {EMAIL}. Bitte nennen Sie Ihr Gerätemodell und was passiert ist."
+],
+[
+"Wie stelle ich die Vollversion wieder her?",
+"Öffnen Sie in der App die Einstellungen, tippen Sie auf „Käufe wiederherstellen“ und beantworten Sie die Elternfrage. Verwenden Sie den Apple Account, mit dem gekauft wurde."
+],
+[
+"Können meine anderen Kinder die Vollversion nutzen?",
+"Ja. Die Familienfreigabe ist aktiv, alle in Ihrer Apple-Familie erhalten die Vollversion kostenlos."
+],
+[
+"Was ist kostenlos?",
+"Die Lektionen zu Bauer und Springer, der Übungsmodus und die Stufe Leicht sowie Level 1 jedes Rätselpakets. Die Vollversion ist ein einmaliger Kauf ohne Abo."
+],
+[
+"Wie ändere ich die Sprache?",
+"Öffnen Sie die Einstellungen in der App und wählen Sie eine der 44 Sprachen."
+],
+[
+"Wie fange ich von vorn an?",
+"Tippen Sie in den Einstellungen auf „Fortschritt zurücksetzen“. Sterne, Lektionen und gespeicherte Spiele werden gelöscht."
+],
+[
+"Datenschutz",
+"Keine Werbung, keine Konten, kein Tracking. Alle Details: <a href=\"privacy.html#de\">Datenschutzerklärung</a>."
+]
+]
+},
+"fr": {
+"title": "Aide et contact",
+"date": "Nous répondons en général sous deux jours ouvrés.",
+"s": [
+[
+"Nous contacter",
+"E-mail : {EMAIL}. Indiquez le modèle de votre appareil et ce qui s’est passé."
+],
+[
+"Comment restaurer la version complète ?",
+"Ouvrez les Réglages de l’app, touchez « Restaurer les achats » et répondez à la question pour les parents. Utilisez le compte Apple qui a fait l’achat."
+],
+[
+"Mes autres enfants peuvent-ils en profiter ?",
+"Oui. Le partage familial est activé : toute votre famille Apple obtient la version complète gratuitement."
+],
+[
+"Qu’est-ce qui est gratuit ?",
+"Les leçons du pion et du cavalier, le mode entraînement et le niveau Facile, ainsi que le niveau 1 de chaque pack de casse-tête. La version complète est un achat unique, sans abonnement."
+],
+[
+"Comment changer de langue ?",
+"Ouvrez les Réglages de l’app et choisissez l’une des 44 langues."
+],
+[
+"Comment recommencer ?",
+"Dans les Réglages, touchez « Effacer la progression ». Étoiles, leçons et parties enregistrées sont effacées."
+],
+[
+"Confidentialité",
+"Pas de pub, pas de compte, pas de suivi. Tous les détails : <a href=\"privacy.html#fr\">Politique de confidentialité</a>."
+]
+]
+},
+"es": {
+"title": "Ayuda y contacto",
+"date": "Solemos responder en dos días laborables.",
+"s": [
+[
+"Contáctanos",
+"Correo: {EMAIL}. Indícanos el modelo de tu dispositivo y qué ocurrió."
+],
+[
+"¿Cómo restauro la versión completa?",
+"Abre Ajustes en la app, toca «Restaurar compras» y responde la pregunta para adultos. Usa la misma cuenta de Apple con la que compraste."
+],
+[
+"¿Pueden usarla mis otros hijos?",
+"Sí. En familia está activado: todo tu grupo familiar de Apple obtiene la versión completa gratis."
+],
+[
+"¿Qué es gratis?",
+"Las lecciones del peón y del caballo, el modo práctica y el nivel Fácil, además del nivel 1 de cada paquete de acertijos. La versión completa es un pago único, sin suscripción."
+],
+[
+"¿Cómo cambio el idioma?",
+"Abre Ajustes en la app y elige uno de los 44 idiomas."
+],
+[
+"¿Cómo empiezo de nuevo?",
+"En Ajustes, toca «Borrar progreso». Se borran estrellas, lecciones y partidas guardadas."
+],
+[
+"Privacidad",
+"Sin anuncios, sin cuentas, sin rastreo. Todos los detalles: <a href=\"privacy.html#es\">Política de privacidad</a>."
+]
+]
+},
+"it": {
+"title": "Aiuto e contatti",
+"date": "Di solito rispondiamo entro due giorni lavorativi.",
+"s": [
+[
+"Contattaci",
+"Email: {EMAIL}. Indica il modello del dispositivo e cosa è successo."
+],
+[
+"Come ripristino la versione completa?",
+"Apri le Impostazioni nell’app, tocca «Ripristina acquisti» e rispondi alla domanda per i genitori. Usa lo stesso account Apple dell’acquisto."
+],
+[
+"Possono usarla anche gli altri miei figli?",
+"Sì. In famiglia è attivo: tutto il tuo gruppo famiglia Apple riceve la versione completa gratis."
+],
+[
+"Cosa è gratis?",
+"Le lezioni su pedone e cavallo, l’allenamento e il livello Facile, più il livello 1 di ogni pacchetto di enigmi. La versione completa è un acquisto unico, senza abbonamento."
+],
+[
+"Come cambio lingua?",
+"Apri le Impostazioni nell’app e scegli una delle 44 lingue."
+],
+[
+"Come ricomincio da capo?",
+"Nelle Impostazioni tocca «Azzera i progressi». Stelle, lezioni e partite salvate vengono cancellate."
+],
+[
+"Privacy",
+"Niente pubblicità, account o tracciamento. Tutti i dettagli: <a href=\"privacy.html#it\">Informativa sulla privacy</a>."
+]
+]
+},
+"pt-BR": {
+"title": "Ajuda e contato",
+"date": "Costumamos responder em até dois dias úteis.",
+"s": [
+[
+"Fale conosco",
+"E-mail: {EMAIL}. Conte o modelo do seu aparelho e o que aconteceu."
+],
+[
+"Como restauro a versão completa?",
+"Abra os Ajustes no app, toque em “Restaurar compras” e responda à pergunta para adultos. Use a mesma Conta Apple que fez a compra."
+],
+[
+"Meus outros filhos podem usar?",
+"Sim. O Compartilhamento Familiar está ativo: todos do seu grupo familiar Apple recebem a versão completa de graça."
+],
+[
+"O que é grátis?",
+"As lições do peão e do cavalo, o modo treino e o nível Fácil, além do nível 1 de cada pacote de desafios. A versão completa é uma compra única, sem assinatura."
+],
+[
+"Como mudo o idioma?",
+"Abra os Ajustes no app e escolha um dos 44 idiomas."
+],
+[
+"Como começo de novo?",
+"Nos Ajustes, toque em “Zerar progresso”. Estrelas, lições e partidas salvas são apagadas."
+],
+[
+"Privacidade",
+"Sem anúncios, sem contas, sem rastreamento. Todos os detalhes: <a href=\"privacy.html#pt-BR\">Política de Privacidade</a>."
+]
+]
+},
+"ru": {
+"title": "Помощь и связь",
+"date": "Обычно отвечаем в течение двух рабочих дней.",
+"s": [
+[
+"Связаться с нами",
+"E-mail: {EMAIL}. Укажите модель устройства и опишите, что произошло."
+],
+[
+"Как восстановить полную версию?",
+"Откройте настройки в приложении, нажмите «Восстановить покупки» и ответьте на вопрос для взрослых. Используйте тот же Apple Account, с которого была покупка."
+],
+[
+"Могут ли другие мои дети пользоваться полной версией?",
+"Да. Семейный доступ включён: вся ваша семейная группа Apple получает полную версию бесплатно."
+],
+[
+"Что бесплатно?",
+"Уроки про пешку и коня, тренировка и уровень «Лёгкий», а также 1-й уровень каждого набора задач. Полная версия — разовая покупка без подписки."
+],
+[
+"Как сменить язык?",
+"Откройте настройки в приложении и выберите один из 44 языков."
+],
+[
+"Как начать заново?",
+"В настройках нажмите «Сбросить прогресс». Звёзды, уроки и сохранённые партии будут удалены."
+],
+[
+"Конфиденциальность",
+"Без рекламы, аккаунтов и отслеживания. Подробнее: <a href=\"privacy.html#ru\">Политика конфиденциальности</a>."
+]
+]
+},
+"ja": {
+"title": "ヘルプとお問い合わせ",
+"date": "通常2営業日以内に返信します。",
+"s": [
+[
+"お問い合わせ",
+"メール：{EMAIL}　お使いの端末の機種と、起きたことを教えてください。"
+],
+[
+"フルバージョンを復元するには？",
+"アプリの「せってい」を開き、「購入を復元」をタップして保護者向けの質問に答えてください。購入時と同じApple Accountを使ってください。"
+],
+[
+"ほかの子どもも使えますか？",
+"はい。ファミリー共有に対応しているので、Appleのファミリーグループ全員が追加料金なしで使えます。"
+],
+[
+"無料で使えるのは？",
+"ポーンとナイトのレッスン、練習モード、「かんたん」レベル、各パズルパックのレベル1です。フルバージョンは買い切りで、サブスクリプションではありません。"
+],
+[
+"言語を変えるには？",
+"アプリの「せってい」を開き、44言語から選んでください。"
+],
+[
+"最初からやり直すには？",
+"「せってい」で「進み具合をリセット」をタップします。ほし、レッスン、保存した対戦が消去されます。"
+],
+[
+"プライバシー",
+"広告なし・アカウントなし・トラッキングなし。詳しくは<a href=\"privacy.html#ja\">プライバシーポリシー</a>をご覧ください。"
+]
+]
+},
+"ko": {
+"title": "도움말 및 문의",
+"date": "보통 영업일 기준 2일 이내에 답변드립니다.",
+"s": [
+[
+"문의하기",
+"이메일: {EMAIL}. 기기 모델과 어떤 일이 있었는지 알려 주세요."
+],
+[
+"정식 버전은 어떻게 복원하나요?",
+"앱의 설정을 열고 ‘구입 항목 복원’을 누른 뒤 보호자 질문에 답해 주세요. 구입할 때 사용한 Apple 계정을 사용해야 합니다."
+],
+[
+"다른 자녀도 쓸 수 있나요?",
+"네. 가족 공유가 켜져 있어 Apple 가족 그룹 모두가 정식 버전을 무료로 사용할 수 있어요."
+],
+[
+"무료로 쓸 수 있는 것은?",
+"폰과 나이트 레슨, 연습 모드, 쉬움 단계, 그리고 모든 퍼즐 팩의 1단계예요. 정식 버전은 구독이 아닌 1회 구입입니다."
+],
+[
+"언어는 어떻게 바꾸나요?",
+"앱의 설정을 열고 44개 언어 중 하나를 고르세요."
+],
+[
+"처음부터 다시 하려면?",
+"설정에서 ‘진행 기록 초기화’를 누르세요. 별, 레슨, 저장된 게임이 지워집니다."
+],
+[
+"개인정보",
+"광고, 계정, 추적이 없어요. 자세한 내용: <a href=\"privacy.html#ko\">개인정보 처리방침</a>."
+]
+]
+},
+"nl": {
+"title": "Hulp en contact",
+"date": "We antwoorden meestal binnen twee werkdagen.",
+"s": [
+[
+"Contact",
+"E-mail: {EMAIL}. Vermeld je apparaatmodel en wat er gebeurde."
+],
+[
+"Hoe herstel ik de volledige versie?",
+"Open Instellingen in de app, tik op ‘Herstel aankopen’ en beantwoord de vraag voor volwassenen. Gebruik hetzelfde Apple-account waarmee de volledige versie is gekocht."
+],
+[
+"Kunnen mijn andere kinderen de volledige versie gebruiken?",
+"Ja. Delen met gezin staat aan, dus iedereen in je Apple-gezinsgroep krijgt de volledige versie gratis."
+],
+[
+"Wat is gratis?",
+"De lessen over de pion en het paard, de oefenmodus, het makkelijke niveau en level 1 van elk puzzelpakket. De volledige versie is een eenmalige aankoop zonder abonnement."
+],
+[
+"Hoe verander ik de taal?",
+"Open Instellingen in de app en kies een van de 44 talen."
+],
+[
+"Hoe begin ik opnieuw?",
+"Open Instellingen en tik op ‘Wis voortgang’. Sterren, lessen en opgeslagen partijen worden gewist."
+],
+[
+"Privacy",
+"Geen reclame, geen account, geen tracking. Lees het volledige <a href=\"privacy.html#nl\">Privacybeleid</a>."
+]
+]
+},
+"pl": {
+"title": "Pomoc i kontakt",
+"date": "Zwykle odpowiadamy w ciągu dwóch dni roboczych.",
+"s": [
+[
+"Kontakt",
+"E-mail: {EMAIL}. Podaj model urządzenia i opisz, co się stało."
+],
+[
+"Jak przywrócić pełną wersję?",
+"Otwórz Ustawienia w aplikacji, stuknij „Przywróć zakupy” i odpowiedz na pytanie dla dorosłych. Użyj tego samego konta Apple, na którym kupiono pełną wersję."
+],
+[
+"Czy moje inne dzieci mogą korzystać z pełnej wersji?",
+"Tak. Chmura rodzinna jest włączona, więc każdy w Twojej grupie rodzinnej Apple dostaje pełną wersję za darmo."
+],
+[
+"Co jest darmowe?",
+"Lekcje o pionku i skoczku, tryb ćwiczeń, poziom łatwy i 1. poziom każdego pakietu łamigłówek. Pełna wersja to jednorazowy zakup bez subskrypcji."
+],
+[
+"Jak zmienić język?",
+"Otwórz Ustawienia w aplikacji i wybierz jeden z 44 języków."
+],
+[
+"Jak zacząć od nowa?",
+"Otwórz Ustawienia i stuknij „Wyzeruj postępy”. Gwiazdki, lekcje i zapisane partie zostaną usunięte."
+],
+[
+"Prywatność",
+"Bez reklam, bez kont, bez śledzenia. Przeczytaj pełną <a href=\"privacy.html#pl\">Polityka prywatności</a>."
+]
+]
+},
+"sv": {
+"title": "Hjälp och kontakt",
+"date": "Vi svarar oftast inom två arbetsdagar.",
+"s": [
+[
+"Kontakta oss",
+"E-post: {EMAIL}. Berätta vilken enhet du har och vad som hände."
+],
+[
+"Hur återställer jag fullversionen?",
+"Öppna Inställningar i appen, tryck på ”Återställ köp” och svara på frågan för vuxna. Använd samma Apple-konto som köpte fullversionen."
+],
+[
+"Kan mina andra barn använda fullversionen?",
+"Ja. Familjedelning är på, så alla i din Apple-familjegrupp får fullversionen gratis."
+],
+[
+"Vad är gratis?",
+"Lektionerna om bonden och springaren, övningsläget, den lätta nivån och nivå 1 i varje pusselpaket. Fullversionen är ett engångsköp utan prenumeration."
+],
+[
+"Hur byter jag språk?",
+"Öppna Inställningar i appen och välj ett av 44 språk."
+],
+[
+"Hur börjar jag om?",
+"Öppna Inställningar och tryck på ”Nollställ framsteg”. Stjärnor, lektioner och sparade partier raderas."
+],
+[
+"Integritet",
+"Ingen reklam, inga konton, ingen spårning. Läs hela <a href=\"privacy.html#sv\">Integritetspolicy</a>."
+]
+]
+},
+"nb": {
+"title": "Hjelp og kontakt",
+"date": "Vi svarer vanligvis innen to virkedager.",
+"s": [
+[
+"Kontakt oss",
+"E-post: {EMAIL}. Fortell oss hvilken enhet du har og hva som skjedde."
+],
+[
+"Hvordan gjenoppretter jeg fullversjonen?",
+"Åpne Innstillinger i appen, trykk på «Gjenopprett kjøp» og svar på spørsmålet for voksne. Bruk samme Apple-konto som kjøpte fullversjonen."
+],
+[
+"Kan de andre barna mine bruke fullversjonen?",
+"Ja. Familiedeling er slått på, så alle i Apple-familiegruppen din får fullversjonen gratis."
+],
+[
+"Hva er gratis?",
+"Leksjonene om bonden og springeren, øvingsmodus, det lette nivået og nivå 1 i hver oppgavepakke. Fullversjonen er et engangskjøp uten abonnement."
+],
+[
+"Hvordan bytter jeg språk?",
+"Åpne Innstillinger i appen og velg ett av 44 språk."
+],
+[
+"Hvordan begynner jeg på nytt?",
+"Åpne Innstillinger og trykk på «Nullstill fremgang». Stjerner, leksjoner og lagrede partier slettes."
+],
+[
+"Personvern",
+"Ingen reklame, ingen kontoer, ingen sporing. Les hele <a href=\"privacy.html#nb\">Personvernerklæring</a>."
+]
+]
+},
+"da": {
+"title": "Hjælp og kontakt",
+"date": "Vi svarer normalt inden for to hverdage.",
+"s": [
+[
+"Kontakt os",
+"E-mail: {EMAIL}. Fortæl os, hvilken enhed du har, og hvad der skete."
+],
+[
+"Hvordan gendanner jeg den fulde version?",
+"Åbn Indstillinger i appen, tryk på “Gendan køb”, og svar på spørgsmålet for voksne. Brug den samme Apple-konto, som købte den fulde version."
+],
+[
+"Kan mine andre børn bruge den fulde version?",
+"Ja. Familiedeling er slået til, så alle i din Apple-familiegruppe får den fulde version gratis."
+],
+[
+"Hvad er gratis?",
+"Lektionerne om bonden og springeren, øvetilstand, det lette niveau og niveau 1 i hver opgavepakke. Den fulde version er et engangskøb uden abonnement."
+],
+[
+"Hvordan skifter jeg sprog?",
+"Åbn Indstillinger i appen, og vælg et af de 44 sprog."
+],
+[
+"Hvordan starter jeg forfra?",
+"Åbn Indstillinger, og tryk på “Nulstil fremskridt”. Stjerner, lektioner og gemte partier slettes."
+],
+[
+"Privatliv",
+"Ingen reklamer, ingen konti, ingen sporing. Læs hele <a href=\"privacy.html#da\">Privatlivspolitik</a>."
+]
+]
+},
+"fi": {
+"title": "Ohjeet ja yhteystiedot",
+"date": "Vastaamme yleensä kahden arkipäivän kuluessa.",
+"s": [
+[
+"Ota yhteyttä",
+"Sähköposti: {EMAIL}. Kerro laitteesi malli ja mitä tapahtui."
+],
+[
+"Miten palautan täyden version?",
+"Avaa sovelluksessa Asetukset, napauta ”Palauta ostot” ja vastaa aikuisen kysymykseen. Käytä samaa Apple-tiliä, jolla täysi versio ostettiin."
+],
+[
+"Voivatko muut lapseni käyttää täyttä versiota?",
+"Kyllä. Perhejako on päällä, joten kaikki Apple-perheryhmäsi jäsenet saavat täyden version maksutta."
+],
+[
+"Mikä on ilmaista?",
+"Sotilaan ja ratsun tunnit, harjoitustila, helppo taso ja jokaisen tehtäväpaketin ensimmäinen taso. Täysi versio on kertaosto ilman tilausta."
+],
+[
+"Miten vaihdan kielen?",
+"Avaa sovelluksessa Asetukset ja valitse yksi 44 kielestä."
+],
+[
+"Miten aloitan alusta?",
+"Avaa Asetukset ja napauta ”Nollaa edistyminen”. Tähdet, tunnit ja tallennetut pelit poistetaan."
+],
+[
+"Tietosuoja",
+"Ei mainoksia, ei tilejä, ei seurantaa. Lue koko <a href=\"privacy.html#fi\">Tietosuojakäytäntö</a>."
+]
+]
+},
+"cs": {
+"title": "Pomoc a kontakt",
+"date": "Obvykle odpovídáme do dvou pracovních dnů.",
+"s": [
+[
+"Napište nám",
+"E-mail: {EMAIL}. Uveďte prosím model zařízení a co se stalo."
+],
+[
+"Jak obnovím plnou verzi?",
+"Otevřete v aplikaci Nastavení, klepněte na „Obnovit nákupy“ a odpovězte na otázku pro dospělé. Použijte stejný Apple účet, kterým jste plnou verzi koupili."
+],
+[
+"Můžou plnou verzi používat i mé další děti?",
+"Ano. Rodinné sdílení je zapnuté, takže plnou verzi zdarma dostane každý ve vaší rodinné skupině Apple."
+],
+[
+"Co je zdarma?",
+"Lekce o pěšci a jezdci, režim cvičení, lehká úroveň a 1. úroveň každého balíčku hádanek. Plná verze je jednorázový nákup bez předplatného."
+],
+[
+"Jak změním jazyk?",
+"Otevřete v aplikaci Nastavení a vyberte jeden ze 44 jazyků."
+],
+[
+"Jak začít znovu?",
+"Otevřete Nastavení a klepněte na „Vynulovat pokrok“. Hvězdičky, lekce a uložené partie se smažou."
+],
+[
+"Soukromí",
+"Žádné reklamy, účty ani sledování. Celé znění: <a href=\"privacy.html#cs\">Zásady ochrany soukromí</a>."
+]
+]
+},
+"sk": {
+"title": "Pomoc a kontakt",
+"date": "Zvyčajne odpovedáme do dvoch pracovných dní.",
+"s": [
+[
+"Napíšte nám",
+"E-mail: {EMAIL}. Uveďte, prosím, model zariadenia a čo sa stalo."
+],
+[
+"Ako obnovím plnú verziu?",
+"Otvorte v aplikácii Nastavenia, ťuknite na „Obnoviť nákupy“ a odpovedzte na otázku pre dospelých. Použite rovnaký Apple účet, ktorým ste plnú verziu kúpili."
+],
+[
+"Môžu plnú verziu používať aj moje ďalšie deti?",
+"Áno. Rodinné zdieľanie je zapnuté, takže plnú verziu zadarmo dostane každý vo vašej rodinnej skupine Apple."
+],
+[
+"Čo je zadarmo?",
+"Lekcie o pešiakovi a jazdcovi, režim cvičenia, ľahká úroveň a 1. úroveň každého balíčka hádaniek. Plná verzia je jednorazový nákup bez predplatného."
+],
+[
+"Ako zmením jazyk?",
+"Otvorte v aplikácii Nastavenia a vyberte jeden zo 44 jazykov."
+],
+[
+"Ako začať odznova?",
+"Otvorte Nastavenia a ťuknite na „Vynulovať pokrok“. Hviezdičky, lekcie a uložené partie sa vymažú."
+],
+[
+"Súkromie",
+"Žiadne reklamy, účty ani sledovanie. Celé znenie: <a href=\"privacy.html#sk\">Zásady ochrany súkromia</a>."
+]
+]
+},
+"hu": {
+"title": "Súgó és kapcsolat",
+"date": "Általában két munkanapon belül válaszolunk.",
+"s": [
+[
+"Írj nekünk",
+"E-mail: {EMAIL}. Írd meg a készülék típusát és hogy mi történt."
+],
+[
+"Hogyan állíthatom vissza a teljes verziót?",
+"Nyisd meg az appban: Beállítások, koppints erre: „Vásárlások visszaállítása”, és válaszolj a felnőtteknek szóló kérdésre. Ugyanazt az Apple-fiókot használd, amellyel a teljes verziót megvetted."
+],
+[
+"Használhatják a többi gyerekem is a teljes verziót?",
+"Igen. A Családi megosztás be van kapcsolva, így az Apple-családcsoport minden tagja ingyen megkapja a teljes verziót."
+],
+[
+"Mi ingyenes?",
+"A gyalog- és a huszárlecke, a gyakorló mód, a könnyű szint és minden feladványcsomag 1. szintje. A teljes verzió egyszeri vásárlás, előfizetés nélkül."
+],
+[
+"Hogyan válthatok nyelvet?",
+"Nyisd meg az appban: Beállítások, és válassz a 44 nyelv közül."
+],
+[
+"Hogyan kezdhetem újra?",
+"Nyisd meg: Beállítások, és koppints erre: „Eredmények törlése”. A csillagok, leckék és mentett játszmák törlődnek."
+],
+[
+"Adatvédelem",
+"Nincs reklám, nincs fiók, nincs követés. A teljes szöveg: <a href=\"privacy.html#hu\">Adatvédelmi irányelvek</a>."
+]
+]
+},
+"ro": {
+"title": "Ajutor și contact",
+"date": "De obicei răspundem în două zile lucrătoare.",
+"s": [
+[
+"Scrieți-ne",
+"E-mail: {EMAIL}. Spuneți-ne modelul dispozitivului și ce s-a întâmplat."
+],
+[
+"Cum restaurez versiunea completă?",
+"Deschideți Setări în aplicație, atingeți „Restaurează achizițiile” și răspundeți la întrebarea pentru adulți. Folosiți același cont Apple cu care a fost cumpărată versiunea completă."
+],
+[
+"Pot folosi și ceilalți copii versiunea completă?",
+"Da. Partajarea familială este activată, deci toți membrii grupului familial Apple primesc versiunea completă gratuit."
+],
+[
+"Ce este gratuit?",
+"Lecțiile despre pion și cal, modul de exersare, nivelul ușor și nivelul 1 din fiecare pachet de puzzle-uri. Versiunea completă este o achiziție unică, fără abonament."
+],
+[
+"Cum schimb limba?",
+"Deschideți Setări în aplicație și alegeți una dintre cele 44 de limbi."
+],
+[
+"Cum o iau de la capăt?",
+"Deschideți Setări și atingeți „Resetează progresul”. Stelele, lecțiile și partidele salvate se șterg."
+],
+[
+"Confidențialitate",
+"Fără reclame, fără conturi, fără urmărire. Citiți întreaga <a href=\"privacy.html#ro\">Politica de confidențialitate</a>."
+]
+]
+},
+"hr": {
+"title": "Pomoć i kontakt",
+"date": "Obično odgovaramo u roku od dva radna dana.",
+"s": [
+[
+"Javite nam se",
+"E-pošta: {EMAIL}. Navedite model uređaja i što se dogodilo."
+],
+[
+"Kako vratiti punu verziju?",
+"U aplikaciji otvorite Postavke, dodirnite „Vrati kupnje“ i odgovorite na pitanje za odrasle. Koristite isti Apple račun kojim je kupljena puna verzija."
+],
+[
+"Mogu li i moja druga djeca koristiti punu verziju?",
+"Da. Obiteljsko dijeljenje je uključeno, pa svi u vašoj Apple obiteljskoj grupi besplatno dobivaju punu verziju."
+],
+[
+"Što je besplatno?",
+"Lekcije o pješaku i skakaču, način vježbe, laka razina i 1. razina svakog paketa zagonetki. Puna verzija jednokratna je kupnja bez pretplate."
+],
+[
+"Kako promijeniti jezik?",
+"U aplikaciji otvorite Postavke i odaberite jedan od 44 jezika."
+],
+[
+"Kako početi ispočetka?",
+"Otvorite Postavke i dodirnite „Poništi napredak“. Zvjezdice, lekcije i spremljene partije bit će obrisane."
+],
+[
+"Privatnost",
+"Bez reklama, bez računa, bez praćenja. Pročitajte cijela <a href=\"privacy.html#hr\">Pravila privatnosti</a>."
+]
+]
+},
+"sl": {
+"title": "Pomoč in stik",
+"date": "Običajno odgovorimo v dveh delovnih dneh.",
+"s": [
+[
+"Pišite nam",
+"E-pošta: {EMAIL}. Navedite model naprave in kaj se je zgodilo."
+],
+[
+"Kako obnovim polno različico?",
+"V aplikaciji odprite Nastavitve, tapnite »Obnovi nakupe« in odgovorite na vprašanje za odrasle. Uporabite isti Apple račun, s katerim je bila polna različica kupljena."
+],
+[
+"Ali lahko polno različico uporabljajo tudi moji drugi otroci?",
+"Da. Družinska skupna raba je vklopljena, zato polno različico brezplačno dobijo vsi v vaši družinski skupini Apple."
+],
+[
+"Kaj je brezplačno?",
+"Lekciji o kmetu in skakaču, način vadbe, lahka stopnja in 1. stopnja vsakega paketa ugank. Polna različica je enkratni nakup brez naročnine."
+],
+[
+"Kako zamenjam jezik?",
+"V aplikaciji odprite Nastavitve in izberite enega od 44 jezikov."
+],
+[
+"Kako začnem znova?",
+"Odprite Nastavitve in tapnite »Ponastavi napredek«. Zvezdice, lekcije in shranjene partije se izbrišejo."
+],
+[
+"Zasebnost",
+"Brez oglasov, brez računov, brez sledenja. Preberite celoten <a href=\"privacy.html#sl\">Pravilnik o zasebnosti</a>."
+]
+]
+},
+"el": {
+"title": "Βοήθεια και επικοινωνία",
+"date": "Συνήθως απαντάμε μέσα σε δύο εργάσιμες.",
+"s": [
+[
+"Επικοινωνία",
+"Email: {EMAIL}. Γράψτε μας το μοντέλο της συσκευής και τι συνέβη."
+],
+[
+"Πώς επαναφέρω την πλήρη έκδοση;",
+"Ανοίξτε τις Ρυθμίσεις στην εφαρμογή, πατήστε «Επαναφορά αγορών» και απαντήστε στην ερώτηση για ενήλικες. Χρησιμοποιήστε τον ίδιο λογαριασμό Apple με τον οποίο αγοράστηκε η πλήρης έκδοση."
+],
+[
+"Μπορούν τα άλλα μου παιδιά να έχουν την πλήρη έκδοση;",
+"Ναι. Η Οικογενειακή κοινή χρήση είναι ενεργή, οπότε όλοι στην οικογενειακή ομάδα Apple παίρνουν δωρεάν την πλήρη έκδοση."
+],
+[
+"Τι είναι δωρεάν;",
+"Τα μαθήματα για το πιόνι και τον ίππο, η εξάσκηση, το εύκολο επίπεδο και το 1ο επίπεδο κάθε πακέτου γρίφων. Η πλήρης έκδοση είναι εφάπαξ αγορά χωρίς συνδρομή."
+],
+[
+"Πώς αλλάζω γλώσσα;",
+"Ανοίξτε τις Ρυθμίσεις στην εφαρμογή και διαλέξτε μία από τις 44 γλώσσες."
+],
+[
+"Πώς ξεκινάω από την αρχή;",
+"Ανοίξτε τις Ρυθμίσεις και πατήστε «Μηδενισμός προόδου». Τα αστέρια, τα μαθήματα και τα αποθηκευμένα παιχνίδια διαγράφονται."
+],
+[
+"Απόρρητο",
+"Χωρίς διαφημίσεις, λογαριασμούς ή παρακολούθηση. Διαβάστε ολόκληρη την <a href=\"privacy.html#el\">Πολιτική απορρήτου</a>."
+]
+]
+},
+"uk": {
+"title": "Допомога й контакти",
+"date": "Зазвичай відповідаємо протягом двох робочих днів.",
+"s": [
+[
+"Напишіть нам",
+"Пошта: {EMAIL}. Вкажіть модель пристрою й що сталося."
+],
+[
+"Як відновити повну версію?",
+"Відкрийте Налаштування у застосунку, торкніться «Відновити покупки» і дайте відповідь на питання для дорослих. Використовуйте той самий акаунт Apple, з якого купували повну версію."
+],
+[
+"Чи можуть інші мої діти користуватися повною версією?",
+"Так. Сімейний доступ увімкнено, тож усі у вашій сімейній групі Apple отримують повну версію безкоштовно."
+],
+[
+"Що безкоштовно?",
+"Уроки про пішака й коня, режим тренування, легкий рівень і 1-й рівень кожного набору задач. Повна версія — разова покупка без підписки."
+],
+[
+"Як змінити мову?",
+"Відкрийте Налаштування у застосунку й оберіть одну з 44 мов."
+],
+[
+"Як почати спочатку?",
+"Відкрийте Налаштування і торкніться «Скинути прогрес». Зірочки, уроки та збережені партії буде стерто."
+],
+[
+"Конфіденційність",
+"Без реклами, без акаунтів, без стеження. Повний текст: <a href=\"privacy.html#uk\">Політика конфіденційності</a>."
+]
+]
+},
+"ca": {
+"title": "Ajuda i contacte",
+"date": "Normalment responem en dos dies feiners.",
+"s": [
+[
+"Escriviu-nos",
+"Correu: {EMAIL}. Digueu-nos el model del dispositiu i què ha passat."
+],
+[
+"Com restauro la versió completa?",
+"Obriu Configuració a l'app, toqueu «Restaura les compres» i responeu la pregunta per a adults. Feu servir el mateix compte d'Apple amb què es va comprar la versió completa."
+],
+[
+"La poden fer servir els meus altres fills?",
+"Sí. En família està activat, així que tothom del vostre grup familiar d'Apple té la versió completa gratis."
+],
+[
+"Què és gratuït?",
+"Les lliçons del peó i el cavall, el mode de pràctica, el nivell fàcil i el nivell 1 de cada paquet de trencaclosques. La versió completa és una compra única sense subscripció."
+],
+[
+"Com canvio l'idioma?",
+"Obriu Configuració a l'app i trieu un dels 44 idiomes."
+],
+[
+"Com torno a començar?",
+"Obriu Configuració i toqueu «Restableix el progrés». S'esborren les estrelles, les lliçons i les partides desades."
+],
+[
+"Privacitat",
+"Sense anuncis, sense comptes, sense seguiment. Llegiu tota la <a href=\"privacy.html#ca\">Política de privacitat</a>."
+]
+]
+},
+"pt-PT": {
+"title": "Ajuda e contacto",
+"date": "Normalmente respondemos em dois dias úteis.",
+"s": [
+[
+"Contacte-nos",
+"E-mail: {EMAIL}. Indique o modelo do dispositivo e o que aconteceu."
+],
+[
+"Como restauro a versão completa?",
+"Abra Definições na app, toque em «Restaurar compras» e responda à pergunta para adultos. Use a mesma conta Apple com que a versão completa foi comprada."
+],
+[
+"Os meus outros filhos podem usar a versão completa?",
+"Sim. A Partilha com a família está ativa, por isso todos no seu grupo familiar Apple recebem a versão completa gratuitamente."
+],
+[
+"O que é grátis?",
+"As lições do peão e do cavalo, o modo de prática, o nível fácil e o nível 1 de cada pacote de desafios. A versão completa é uma compra única, sem subscrição."
+],
+[
+"Como mudo o idioma?",
+"Abra Definições na app e escolha um dos 44 idiomas."
+],
+[
+"Como começo de novo?",
+"Abra Definições e toque em «Repor progresso». As estrelas, as lições e os jogos guardados são apagados."
+],
+[
+"Privacidade",
+"Sem anúncios, sem contas, sem rastreio. Leia a <a href=\"privacy.html#pt-PT\">Política de privacidade</a> completa."
+]
+]
+},
+"id": {
+"title": "Bantuan & Kontak",
+"date": "Biasanya kami membalas dalam dua hari kerja.",
+"s": [
+[
+"Hubungi kami",
+"Email: {EMAIL}. Sebutkan model perangkat Anda dan apa yang terjadi."
+],
+[
+"Bagaimana memulihkan versi lengkap?",
+"Buka Pengaturan di aplikasi, ketuk “Pulihkan Pembelian”, lalu jawab pertanyaan untuk orang dewasa. Gunakan Akun Apple yang sama dengan yang membeli versi lengkap."
+],
+[
+"Bisakah anak saya yang lain memakai versi lengkap?",
+"Bisa. Berbagi Keluarga aktif, jadi semua anggota grup keluarga Apple Anda mendapat versi lengkap gratis."
+],
+[
+"Apa saja yang gratis?",
+"Pelajaran pion dan kuda, mode latihan, tingkat mudah, dan level 1 setiap paket teka-teki. Versi lengkap adalah pembelian sekali bayar tanpa langganan."
+],
+[
+"Bagaimana mengganti bahasa?",
+"Buka Pengaturan di aplikasi dan pilih salah satu dari 44 bahasa."
+],
+[
+"Bagaimana memulai dari awal?",
+"Buka Pengaturan dan ketuk “Atur ulang kemajuan”. Bintang, pelajaran, dan permainan tersimpan akan dihapus."
+],
+[
+"Privasi",
+"Tanpa iklan, tanpa akun, tanpa pelacakan. Baca <a href=\"privacy.html#id\">Kebijakan Privasi</a> selengkapnya."
+]
+]
+},
+"ms": {
+"title": "Bantuan & Hubungi",
+"date": "Kami biasanya membalas dalam dua hari bekerja.",
+"s": [
+[
+"Hubungi kami",
+"E-mel: {EMAIL}. Nyatakan model peranti anda dan apa yang berlaku."
+],
+[
+"Bagaimana memulihkan versi penuh?",
+"Buka Tetapan dalam aplikasi, ketik “Pulihkan Pembelian” dan jawab soalan untuk orang dewasa. Gunakan Akaun Apple yang sama yang membeli versi penuh."
+],
+[
+"Bolehkah anak-anak saya yang lain menggunakan versi penuh?",
+"Boleh. Perkongsian Keluarga dihidupkan, jadi semua ahli kumpulan keluarga Apple anda mendapat versi penuh secara percuma."
+],
+[
+"Apa yang percuma?",
+"Pelajaran bidak dan kuda, mod latihan, tahap mudah dan tahap 1 setiap pek teka-teki. Versi penuh ialah pembelian sekali tanpa langganan."
+],
+[
+"Bagaimana menukar bahasa?",
+"Buka Tetapan dalam aplikasi dan pilih satu daripada 44 bahasa."
+],
+[
+"Bagaimana untuk bermula semula?",
+"Buka Tetapan dan ketik “Set semula kemajuan”. Bintang, pelajaran dan permainan yang disimpan akan dipadam."
+],
+[
+"Privasi",
+"Tiada iklan, tiada akaun, tiada penjejakan. Baca <a href=\"privacy.html#ms\">Dasar Privasi</a> sepenuhnya."
+]
+]
+},
+"vi": {
+"title": "Trợ giúp & Liên hệ",
+"date": "Chúng tôi thường trả lời trong vòng hai ngày làm việc.",
+"s": [
+[
+"Liên hệ",
+"Email: {EMAIL}. Hãy cho biết đời máy và chuyện gì đã xảy ra."
+],
+[
+"Làm sao khôi phục bản đầy đủ?",
+"Mở Cài đặt trong ứng dụng, chạm “Khôi phục giao dịch mua” và trả lời câu hỏi dành cho người lớn. Hãy dùng cùng Tài khoản Apple đã mua bản đầy đủ."
+],
+[
+"Các con khác của tôi có dùng được bản đầy đủ không?",
+"Có. Chia sẻ trong gia đình đang bật, nên mọi người trong nhóm gia đình Apple của bạn đều có bản đầy đủ miễn phí."
+],
+[
+"Những gì miễn phí?",
+"Bài học về Tốt và Mã, chế độ luyện tập, mức dễ và cấp 1 của mỗi gói câu đố. Bản đầy đủ là mua một lần, không đăng ký định kỳ."
+],
+[
+"Làm sao đổi ngôn ngữ?",
+"Mở Cài đặt trong ứng dụng và chọn một trong 44 ngôn ngữ."
+],
+[
+"Làm sao chơi lại từ đầu?",
+"Mở Cài đặt và chạm “Đặt lại tiến độ”. Ngôi sao, bài học và ván cờ đã lưu sẽ bị xóa."
+],
+[
+"Quyền riêng tư",
+"Không quảng cáo, không tài khoản, không theo dõi. Đọc đầy đủ <a href=\"privacy.html#vi\">Chính sách quyền riêng tư</a>."
+]
+]
+},
+"th": {
+"title": "ความช่วยเหลือและติดต่อ",
+"date": "ปกติเราตอบกลับภายในสองวันทำการ",
+"s": [
+[
+"ติดต่อเรา",
+"อีเมล: {EMAIL} โปรดบอกรุ่นอุปกรณ์และสิ่งที่เกิดขึ้น"
+],
+[
+"จะกู้คืนเวอร์ชันเต็มได้อย่างไร",
+"เปิดการตั้งค่าในแอป แตะ “กู้คืนการซื้อ” แล้วตอบคำถามสำหรับผู้ใหญ่ ใช้บัญชี Apple เดียวกับที่ซื้อเวอร์ชันเต็ม"
+],
+[
+"ลูกคนอื่นใช้เวอร์ชันเต็มได้ไหม",
+"ได้ การแชร์กันในครอบครัวเปิดอยู่ ทุกคนในกลุ่มครอบครัว Apple ของคุณจึงได้เวอร์ชันเต็มฟรี"
+],
+[
+"อะไรบ้างที่ฟรี",
+"บทเรียนเบี้ยและม้า โหมดฝึก ระดับง่าย และด่านที่ 1 ของปริศนาทุกชุด เวอร์ชันเต็มเป็นการซื้อครั้งเดียว ไม่มีการสมัครสมาชิก"
+],
+[
+"จะเปลี่ยนภาษาได้อย่างไร",
+"เปิดการตั้งค่าในแอปแล้วเลือกหนึ่งใน 44 ภาษา"
+],
+[
+"จะเริ่มใหม่ได้อย่างไร",
+"เปิดการตั้งค่าแล้วแตะ “รีเซ็ตความคืบหน้า” ดาว บทเรียน และเกมที่บันทึกไว้จะถูกลบ"
+],
+[
+"ความเป็นส่วนตัว",
+"ไม่มีโฆษณา ไม่มีบัญชี ไม่มีการติดตาม อ่าน<a href=\"privacy.html#th\">นโยบายความเป็นส่วนตัว</a>ฉบับเต็ม"
+]
+]
+},
+"hi": {
+"title": "मदद और संपर्क",
+"date": "हम आमतौर पर दो कामकाजी दिनों में जवाब देते हैं।",
+"s": [
+[
+"हमसे संपर्क करें",
+"ईमेल: {EMAIL}। अपने डिवाइस का मॉडल और क्या हुआ, यह बताएँ।"
+],
+[
+"पूरा वर्ज़न वापस कैसे लाएँ?",
+"ऐप में सेटिंग्स खोलें, ‘ख़रीदारी रीस्टोर करें’ पर टैप करें और बड़ों वाले सवाल का जवाब दें। वही Apple अकाउंट इस्तेमाल करें जिससे पूरा वर्ज़न ख़रीदा था।"
+],
+[
+"क्या मेरे दूसरे बच्चे भी पूरा वर्ज़न इस्तेमाल कर सकते हैं?",
+"हाँ। फ़ैमिली शेयरिंग चालू है, इसलिए आपके Apple परिवार समूह में सबको पूरा वर्ज़न मुफ़्त मिलता है।"
+],
+[
+"क्या मुफ़्त है?",
+"प्यादे और घोड़े के पाठ, अभ्यास मोड, आसान लेवल और हर पहेली पैक का पहला लेवल। पूरा वर्ज़न एक बार की ख़रीदारी है, कोई सब्सक्रिप्शन नहीं।"
+],
+[
+"भाषा कैसे बदलें?",
+"ऐप में सेटिंग्स खोलें और 44 भाषाओं में से एक चुनें।"
+],
+[
+"फिर से शुरू कैसे करें?",
+"सेटिंग्स खोलें और ‘प्रगति रीसेट करें’ पर टैप करें। सितारे, पाठ और सेव किए गए खेल मिट जाएँगे।"
+],
+[
+"गोपनीयता",
+"न विज्ञापन, न अकाउंट, न ट्रैकिंग। पूरी <a href=\"privacy.html#hi\">गोपनीयता नीति</a> पढ़ें।"
+]
+]
+},
+"ar": {
+"title": "المساعدة والتواصل",
+"date": "نرد عادةً خلال يومَي عمل.",
+"s": [
+[
+"تواصل معنا",
+"البريد الإلكتروني: {EMAIL}. أخبرنا بطراز جهازك وبما حدث."
+],
+[
+"كيف أستعيد النسخة الكاملة؟",
+"افتح الإعدادات في التطبيق، واضغط «استعادة المشتريات»، ثم أجب عن سؤال الكبار. استخدم حساب Apple نفسه الذي اشتريت به النسخة الكاملة."
+],
+[
+"هل يمكن لأطفالي الآخرين استخدام النسخة الكاملة؟",
+"نعم. المشاركة العائلية مفعّلة، لذا يحصل كل أفراد مجموعتك العائلية في Apple على النسخة الكاملة مجانًا."
+],
+[
+"ما المجاني؟",
+"درسا البيدق والحصان، ووضع التدريب، والمستوى السهل، والمستوى الأول من كل حزمة ألغاز. النسخة الكاملة شراء لمرة واحدة بلا اشتراك."
+],
+[
+"كيف أغيّر اللغة؟",
+"افتح الإعدادات في التطبيق واختر واحدة من 44 لغة."
+],
+[
+"كيف أبدأ من جديد؟",
+"افتح الإعدادات واضغط «مسح التقدّم». ستُمسح النجوم والدروس والمباريات المحفوظة."
+],
+[
+"الخصوصية",
+"بلا إعلانات ولا حسابات ولا تتبّع. اقرأ <a href=\"privacy.html#ar\">سياسة الخصوصية</a> كاملة."
+]
+]
+},
+"he": {
+"title": "עזרה ויצירת קשר",
+"date": "בדרך כלל אנחנו עונים תוך שני ימי עבודה.",
+"s": [
+[
+"צרו קשר",
+"אימייל: {EMAIL}. ספרו לנו מה דגם המכשיר ומה קרה."
+],
+[
+"איך משחזרים את הגרסה המלאה?",
+"פתחו את הגדרות באפליקציה, הקישו על „שחזור רכישות” וענו על השאלה למבוגרים. השתמשו באותו חשבון Apple שבו נקנתה הגרסה המלאה."
+],
+[
+"גם הילדים האחרים שלי יכולים להשתמש בגרסה המלאה?",
+"כן. שיתוף משפחתי מופעל, כך שכל מי שבקבוצה המשפחתית שלכם ב־Apple מקבל את הגרסה המלאה בחינם."
+],
+[
+"מה בחינם?",
+"השיעורים על הרגלי והפרש, מצב התרגול, הרמה הקלה והשלב הראשון בכל חבילת חידות. הגרסה המלאה היא רכישה חד־פעמית בלי מינוי."
+],
+[
+"איך מחליפים שפה?",
+"פתחו את הגדרות באפליקציה ובחרו אחת מ־44 השפות."
+],
+[
+"איך מתחילים מחדש?",
+"פתחו את הגדרות והקישו על „איפוס ההתקדמות”. הכוכבים, השיעורים והמשחקים השמורים יימחקו."
+],
+[
+"פרטיות",
+"בלי פרסומות, בלי חשבונות, בלי מעקב. ל<a href=\"privacy.html#he\">מדיניות פרטיות</a> המלאה."
+]
+]
+},
+"bn": {
+"title": "সাহায্য ও যোগাযোগ",
+"date": "আমরা সাধারণত দুই কর্মদিবসের মধ্যে উত্তর দিই।",
+"s": [
+[
+"যোগাযোগ করুন",
+"ইমেল: {EMAIL}। আপনার ডিভাইসের মডেল আর কী হয়েছে তা জানান।"
+],
+[
+"পূর্ণ সংস্করণ কীভাবে ফিরিয়ে আনব?",
+"অ্যাপে সেটিংস খুলুন, ‘কেনাকাটা ফিরিয়ে আনুন’ চাপুন এবং বড়দের প্রশ্নের উত্তর দিন। যে Apple অ্যাকাউন্ট দিয়ে কেনা হয়েছিল, সেটিই ব্যবহার করুন।"
+],
+[
+"আমার অন্য সন্তানরাও কি পূর্ণ সংস্করণ পাবে?",
+"হ্যাঁ। ফ্যামিলি শেয়ারিং চালু আছে, তাই আপনার Apple পরিবার গ্রুপের সবাই বিনা মূল্যে পূর্ণ সংস্করণ পায়।"
+],
+[
+"কী কী বিনা মূল্যে?",
+"বোড়ে ও ঘোড়ার পাঠ, অনুশীলন মোড, সহজ লেভেল আর প্রতিটি ধাঁধা প্যাকের প্রথম লেভেল। পূর্ণ সংস্করণ একবারের কেনাকাটা, কোনো সাবস্ক্রিপশন নেই।"
+],
+[
+"ভাষা কীভাবে বদলাব?",
+"অ্যাপে সেটিংস খুলে ৪৪টি ভাষার একটি বেছে নিন।"
+],
+[
+"আবার শুরু থেকে কীভাবে খেলব?",
+"সেটিংস খুলে ‘অগ্রগতি রিসেট করুন’ চাপুন। তারা, পাঠ আর সেভ করা খেলা মুছে যাবে।"
+],
+[
+"গোপনীয়তা",
+"বিজ্ঞাপন নেই, অ্যাকাউন্ট নেই, ট্র্যাকিং নেই। পুরো <a href=\"privacy.html#bn\">গোপনীয়তা নীতি</a> পড়ুন।"
+]
+]
+},
+"mr": {
+"title": "मदत आणि संपर्क",
+"date": "आम्ही साधारणपणे दोन कामकाजाच्या दिवसांत उत्तर देतो.",
+"s": [
+[
+"आमच्याशी संपर्क साधा",
+"ईमेल: {EMAIL}. तुमच्या डिव्हाइसचे मॉडेल आणि काय झाले ते सांगा."
+],
+[
+"पूर्ण आवृत्ती परत कशी मिळवायची?",
+"ॲपमध्ये सेटिंग्ज उघडा, ‘खरेदी पुन्हा मिळवा’ वर टॅप करा आणि मोठ्यांसाठीच्या प्रश्नाचे उत्तर द्या. ज्या Apple अकाउंटने खरेदी केली तेच वापरा."
+],
+[
+"माझी इतर मुलेही पूर्ण आवृत्ती वापरू शकतात का?",
+"हो. फॅमिली शेअरिंग चालू आहे, त्यामुळे तुमच्या Apple कुटुंब गटातील सगळ्यांना पूर्ण आवृत्ती मोफत मिळते."
+],
+[
+"काय मोफत आहे?",
+"प्यादे आणि घोड्याचे धडे, सराव मोड, सोपी लेव्हल आणि प्रत्येक कोडी पॅकची पहिली लेव्हल. पूर्ण आवृत्ती ही एकदाच करायची खरेदी आहे, सबस्क्रिप्शन नाही."
+],
+[
+"भाषा कशी बदलायची?",
+"ॲपमध्ये सेटिंग्ज उघडा आणि 44 भाषांपैकी एक निवडा."
+],
+[
+"पुन्हा सुरुवातीपासून कसे खेळायचे?",
+"सेटिंग्ज उघडा आणि ‘प्रगती रीसेट करा’ वर टॅप करा. तारे, धडे आणि सेव्ह केलेले खेळ पुसले जातील."
+],
+[
+"गोपनीयता",
+"जाहिराती नाहीत, अकाउंट नाही, ट्रॅकिंग नाही. संपूर्ण <a href=\"privacy.html#mr\">गोपनीयता धोरण</a> वाचा."
+]
+]
+},
+"gu": {
+"title": "મદદ અને સંપર્ક",
+"date": "અમે સામાન્ય રીતે બે કામકાજના દિવસમાં જવાબ આપીએ છીએ.",
+"s": [
+[
+"અમારો સંપર્ક કરો",
+"ઈમેલ: {EMAIL}. તમારા ડિવાઇસનું મોડેલ અને શું થયું તે જણાવો."
+],
+[
+"પૂર્ણ વર્ઝન પાછું કેવી રીતે મેળવું?",
+"એપમાં સેટિંગ્સ ખોલો, ‘ખરીદી પાછી મેળવો’ પર ટૅપ કરો અને મોટાઓ માટેના પ્રશ્નનો જવાબ આપો. જે Apple એકાઉન્ટથી ખરીદ્યું હતું તે જ વાપરો."
+],
+[
+"મારાં બીજાં બાળકો પણ પૂર્ણ વર્ઝન વાપરી શકે?",
+"હા. ફેમિલી શેરિંગ ચાલુ છે, તેથી તમારા Apple પરિવાર જૂથમાં દરેકને પૂર્ણ વર્ઝન મફત મળે છે."
+],
+[
+"શું મફત છે?",
+"પ્યાદા અને ઘોડાના પાઠ, પ્રેક્ટિસ મોડ, સરળ લેવલ અને દરેક કોયડા પેકનું પહેલું લેવલ. પૂર્ણ વર્ઝન એક જ વારની ખરીદી છે, કોઈ સબ્સ્ક્રિપ્શન નહીં."
+],
+[
+"ભાષા કેવી રીતે બદલું?",
+"એપમાં સેટિંગ્સ ખોલો અને 44 ભાષાઓમાંથી એક પસંદ કરો."
+],
+[
+"ફરીથી શરૂઆતથી કેવી રીતે રમું?",
+"સેટિંગ્સ ખોલો અને ‘પ્રગતિ રીસેટ કરો’ પર ટૅપ કરો. તારા, પાઠ અને સેવ કરેલી રમતો ભૂંસાઈ જશે."
+],
+[
+"ગોપનીયતા",
+"કોઈ જાહેરાત નહીં, એકાઉન્ટ નહીં, ટ્રેકિંગ નહીં. પૂરી <a href=\"privacy.html#gu\">ગોપનીયતા નીતિ</a> વાંચો."
+]
+]
+},
+"pa": {
+"title": "ਮਦਦ ਅਤੇ ਸੰਪਰਕ",
+"date": "ਅਸੀਂ ਆਮ ਤੌਰ ਉੱਤੇ ਦੋ ਕੰਮਕਾਜੀ ਦਿਨਾਂ ਵਿੱਚ ਜਵਾਬ ਦਿੰਦੇ ਹਾਂ।",
+"s": [
+[
+"ਸਾਡੇ ਨਾਲ ਸੰਪਰਕ ਕਰੋ",
+"ਈਮੇਲ: {EMAIL}। ਆਪਣੀ ਡਿਵਾਈਸ ਦਾ ਮਾਡਲ ਅਤੇ ਕੀ ਹੋਇਆ, ਇਹ ਦੱਸੋ।"
+],
+[
+"ਪੂਰਾ ਵਰਜ਼ਨ ਮੁੜ ਕਿਵੇਂ ਪ੍ਰਾਪਤ ਕਰਾਂ?",
+"ਐਪ ਵਿੱਚ ਸੈਟਿੰਗਾਂ ਖੋਲ੍ਹੋ, ‘ਖ਼ਰੀਦਦਾਰੀ ਮੁੜ ਪ੍ਰਾਪਤ ਕਰੋ’ ਉੱਤੇ ਟੈਪ ਕਰੋ ਅਤੇ ਵੱਡਿਆਂ ਵਾਲੇ ਸਵਾਲ ਦਾ ਜਵਾਬ ਦਿਓ। ਉਹੀ Apple ਖਾਤਾ ਵਰਤੋ ਜਿਸ ਨਾਲ ਖ਼ਰੀਦਿਆ ਸੀ।"
+],
+[
+"ਕੀ ਮੇਰੇ ਦੂਜੇ ਬੱਚੇ ਵੀ ਪੂਰਾ ਵਰਜ਼ਨ ਵਰਤ ਸਕਦੇ ਹਨ?",
+"ਹਾਂ। ਫੈਮਿਲੀ ਸ਼ੇਅਰਿੰਗ ਚਾਲੂ ਹੈ, ਇਸ ਲਈ ਤੁਹਾਡੇ Apple ਪਰਿਵਾਰ ਸਮੂਹ ਵਿੱਚ ਹਰ ਕਿਸੇ ਨੂੰ ਪੂਰਾ ਵਰਜ਼ਨ ਮੁਫ਼ਤ ਮਿਲਦਾ ਹੈ।"
+],
+[
+"ਕੀ ਮੁਫ਼ਤ ਹੈ?",
+"ਪਿਆਦੇ ਅਤੇ ਘੋੜੇ ਦੇ ਪਾਠ, ਅਭਿਆਸ ਮੋਡ, ਆਸਾਨ ਲੈਵਲ ਅਤੇ ਹਰ ਬੁਝਾਰਤ ਪੈਕ ਦਾ ਪਹਿਲਾ ਲੈਵਲ। ਪੂਰਾ ਵਰਜ਼ਨ ਇੱਕ ਵਾਰ ਦੀ ਖ਼ਰੀਦ ਹੈ, ਕੋਈ ਸਬਸਕ੍ਰਿਪਸ਼ਨ ਨਹੀਂ।"
+],
+[
+"ਭਾਸ਼ਾ ਕਿਵੇਂ ਬਦਲਾਂ?",
+"ਐਪ ਵਿੱਚ ਸੈਟਿੰਗਾਂ ਖੋਲ੍ਹੋ ਅਤੇ 44 ਭਾਸ਼ਾਵਾਂ ਵਿੱਚੋਂ ਇੱਕ ਚੁਣੋ।"
+],
+[
+"ਮੁੜ ਸ਼ੁਰੂ ਤੋਂ ਕਿਵੇਂ ਖੇਡਾਂ?",
+"ਸੈਟਿੰਗਾਂ ਖੋਲ੍ਹੋ ਅਤੇ ‘ਤਰੱਕੀ ਰੀਸੈੱਟ ਕਰੋ’ ਉੱਤੇ ਟੈਪ ਕਰੋ। ਤਾਰੇ, ਪਾਠ ਅਤੇ ਸੰਭਾਲੀਆਂ ਖੇਡਾਂ ਮਿਟ ਜਾਣਗੀਆਂ।"
+],
+[
+"ਪਰਦੇਦਾਰੀ",
+"ਨਾ ਇਸ਼ਤਿਹਾਰ, ਨਾ ਖਾਤਾ, ਨਾ ਟਰੈਕਿੰਗ। ਪੂਰੀ <a href=\"privacy.html#pa\">ਪਰਦੇਦਾਰੀ ਨੀਤੀ</a> ਪੜ੍ਹੋ।"
+]
+]
+},
+"ta": {
+"title": "உதவி & தொடர்பு",
+"date": "பொதுவாக இரண்டு வேலை நாட்களுக்குள் பதில் அளிப்போம்.",
+"s": [
+[
+"எங்களைத் தொடர்புகொள்ள",
+"மின்னஞ்சல்: {EMAIL}. உங்கள் சாதன மாடலையும் என்ன நடந்தது என்பதையும் சொல்லுங்கள்."
+],
+[
+"முழுப் பதிப்பை எப்படி மீட்டெடுப்பது?",
+"செயலியில் அமைப்புகள்-ஐத் திறந்து, ‘வாங்கியதை மீட்டெடு’-ஐத் தொட்டு, பெரியவர்களுக்கான கேள்விக்குப் பதில் சொல்லுங்கள். வாங்கிய அதே Apple கணக்கைப் பயன்படுத்துங்கள்."
+],
+[
+"என் மற்ற குழந்தைகளும் முழுப் பதிப்பைப் பயன்படுத்தலாமா?",
+"ஆம். குடும்பப் பகிர்வு இயக்கத்தில் உள்ளது; உங்கள் Apple குடும்பக் குழுவில் எல்லோருக்கும் முழுப் பதிப்பு இலவசம்."
+],
+[
+"எவை இலவசம்?",
+"சிப்பாய், குதிரை பாடங்கள், பயிற்சி முறை, எளிய நிலை, ஒவ்வொரு புதிர்த் தொகுப்பின் முதல் நிலை. முழுப் பதிப்பு ஒருமுறை வாங்குவது; சந்தா இல்லை."
+],
+[
+"மொழியை எப்படி மாற்றுவது?",
+"செயலியில் அமைப்புகள்-ஐத் திறந்து 44 மொழிகளில் ஒன்றைத் தேர்ந்தெடுங்கள்."
+],
+[
+"மீண்டும் முதலிலிருந்து தொடங்குவது எப்படி?",
+"அமைப்புகள்-ஐத் திறந்து ‘முன்னேற்றத்தை மீட்டமை’-ஐத் தொடுங்கள். நட்சத்திரங்கள், பாடங்கள், சேமித்த ஆட்டங்கள் அழிக்கப்படும்."
+],
+[
+"தனியுரிமை",
+"விளம்பரம் இல்லை, கணக்கு இல்லை, கண்காணிப்பு இல்லை. முழுமையான <a href=\"privacy.html#ta\">தனியுரிமைக் கொள்கை</a>-ஐப் படியுங்கள்."
+]
+]
+},
+"te": {
+"title": "సహాయం & సంప్రదింపు",
+"date": "సాధారణంగా రెండు పని దినాల్లో జవాబిస్తాం.",
+"s": [
+[
+"మమ్మల్ని సంప్రదించండి",
+"ఈమెయిల్: {EMAIL}. మీ పరికరం మోడల్, ఏం జరిగిందో చెప్పండి."
+],
+[
+"పూర్తి వెర్షన్‌ను ఎలా పునరుద్ధరించాలి?",
+"యాప్‌లో సెట్టింగ్‌లు తెరిచి, ‘కొనుగోళ్లను పునరుద్ధరించు’ నొక్కి, పెద్దవాళ్ల ప్రశ్నకు జవాబివ్వండి. కొన్న అదే Apple ఖాతాను వాడండి."
+],
+[
+"నా ఇతర పిల్లలు కూడా పూర్తి వెర్షన్ వాడొచ్చా?",
+"అవును. ఫ్యామిలీ షేరింగ్ ఆన్‌లో ఉంది, కాబట్టి మీ Apple కుటుంబ బృందంలో అందరికీ పూర్తి వెర్షన్ ఉచితంగా లభిస్తుంది."
+],
+[
+"ఏవి ఉచితం?",
+"బంటు, గుర్రం పాఠాలు, సాధన మోడ్, సులభ స్థాయి, ప్రతి పజిల్ ప్యాక్‌లోని మొదటి స్థాయి. పూర్తి వెర్షన్ ఒక్కసారి కొనుగోలు, చందా లేదు."
+],
+[
+"భాష ఎలా మార్చాలి?",
+"యాప్‌లో సెట్టింగ్‌లు తెరిచి 44 భాషల్లో ఒకటి ఎంచుకోండి."
+],
+[
+"మళ్లీ మొదటి నుంచి ఎలా మొదలుపెట్టాలి?",
+"సెట్టింగ్‌లు తెరిచి ‘ప్రగతిని రీసెట్ చేయి’ నొక్కండి. నక్షత్రాలు, పాఠాలు, దాచిన ఆటలు తొలగిపోతాయి."
+],
+[
+"గోప్యత",
+"ప్రకటనలు లేవు, ఖాతాలు లేవు, ట్రాకింగ్ లేదు. పూర్తి <a href=\"privacy.html#te\">గోప్యతా విధానం</a> చదవండి."
+]
+]
+},
+"kn": {
+"title": "ಸಹಾಯ & ಸಂಪರ್ಕ",
+"date": "ಸಾಮಾನ್ಯವಾಗಿ ಎರಡು ಕೆಲಸದ ದಿನಗಳಲ್ಲಿ ಉತ್ತರಿಸುತ್ತೇವೆ.",
+"s": [
+[
+"ನಮ್ಮನ್ನು ಸಂಪರ್ಕಿಸಿ",
+"ಇಮೇಲ್: {EMAIL}. ನಿಮ್ಮ ಸಾಧನದ ಮಾದರಿ ಮತ್ತು ಏನಾಯಿತು ಎಂದು ತಿಳಿಸಿ."
+],
+[
+"ಪೂರ್ಣ ಆವೃತ್ತಿಯನ್ನು ಮರುಸ್ಥಾಪಿಸುವುದು ಹೇಗೆ?",
+"ಆ್ಯಪ್‌ನಲ್ಲಿ ಸೆಟ್ಟಿಂಗ್‌ಗಳು ತೆರೆಯಿರಿ, ‘ಖರೀದಿಗಳನ್ನು ಮರುಸ್ಥಾಪಿಸಿ’ ಒತ್ತಿ ಮತ್ತು ದೊಡ್ಡವರ ಪ್ರಶ್ನೆಗೆ ಉತ್ತರಿಸಿ. ಖರೀದಿಸಿದ ಅದೇ Apple ಖಾತೆಯನ್ನು ಬಳಸಿ."
+],
+[
+"ನನ್ನ ಇತರ ಮಕ್ಕಳೂ ಪೂರ್ಣ ಆವೃತ್ತಿ ಬಳಸಬಹುದೇ?",
+"ಹೌದು. ಫ್ಯಾಮಿಲಿ ಶೇರಿಂಗ್ ಆನ್ ಆಗಿದೆ, ಹಾಗಾಗಿ ನಿಮ್ಮ Apple ಕುಟುಂಬ ಗುಂಪಿನ ಎಲ್ಲರಿಗೂ ಪೂರ್ಣ ಆವೃತ್ತಿ ಉಚಿತವಾಗಿ ಸಿಗುತ್ತದೆ."
+],
+[
+"ಯಾವುದು ಉಚಿತ?",
+"ಕಾಲಾಳು ಮತ್ತು ಕುದುರೆಯ ಪಾಠಗಳು, ಅಭ್ಯಾಸ ಮೋಡ್, ಸುಲಭ ಹಂತ ಮತ್ತು ಪ್ರತಿ ಒಗಟು ಪ್ಯಾಕ್‌ನ ಮೊದಲ ಹಂತ. ಪೂರ್ಣ ಆವೃತ್ತಿ ಒಂದೇ ಬಾರಿಯ ಖರೀದಿ, ಚಂದಾದಾರಿಕೆ ಇಲ್ಲ."
+],
+[
+"ಭಾಷೆ ಬದಲಿಸುವುದು ಹೇಗೆ?",
+"ಆ್ಯಪ್‌ನಲ್ಲಿ ಸೆಟ್ಟಿಂಗ್‌ಗಳು ತೆರೆದು 44 ಭಾಷೆಗಳಲ್ಲಿ ಒಂದನ್ನು ಆರಿಸಿ."
+],
+[
+"ಮತ್ತೆ ಮೊದಲಿನಿಂದ ಶುರು ಮಾಡುವುದು ಹೇಗೆ?",
+"ಸೆಟ್ಟಿಂಗ್‌ಗಳು ತೆರೆದು ‘ಪ್ರಗತಿ ಮರುಹೊಂದಿಸಿ’ ಒತ್ತಿ. ನಕ್ಷತ್ರಗಳು, ಪಾಠಗಳು ಮತ್ತು ಉಳಿಸಿದ ಆಟಗಳು ಅಳಿಸಿಹೋಗುತ್ತವೆ."
+],
+[
+"ಗೌಪ್ಯತೆ",
+"ಜಾಹೀರಾತು ಇಲ್ಲ, ಖಾತೆ ಇಲ್ಲ, ಟ್ರ್ಯಾಕಿಂಗ್ ಇಲ್ಲ. ಪೂರ್ಣ <a href=\"privacy.html#kn\">ಗೌಪ್ಯತಾ ನೀತಿ</a> ಓದಿ."
+]
+]
+},
+"ml": {
+"title": "സഹായവും ബന്ധപ്പെടലും",
+"date": "സാധാരണയായി രണ്ട് പ്രവൃത്തിദിവസത്തിനുള്ളിൽ മറുപടി നൽകും.",
+"s": [
+[
+"ഞങ്ങളെ ബന്ധപ്പെടുക",
+"ഇമെയിൽ: {EMAIL}. ഉപകരണത്തിന്റെ മോഡലും എന്താണ് സംഭവിച്ചതെന്നും പറയൂ."
+],
+[
+"പൂർണ്ണ പതിപ്പ് എങ്ങനെ പുനഃസ്ഥാപിക്കാം?",
+"ആപ്പിൽ ക്രമീകരണങ്ങൾ തുറന്ന്, ‘വാങ്ങലുകൾ പുനഃസ്ഥാപിക്കുക’ ടാപ്പ് ചെയ്ത്, മുതിർന്നവർക്കുള്ള ചോദ്യത്തിന് ഉത്തരം നൽകുക. വാങ്ങിയ അതേ Apple അക്കൗണ്ട് ഉപയോഗിക്കുക."
+],
+[
+"എന്റെ മറ്റ് കുട്ടികൾക്കും പൂർണ്ണ പതിപ്പ് ഉപയോഗിക്കാമോ?",
+"ഉവ്വ്. ഫാമിലി ഷെയറിംഗ് ഓണാണ്, അതിനാൽ നിങ്ങളുടെ Apple കുടുംബ ഗ്രൂപ്പിലെ എല്ലാവർക്കും പൂർണ്ണ പതിപ്പ് സൗജന്യമായി ലഭിക്കും."
+],
+[
+"എന്തൊക്കെ സൗജന്യമാണ്?",
+"കാലാൾ, കുതിര പാഠങ്ങൾ, പരിശീലന മോഡ്, എളുപ്പം ലെവൽ, ഓരോ പസിൽ പാക്കിലെയും ആദ്യ ലെവൽ. പൂർണ്ണ പതിപ്പ് ഒറ്റത്തവണ വാങ്ങലാണ്, സബ്‌സ്‌ക്രിപ്‌ഷനില്ല."
+],
+[
+"ഭാഷ എങ്ങനെ മാറ്റാം?",
+"ആപ്പിൽ ക്രമീകരണങ്ങൾ തുറന്ന് 44 ഭാഷകളിൽ ഒന്ന് തിരഞ്ഞെടുക്കുക."
+],
+[
+"വീണ്ടും ആദ്യം മുതൽ എങ്ങനെ തുടങ്ങാം?",
+"ക്രമീകരണങ്ങൾ തുറന്ന് ‘പുരോഗതി റീസെറ്റ് ചെയ്യുക’ ടാപ്പ് ചെയ്യുക. നക്ഷത്രങ്ങളും പാഠങ്ങളും സേവ് ചെയ്ത കളികളും മായും."
+],
+[
+"സ്വകാര്യത",
+"പരസ്യങ്ങളില്ല, അക്കൗണ്ടില്ല, ട്രാക്കിംഗില്ല. പൂർണ്ണ <a href=\"privacy.html#ml\">സ്വകാര്യതാ നയം</a> വായിക്കുക."
+]
+]
+},
+"or": {
+"title": "ସାହାଯ୍ୟ ଓ ଯୋଗାଯୋଗ",
+"date": "ସାଧାରଣତଃ ଦୁଇ କାର୍ଯ୍ୟଦିବସ ଭିତରେ ଉତ୍ତର ଦେଉ।",
+"s": [
+[
+"ଆମ ସହ ଯୋଗାଯୋଗ କରନ୍ତୁ",
+"ଇମେଲ: {EMAIL}। ଆପଣଙ୍କ ଡିଭାଇସର ମଡେଲ ଓ କ'ଣ ହେଲା ଜଣାନ୍ତୁ।"
+],
+[
+"ପୂର୍ଣ୍ଣ ସଂସ୍କରଣ କିପରି ଫେରାଇବି?",
+"ଆପ୍‌ରେ ସେଟିଂସ୍ ଖୋଲନ୍ତୁ, ‘କିଣାକିଣି ଫେରାନ୍ତୁ’ ଛୁଅଁନ୍ତୁ ଓ ବଡ଼ଙ୍କ ପ୍ରଶ୍ନର ଉତ୍ତର ଦିଅନ୍ତୁ। ଯେଉଁ Apple ଆକାଉଣ୍ଟରେ କିଣାଯାଇଥିଲା, ସେହିଟି ବ୍ୟବହାର କରନ୍ତୁ।"
+],
+[
+"ମୋର ଅନ୍ୟ ପିଲାମାନେ ବି ପୂର୍ଣ୍ଣ ସଂସ୍କରଣ ବ୍ୟବହାର କରିପାରିବେ କି?",
+"ହଁ। ଫ୍ୟାମିଲି ସେୟାରିଂ ଚାଲୁ ଅଛି, ତେଣୁ ଆପଣଙ୍କ Apple ପରିବାର ଗୋଷ୍ଠୀର ସମସ୍ତେ ପୂର୍ଣ୍ଣ ସଂସ୍କରଣ ମାଗଣାରେ ପାଆନ୍ତି।"
+],
+[
+"କ'ଣ ମାଗଣା?",
+"ପଦାତିକ ଓ ଘୋଡ଼ାର ପାଠ, ଅଭ୍ୟାସ ମୋଡ୍, ସହଜ ସ୍ତର ଓ ପ୍ରତ୍ୟେକ ପଜଲ୍ ପ୍ୟାକ୍‌ର ପ୍ରଥମ ସ୍ତର। ପୂର୍ଣ୍ଣ ସଂସ୍କରଣ ଥରକର କିଣାକିଣି, ସବସ୍କ୍ରିପସନ୍ ନାହିଁ।"
+],
+[
+"ଭାଷା କିପରି ବଦଳାଇବି?",
+"ଆପ୍‌ରେ ସେଟିଂସ୍ ଖୋଲି 44ଟି ଭାଷାରୁ ଗୋଟିଏ ବାଛନ୍ତୁ।"
+],
+[
+"ପୁଣି ଆରମ୍ଭରୁ କିପରି ଖେଳିବି?",
+"ସେଟିଂସ୍ ଖୋଲି ‘ପ୍ରଗତି ରିସେଟ୍ କରନ୍ତୁ’ ଛୁଅଁନ୍ତୁ। ତାରା, ପାଠ ଓ ସେଭ୍ ହୋଇଥିବା ଖେଳ ଲିଭିଯିବ।"
+],
+[
+"ଗୋପନୀୟତା",
+"ବିଜ୍ଞାପନ ନାହିଁ, ଆକାଉଣ୍ଟ ନାହିଁ, ଟ୍ରାକିଂ ନାହିଁ। ସମ୍ପୂର୍ଣ୍ଣ <a href=\"privacy.html#or\">ଗୋପନୀୟତା ନୀତି</a> ପଢ଼ନ୍ତୁ।"
+]
+]
+},
+"ur": {
+"title": "مدد اور رابطہ",
+"date": "ہم عام طور پر دو کاروباری دنوں میں جواب دیتے ہیں۔",
+"s": [
+[
+"ہم سے رابطہ کریں",
+"ای میل: {EMAIL}۔ اپنی ڈیوائس کا ماڈل اور کیا ہوا، یہ بتائیں۔"
+],
+[
+"مکمل ورژن کیسے بحال کروں؟",
+"ایپ میں ترتیبات کھولیں، ‘خریداری بحال کریں’ پر ٹیپ کریں اور بڑوں والے سوال کا جواب دیں۔ وہی Apple اکاؤنٹ استعمال کریں جس سے خریدا تھا۔"
+],
+[
+"کیا میرے دوسرے بچے بھی مکمل ورژن استعمال کر سکتے ہیں؟",
+"جی ہاں۔ فیملی شیئرنگ آن ہے، اس لیے آپ کے Apple فیملی گروپ میں سب کو مکمل ورژن مفت ملتا ہے۔"
+],
+[
+"کیا مفت ہے؟",
+"پیادے اور گھوڑے کے اسباق، مشق موڈ، آسان لیول اور ہر پہیلی پیک کا پہلا لیول۔ مکمل ورژن ایک بار کی خریداری ہے، کوئی سبسکرپشن نہیں۔"
+],
+[
+"زبان کیسے بدلوں؟",
+"ایپ میں ترتیبات کھولیں اور 44 زبانوں میں سے ایک چنیں۔"
+],
+[
+"دوبارہ شروع سے کیسے کھیلوں؟",
+"ترتیبات کھولیں اور ‘پیش رفت ری سیٹ کریں’ پر ٹیپ کریں۔ ستارے، اسباق اور محفوظ کھیل مٹ جائیں گے۔"
+],
+[
+"رازداری",
+"نہ اشتہار، نہ اکاؤنٹ، نہ ٹریکنگ۔ مکمل <a href=\"privacy.html#ur\">رازداری کی پالیسی</a> پڑھیں۔"
+]
+]
+},
+"es-419": {
+"title": "Ayuda y contacto",
+"date": "Solemos responder en dos días laborables.",
+"s": [
+[
+"Contáctanos",
+"Correo: {EMAIL}. Indícanos el modelo de tu dispositivo y qué ocurrió."
+],
+[
+"¿Cómo restauro la versión completa?",
+"Abre Configuración en la app, toca «Restaurar compras» y responde la pregunta para adultos. Usa la misma cuenta de Apple con la que compraste."
+],
+[
+"¿Pueden usarla mis otros hijos?",
+"Sí. En familia está activado: todo tu grupo familiar de Apple obtiene la versión completa gratis."
+],
+[
+"¿Qué es gratis?",
+"Las lecciones del peón y del caballo, el modo práctica y el nivel Fácil, además del nivel 1 de cada paquete de acertijos. La versión completa es un pago único, sin suscripción."
+],
+[
+"¿Cómo cambio el idioma?",
+"Abre Configuración en la app y elige uno de los 44 idiomas."
+],
+[
+"¿Cómo empiezo de nuevo?",
+"En Configuración, toca «Borrar progreso». Se borran estrellas, lecciones y partidas guardadas."
+],
+[
+"Privacidad",
+"Sin anuncios, sin cuentas, sin rastreo. Todos los detalles: <a href=\"privacy.html#es-419\">Política de privacidad</a>."
+]
+]
+}
 };
 renderPage(P);
 </script>
