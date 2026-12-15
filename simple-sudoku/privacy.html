@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy · Simple Sudoku</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <nav id="langs" aria-label="Language"></nav>
+  <h1 id="title"></h1>
+  <p class="date" id="date"></p>
+  <div id="content"></div>
+</main>
+<script src="config.js"></script>
+<script>
+const P = {
+ "en": {
+  "title": "Privacy Policy",
+  "date": "Effective December 15, 2026",
+  "s": [
+   [
+    "Summary",
+    "Simple Sudoku is made for children. It has no ads, no accounts, no analytics and no tracking. We do not collect names, email addresses, locations, photos, contacts or any other personal information."
+   ],
+   [
+    "What stays on the device",
+    "Stars, points, badges, lesson progress and settings (sound, vibration, language) are stored only on your device. They are never sent to us. Deleting the app deletes this data, and you can also remove a child and their progress in Settings. The first name and animal your child picks for the profile, and any reminder times, also stay on the device. Reminders are local notifications scheduled by iOS; nothing is sent to a server. The owl’s spoken lines are read aloud by the voice built into your device."
+   ],
+   [
+    "Purchases",
+    "The optional Full Version is a one-time In-App Purchase handled by Apple. We never see your payment details. To check whether the Full Version was bought, the app uses RevenueCat, a purchase service. RevenueCat receives a random, anonymous app ID and the purchase record from Apple. This is not linked to your identity and is used only to unlock the Full Version and to restore it. RevenueCat’s privacy policy: https://www.revenuecat.com/privacy"
+   ],
+   [
+    "Children’s privacy",
+    "The app is designed for children and follows the Children’s Online Privacy Protection Act (COPPA) and the GDPR rules for children. We do not knowingly collect personal information from children. Purchases and links that leave the app are behind a parental gate that asks an adult to solve a math question."
+   ],
+   [
+    "Third parties",
+    "There is no third-party advertising, analytics or social media in the app. Apart from the purchase check described above, the app does not connect to the internet."
+   ],
+   [
+    "Your rights",
+    "Because we do not hold personal information about you or your child, there is nothing for us to access, correct or delete. If you have a question, contact us and we will reply."
+   ],
+   [
+    "Changes",
+    "If this policy changes, we will update this page and the date above."
+   ],
+   [
+    "Contact",
+    "Questions about privacy: {EMAIL}"
+   ]
+  ]
+ },
+ "tr": {
+  "title": "Gizlilik Politikası",
+  "date": "Yürürlük tarihi: 15 Aralık 2026",
+  "s": [
+   [
+    "Özet",
+    "Basit Sudoku çocuklar için yapılmıştır. Reklam, hesap, analiz aracı ve takip yoktur. Ad, e-posta, konum, fotoğraf, rehber veya başka hiçbir kişisel bilgi toplamayız."
+   ],
+   [
+    "Cihazda kalanlar",
+    "Yıldızlar, puanlar, rozetler, ders ilerlemesi ve ayarlar (ses, titreşim, dil) yalnızca cihazınızda saklanır ve bize asla gönderilmez. Uygulamayı silmek bu verileri siler; Ayarlar’dan bir çocuğu ve ilerlemesini de silebilirsiniz. Çocuğunuzun profil için seçtiği ad ve hayvan ile hatırlatıcı saatleri de yalnızca cihazda kalır. Hatırlatıcılar iOS’un planladığı yerel bildirimlerdir; hiçbir sunucuya bir şey gönderilmez. Baykuş’un konuşmaları cihazınızın kendi sesiyle okunur."
+   ],
+   [
+    "Satın alımlar",
+    "İsteğe bağlı Tam Sürüm, Apple tarafından işlenen tek seferlik bir uygulama içi satın alımdır. Ödeme bilgilerinizi hiçbir zaman görmeyiz. Tam Sürüm’ün satın alınıp alınmadığını kontrol etmek için uygulama RevenueCat adlı satın alma hizmetini kullanır. RevenueCat rastgele ve anonim bir uygulama kimliği ile Apple’dan gelen satın alma kaydını alır. Bu bilgi kimliğinizle ilişkilendirilmez ve yalnızca Tam Sürüm’ü açmak ve geri yüklemek için kullanılır. RevenueCat gizlilik politikası: https://www.revenuecat.com/privacy"
+   ],
+   [
+    "Çocukların gizliliği",
+    "Uygulama çocuklar için tasarlanmıştır ve COPPA (ABD Çocukların Çevrimiçi Gizliliğini Koruma Yasası) ile çocuklara yönelik GDPR kurallarına uyar. Çocuklardan bilerek kişisel bilgi toplamayız. Satın alımlar ve uygulama dışına çıkan bağlantılar, bir yetişkinin matematik sorusu çözmesini isteyen ebeveyn kapısının arkasındadır."
+   ],
+   [
+    "Üçüncü taraflar",
+    "Uygulamada üçüncü taraf reklam, analiz veya sosyal medya yoktur. Yukarıdaki satın alma kontrolü dışında uygulama internete bağlanmaz."
+   ],
+   [
+    "Haklarınız",
+    "Sizin veya çocuğunuz hakkında kişisel bilgi tutmadığımız için erişilecek, düzeltilecek veya silinecek bir veri yoktur. Sorularınız için bize yazabilirsiniz."
+   ],
+   [
+    "Değişiklikler",
+    "Bu politika değişirse bu sayfayı ve yukarıdaki tarihi güncelleriz."
+   ],
+   [
+    "İletişim",
+    "Gizlilikle ilgili sorular: {EMAIL}"
+   ]
+  ]
+ }
+};
+renderPage(P);
+</script>
+</body>
+</html>

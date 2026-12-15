@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Help & Contact · Simple Sudoku</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <nav id="langs" aria-label="Language"></nav>
+  <h1 id="title"></h1>
+  <p class="date" id="date"></p>
+  <div id="content"></div>
+</main>
+<script src="config.js"></script>
+<script>
+const P = {
+ "en": {
+  "title": "Help & Contact",
+  "date": "We usually reply within two working days.",
+  "s": [
+   [
+    "Contact us",
+    "Email: {EMAIL}. Please tell us your device model and what happened."
+   ],
+   [
+    "How do I restore the Full Version?",
+    "Open Settings in the app, tap “Restore purchases”. Use the same Apple Account that bought the Full Version."
+   ],
+   [
+    "What is free?",
+    "The Forest world, lessons 1–5, the daily 4×4 puzzle and one child profile are free. The Full Version is a one-time purchase with no subscription and unlocks every world, every lesson and more profiles."
+   ],
+   [
+    "How do I change the language?",
+    "Open Settings in the app and choose English or Türkçe."
+   ],
+   [
+    "How do I set a play-time limit?",
+    "Open Settings, choose “Daily play time”. When time is up the owl says goodnight until tomorrow."
+   ],
+   [
+    "How do I remove a child?",
+    "Open Settings, select the child and tap “Delete this child…”. Their stars and progress are erased."
+   ],
+   [
+    "Privacy",
+    "No ads, no accounts, no tracking. Read the full privacy policy: <a href=\"privacy.html\">Privacy Policy</a>."
+   ]
+  ]
+ },
+ "tr": {
+  "title": "Yardım ve İletişim",
+  "date": "Genellikle iki iş günü içinde yanıt veririz.",
+  "s": [
+   [
+    "Bize ulaşın",
+    "E-posta: {EMAIL}. Lütfen cihaz modelinizi ve ne olduğunu yazın."
+   ],
+   [
+    "Tam Sürüm’ü nasıl geri yüklerim?",
+    "Uygulamada Ayarlar’ı açın, “Satın alımları geri yükle”ye dokunun. Tam Sürüm’ü satın alan Apple Hesabı’nı kullanın."
+   ],
+   [
+    "Neler ücretsiz?",
+    "Orman dünyası, 1–5. dersler, günlük 4×4 bulmaca ve bir çocuk profili ücretsizdir. Tam Sürüm tek seferlik bir satın alımdır, abonelik yoktur; tüm dünyaları, dersleri ve daha fazla profili açar."
+   ],
+   [
+    "Dili nasıl değiştiririm?",
+    "Uygulamada Ayarlar’ı açın ve English veya Türkçe’yi seçin."
+   ],
+   [
+    "Oyun süresi sınırı nasıl ayarlanır?",
+    "Ayarlar’da “Günlük oyun süresi”ni seçin. Süre dolunca Baykuş yarına kadar iyi geceler der."
+   ],
+   [
+    "Bir çocuğu nasıl silerim?",
+    "Ayarlar’da çocuğu seçin ve “Bu çocuğu sil…”e dokunun. Yıldızları ve ilerlemesi silinir."
+   ],
+   [
+    "Gizlilik",
+    "Reklam yok, hesap yok, takip yok. Tüm ayrıntılar: <a href=\"privacy.html#tr\">Gizlilik Politikası</a>."
+   ]
+  ]
+ }
+};
+renderPage(P);
+</script>
+</body>
+</html>
