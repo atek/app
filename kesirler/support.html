@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Help & Contact · Simple Fractions</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <nav id="langs" aria-label="Language"></nav>
+  <h1 id="title"></h1>
+  <p class="date" id="date"></p>
+  <div id="content"></div>
+</main>
+<script src="config.js"></script>
+<script>
+const P = {
+ "en": {
+  "title": "Help & Contact",
+  "date": "We usually reply within two working days.",
+  "s": [
+   [
+    "Contact us",
+    "Email: {EMAIL}. Please tell us your device model and what happened."
+   ],
+   [
+    "How do I play?",
+    "A customer asks for a fraction, for example a quarter pizza. Draw lines with your finger to cut the pizza into equal slices, tap the slices the customer wants and press Serve. Correct orders earn stars and coins for decorating the shop."
+   ],
+   [
+    "What is free?",
+    "Chapter 1 (6 levels) is free. The Full Version is a one-time purchase with no subscription and unlocks chapters 2–4 (18 more levels). There are no ads."
+   ],
+   [
+    "How do I restore the Full Version?",
+    "Open Settings in the app (gear icon) and tap “Restore purchase”, or use the button on the purchase screen. An adult answers a short math question first. Use the same Apple Account that bought the Full Version."
+   ],
+   [
+    "Cutting is hard for my child",
+    "Open Settings and turn on “Cutting helper”. Cuts then snap to equal lines more easily."
+   ],
+   [
+    "How do I change the language?",
+    "The app uses the language of your device. To change it only for this app, open iOS Settings › Apps › Fractions › Language."
+   ],
+   [
+    "Privacy",
+    "No ads, no accounts, no tracking. Read the full privacy policy: <a href=\"privacy.html\">Privacy Policy</a>."
+   ]
+  ]
+ },
+ "tr": {
+  "title": "Yardım ve İletişim",
+  "date": "Genellikle iki iş günü içinde yanıt veririz.",
+  "s": [
+   [
+    "Bize ulaşın",
+    "E-posta: {EMAIL}. Lütfen cihaz modelinizi ve ne olduğunu yazın."
+   ],
+   [
+    "Nasıl oynanır?",
+    "Müşteri bir kesir ister, örneğin çeyrek pizza. Parmağınızla çizgi çekerek pizzayı eşit dilimlere kesin, müşterinin istediği dilimlere dokunun ve Servis et’e basın. Doğru siparişler yıldız ve dükkânı süslemek için altın kazandırır."
+   ],
+   [
+    "Neler ücretsiz?",
+    "1. bölüm (6 seviye) ücretsizdir. Tam Sürüm tek seferlik bir satın alımdır, abonelik yoktur; 2–4. bölümleri (18 seviye daha) açar. Reklam yoktur."
+   ],
+   [
+    "Tam Sürüm’ü nasıl geri yüklerim?",
+    "Uygulamada Ayarlar’ı (dişli simgesi) açın ve “Satın alımı geri yükle”ye dokunun ya da satın alma ekranındaki düğmeyi kullanın. Önce bir yetişkin kısa bir matematik sorusunu cevaplar. Tam Sürüm’ü satın alan Apple Hesabı’nı kullanın."
+   ],
+   [
+    "Çocuğum kesmekte zorlanıyor",
+    "Ayarlar’da “Yardımlı kesme”yi açın. Kesimler eşit çizgilere daha kolay oturur."
+   ],
+   [
+    "Dili nasıl değiştiririm?",
+    "Uygulama cihazınızın dilini kullanır. Yalnızca bu uygulama için değiştirmek isterseniz iOS Ayarlar › Uygulamalar › Kesirler › Dil yolunu izleyin."
+   ],
+   [
+    "Gizlilik",
+    "Reklam yok, hesap yok, takip yok. Tüm ayrıntılar: <a href=\"privacy.html#tr\">Gizlilik Politikası</a>."
+   ]
+  ]
+ }
+};
+renderPage(P);
+</script>
+</body>
+</html>
