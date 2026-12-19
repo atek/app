@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy · Cueline</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <nav id="langs" aria-label="Language"></nav>
+  <h1 id="title"></h1>
+  <p class="date" id="date"></p>
+  <div id="content"></div>
+</main>
+<script src="config.js"></script>
+<script>
+const P = {
+en: {title: "Privacy Policy", date: "Effective December 18, 2026", s: [
+ ["Summary", "Cueline has no ads, no accounts, no analytics and no tracking. We do not collect names, email addresses, locations, contacts or any other personal information. The app has no camera or microphone access."],
+ ["What stays on the device", "Your quiz answers, weekly plans, drill results, streak and settings are stored only on your device (and, if you turn on iCloud sync in a future version, in your private iCloud database). They are never sent to us. Deleting the app deletes this data."],
+ ["Purchases", "The optional Cueline Pro subscription is handled by Apple. We never see your payment details. The app checks your subscription status through RevenueCat and Apple's StoreKit; RevenueCat receives an anonymous app user ID and purchase receipt information, not your name or email."],
+ ["Third parties", "There is no third-party advertising, analytics, social media or other tracking code in the app. The app works offline for everything except loading store prices and completing a purchase."],
+ ["Your rights", "Because we do not hold personal information about you, there is nothing for us to access, correct or delete. If you have a question, contact us and we will reply."],
+ ["Changes", "If this policy changes, we will update this page and the date above."],
+ ["Contact", "Questions about privacy: {EMAIL}"]
+]}
+};
+renderPage(P);
+</script>
+</body>
+</html>

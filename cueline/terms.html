@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terms of Use · Cueline</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+  <nav id="langs" aria-label="Language"></nav>
+  <h1 id="title"></h1>
+  <p class="date" id="date"></p>
+  <div id="content"></div>
+</main>
+<script src="config.js"></script>
+<script>
+const P = {
+en: {title: "Terms of Use", date: "Effective December 18, 2026", s: [
+ ["Standard terms", "Cueline uses Apple's standard Licensed Application End-User License Agreement (EULA): https://www.apple.com/legal/internet-services/itunes/dev/stdeula/"],
+ ["Subscriptions", "Cueline Pro is an auto-renewing subscription purchased through your Apple Account. The yearly plan may include a free trial where offered; the monthly plan has no trial. Payment is charged at confirmation of purchase and renews automatically unless cancelled at least 24 hours before the end of the period. Manage or cancel it in your App Store settings."],
+ ["Content", "Drill animations are simulations under typical table conditions. Your table, cloth and balls may behave differently. Cueline is a training aid and does not replace practice or instruction."],
+ ["Contact", "Questions: {EMAIL}"]
+]}
+};
+renderPage(P);
+</script>
+</body>
+</html>
