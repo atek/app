@@ -16,16 +16,1336 @@
 <script src="config.js"></script>
 <script>
 const P = {
-en: {title: "Help & Contact", date: "We usually reply within two working days.", s: [
- ["Contact us", "Email: {EMAIL}. Please tell us your device model, which drill you were looking at and what happened."],
- ["What is free?", "Three drills (Stop Shot, Draw Back and Stun Cut), the six concept animations on the Library shelf, and every drill inside your first session (Week 1, Session 1) are free. Cueline Pro unlocks every drill and a new weekly plan."],
- ["How does the subscription work?", "Cueline Pro is an auto-renewing subscription: yearly with a 7-day free trial where available, or monthly. The price is shown in your local currency before you buy. Cancel anytime in your App Store settings; you keep access until the end of the paid period."],
- ["How do I restore a purchase?", "Open Settings inside the app and tap Restore purchases, or tap Restore on the paywall. Use the same Apple Account that bought the subscription."],
- ["How do I change my plan?", "Open Settings and re-take the quiz: level, goals, table size, training days or session length. Your future weeks use the new answers; this week stays as it is."],
- ["Are the animations real physics?", "Yes. Every shot is simulated with a billiards physics model (sliding and rolling friction, the 90 and 30 degree rules, throw, squirt, cushion rebound). Typical table conditions; your table may vary."],
- ["If a shot looks wrong", "Use Report a physics issue in Settings or on any drill page. The drill name and the physics version are added automatically."],
- ["Privacy", "No ads, no accounts, no tracking. Read the full privacy policy: <a href=\"privacy.html\">Privacy Policy</a>."]
-]}
+ "en": {
+  "title": "Help & Contact",
+  "date": "We usually reply within two working days.",
+  "s": [
+   [
+    "Contact us",
+    "Email: {EMAIL}. Please tell us your device model, which drill you were looking at and what happened."
+   ],
+   [
+    "What is free?",
+    "Three drills (“Stop Shot”, “Draw Shot: Pull It Back”, “Stun Cut: The 90° Rule”), the six concept animations, every drill in your first session (Week 1, Session 1), ten lessons in the Library, and one free 8-ball game every day. Cueline Pro unlocks every drill, unlimited games and a new weekly plan."
+   ],
+   [
+    "How does the subscription work?",
+    "Cueline Pro is an auto-renewing subscription: yearly with a 7-day free trial where available, or monthly. The price is shown in your local currency before you buy. Cancel anytime in your App Store settings; you keep access until the end of the paid period."
+   ],
+   [
+    "How do I restore a purchase?",
+    "Open Settings inside the app and tap Restore purchases, or tap Restore on the paywall. Use the same Apple Account that bought the subscription."
+   ],
+   [
+    "How do I change my plan?",
+    "Open Settings and re-take the quiz: level, goals, table size, training days or session length. Your future weeks use the new answers; this week changes only if you have not trained yet."
+   ],
+   [
+    "Are the animations real physics?",
+    "Yes. Every shot is simulated with a billiards physics model (sliding and rolling friction, the 90 and 30 degree rules, throw, squirt, cushion rebound). Typical table conditions; your table may vary."
+   ],
+   [
+    "If a shot looks wrong",
+    "Use Report a physics issue in Settings or on any drill page. The drill name and the physics version are added automatically."
+   ],
+   [
+    "Privacy",
+    "No ads, no accounts, no tracking. Read the full privacy policy: <a href=\"privacy.html\">Privacy Policy</a>."
+   ]
+  ]
+ },
+ "tr": {
+  "title": "Yardım ve İletişim",
+  "date": "Genellikle iki iş günü içinde yanıt veririz.",
+  "s": [
+   [
+    "Bize ulaşın",
+    "E-posta: {EMAIL}. Cihaz modelini, hangi alıştırmaya baktığını ve ne olduğunu yaz."
+   ],
+   [
+    "Ücretsiz olan nedir?",
+    "Üç alıştırma (“Stop Shot”, “Draw Vuruşu: Geri Çek”, “Stun Kesme: 90° Kuralı”), altı kavram animasyonu, ilk oturumundaki bütün alıştırmalar (Hafta 1, Oturum 1), Kütüphane'deki on ders ve her gün bir 8 top oyunu. Cueline Pro bütün alıştırmaları, sınırsız oyunu ve her hafta yeni bir planı açar."
+   ],
+   [
+    "Abonelik nasıl çalışır?",
+    "Cueline Pro otomatik yenilenen bir aboneliktir: yıllık (sunulan yerlerde 7 gün ücretsiz deneme ile) veya aylık. Fiyatı satın almadan önce kendi para biriminde görürsün. App Store ayarlarından istediğin zaman iptal edebilirsin; ödediğin dönemin sonuna kadar kullanmaya devam edersin."
+   ],
+   [
+    "Satın almayı nasıl geri yüklerim?",
+    "Uygulamada “Ayarlar” ekranını aç ve “Satın alımları geri yükle” düğmesine dokun. Satın alırken kullandığın Apple hesabını kullan."
+   ],
+   [
+    "Planımı nasıl değiştiririm?",
+    "“Ayarlar” ekranında testi tekrar çöz: seviye, hedefler, masa boyutu, antrenman günleri veya oturum süresi. Sonraki haftalar yeni cevaplarını kullanır; bu hafta yalnızca henüz antrenman yapmadıysan değişir."
+   ],
+   [
+    "Animasyonlar gerçek fizik mi?",
+    "Evet. Her vuruş bir bilardo fizik modeliyle hesaplanır (kayma ve yuvarlanma sürtünmesi, 90° ve 30° kuralları, throw, squirt, banttan sekme). Tipik masa koşulları esas alınır; senin masan farklı olabilir."
+   ],
+   [
+    "Bir vuruş yanlış görünüyorsa",
+    "“Ayarlar” ekranında veya herhangi bir alıştırma sayfasında “Fizik hatası bildir” seçeneğini kullan. Alıştırmanın adı ve fizik sürümü otomatik eklenir."
+   ],
+   [
+    "Gizlilik",
+    "Reklam yok, hesap yok, izleme yok. Gizlilik politikasının tamamını oku: <a href=\"privacy.html\">Gizlilik Politikası</a>."
+   ]
+  ]
+ },
+ "de": {
+  "title": "Hilfe & Kontakt",
+  "date": "Wir antworten in der Regel innerhalb von zwei Werktagen.",
+  "s": [
+   [
+    "Kontakt",
+    "E-Mail: {EMAIL}. Bitte teilen Sie uns Ihr Gerätemodell mit, welche Übung Sie angesehen haben und was passiert ist."
+   ],
+   [
+    "Was ist kostenlos?",
+    "Drei Übungen („Stoppball“, „Rückläufer: Hol sie zurück“, „Stoppball im Schnitt: Die 90°-Regel“), die sechs Konzeptanimationen, alle Übungen Ihrer ersten Sitzung (Woche 1, Sitzung 1), zehn Lektionen in der Bibliothek und täglich ein kostenloses 8-Ball-Spiel. Cueline Pro schaltet alle Übungen, unbegrenzte Spiele und einen neuen Wochenplan frei."
+   ],
+   [
+    "Wie funktioniert das Abo?",
+    "Cueline Pro ist ein automatisch verlängerbares Abonnement: jährlich mit 7-tägiger Testphase (wo verfügbar) oder monatlich. Der Preis wird vor dem Kauf in Ihrer Währung angezeigt. Kündigen Sie jederzeit in den App-Store-Einstellungen; der Zugang bleibt bis zum Ende des bezahlten Zeitraums."
+   ],
+   [
+    "Wie stelle ich einen Kauf wieder her?",
+    "Öffnen Sie in der App die „Einstellungen“ und tippen Sie auf „Käufe wiederherstellen“. Verwenden Sie dasselbe Apple-Konto wie beim Kauf."
+   ],
+   [
+    "Wie ändere ich meinen Plan?",
+    "Öffnen Sie Einstellungen und machen Sie das Quiz erneut: Niveau, Ziele, Tischgröße, Trainingstage oder Sitzungslänge. Ihre zukünftigen Wochen verwenden die neuen Antworten; diese Woche ändert sich nur, wenn Sie noch nicht trainiert haben."
+   ],
+   [
+    "Sind die Animationen echte Physik?",
+    "Ja. Jeder Stoß wird mit einem Billardphysikmodell simuliert (Gleit- und Rollreibung, 90°- und 30°-Regel, Throw, Squirt, Bandenabprall). Typische Tischbedingungen; Ihr Tisch kann abweichen."
+   ],
+   [
+    "Wenn ein Stoß falsch aussieht",
+    "Nutzen Sie „Physikfehler melden“ in den Einstellungen oder auf jeder Übungsseite. Übungsname und Physikversion werden automatisch hinzugefügt."
+   ],
+   [
+    "Datenschutz",
+    "Keine Werbung, keine Konten, kein Tracking. Lesen Sie die vollständige Datenschutzerklärung: <a href=\"privacy.html\">Datenschutzerklärung</a>."
+   ]
+  ]
+ },
+ "es": {
+  "title": "Ayuda y contacto",
+  "date": "Normalmente respondemos en dos días hábiles.",
+  "s": [
+   [
+    "Contáctanos",
+    "Correo: {EMAIL}. Indícanos tu modelo de dispositivo, qué ejercicio estabas viendo y qué ocurrió."
+   ],
+   [
+    "¿Qué es gratis?",
+    "Tres ejercicios (“Tiro parado”, “Retroceso: tráela de vuelta”, “Corte parado: la regla de los 90°”), las seis animaciones de conceptos, todos los ejercicios de tu primera sesión (Semana 1, Sesión 1), diez lecciones en la Biblioteca y un partido de 8 bolas gratis cada día. Cueline Pro desbloquea todos los ejercicios, partidos ilimitados y un nuevo plan semanal."
+   ],
+   [
+    "¿Cómo funciona la suscripción?",
+    "Cueline Pro es una suscripción de renovación automática: anual con 7 días de prueba gratis (donde esté disponible) o mensual. El precio se muestra en tu moneda antes de comprar. Cancela en cualquier momento en los ajustes de App Store; conservas el acceso hasta el final del periodo pagado."
+   ],
+   [
+    "¿Cómo restauro una compra?",
+    "Abre “Ajustes” en la app y pulsa “Restaurar compras”. Usa la misma cuenta de Apple con la que compraste."
+   ],
+   [
+    "¿Cómo cambio mi plan?",
+    "Abre Ajustes y repite el cuestionario: nivel, objetivos, tamaño de mesa, días de entrenamiento o duración de sesión. Tus semanas futuras usarán las nuevas respuestas; esta semana solo cambia si aún no has entrenado."
+   ],
+   [
+    "¿Las animaciones son física real?",
+    "Sí. Cada tiro se simula con un modelo de física de billar (fricción de deslizamiento y rodadura, reglas de 90° y 30°, throw, squirt, rebote en banda). Condiciones de mesa típicas; tu mesa puede variar."
+   ],
+   [
+    "Si un tiro parece incorrecto",
+    "Usa “Informar de un error de física” en Ajustes o en cualquier página de ejercicio. El nombre del ejercicio y la versión de física se añaden automáticamente."
+   ],
+   [
+    "Privacidad",
+    "Sin anuncios, sin cuentas, sin rastreo. Lee la política de privacidad completa: <a href=\"privacy.html\">Política de privacidad</a>."
+   ]
+  ]
+ },
+ "es-419": {
+  "title": "Ayuda y contacto",
+  "date": "Normalmente respondemos en dos días hábiles.",
+  "s": [
+   [
+    "Contáctanos",
+    "Correo: {EMAIL}. Dinos tu modelo de dispositivo, qué ejercicio estabas viendo y qué pasó."
+   ],
+   [
+    "¿Qué es gratis?",
+    "Tres ejercicios (“Tiro parado”, “Retroceso: tráela de vuelta”, “Corte parado: la regla de los 90°”), las seis animaciones de conceptos, todos los ejercicios de tu primera sesión (Semana 1, Sesión 1), diez lecciones en la Biblioteca y un partido de 8 bolas gratis cada día. Cueline Pro desbloquea todos los ejercicios, partidos ilimitados y un nuevo plan semanal."
+   ],
+   [
+    "¿Cómo funciona la suscripción?",
+    "Cueline Pro es una suscripción de renovación automática: anual con 7 días de prueba gratis (donde esté disponible) o mensual. El precio se muestra en tu moneda antes de comprar. Cancela en cualquier momento en los ajustes de App Store; conservas el acceso hasta el final del periodo pagado."
+   ],
+   [
+    "¿Cómo restauro una compra?",
+    "Abre “Configuración” en la app y toca “Restaurar compras”. Usa la misma cuenta de Apple con la que compraste."
+   ],
+   [
+    "¿Cómo cambio mi plan?",
+    "Abre Ajustes y repite el cuestionario: nivel, objetivos, tamaño de mesa, días de entrenamiento o duración de sesión. Tus semanas futuras usarán las nuevas respuestas; esta semana solo cambia si aún no has entrenado."
+   ],
+   [
+    "¿Las animaciones son física real?",
+    "Sí. Cada tiro se simula con un modelo de física de billar (fricción de deslizamiento y rodadura, reglas de 90° y 30°, throw, squirt, rebote en banda). Condiciones de mesa típicas; tu mesa puede variar."
+   ],
+   [
+    "Si un tiro parece incorrecto",
+    "Usa “Reportar un error de física” en Ajustes o en cualquier página de ejercicio. El nombre del ejercicio y la versión de física se agregan automáticamente."
+   ],
+   [
+    "Privacidad",
+    "Sin anuncios, sin cuentas, sin rastreo. Lee la política de privacidad completa: <a href=\"privacy.html\">Política de privacidad</a>."
+   ]
+  ]
+ },
+ "fr": {
+  "title": "Aide et contact",
+  "date": "Nous répondons généralement sous deux jours ouvrés.",
+  "s": [
+   [
+    "Contactez-nous",
+    "E-mail : {EMAIL}. Indiquez votre modèle d'appareil, l'exercice consulté et ce qui s'est passé."
+   ],
+   [
+    "Qu'est-ce qui est gratuit ?",
+    "Trois exercices (« Stop », « Rétro : ramène-la », « Stop en coupe : la règle des 90° »), les six animations de concepts, tous les exercices de votre première séance (Semaine 1, Séance 1), dix leçons dans la Bibliothèque et un match de 8-ball gratuit chaque jour. Cueline Pro débloque tous les exercices, les matchs illimités et un nouveau plan hebdomadaire."
+   ],
+   [
+    "Comment fonctionne l'abonnement ?",
+    "Cueline Pro est un abonnement à renouvellement automatique : annuel avec 7 jours d'essai gratuit (si disponible) ou mensuel. Le prix est affiché dans votre devise avant l'achat. Annulez à tout moment dans vos réglages App Store ; l'accès reste actif jusqu'à la fin de la période payée."
+   ],
+   [
+    "Comment restaurer un achat ?",
+    "Ouvrez « Réglages » dans l'app et touchez « Restaurer les achats ». Utilisez le compte Apple qui a servi à l'achat."
+   ],
+   [
+    "Comment changer mon plan ?",
+    "Ouvrez Réglages et refaites le quiz : niveau, objectifs, taille de table, jours d'entraînement ou durée de séance. Vos semaines futures utiliseront les nouvelles réponses ; cette semaine ne change que si vous ne vous êtes pas encore entraîné."
+   ],
+   [
+    "Les animations sont-elles de la vraie physique ?",
+    "Oui. Chaque coup est simulé avec un modèle physique de billard (friction de glissement et de roulement, règles des 90° et 30°, throw, squirt, rebond sur bande). Conditions de table typiques ; votre table peut varier."
+   ],
+   [
+    "Si un coup semble incorrect",
+    "Utilisez « Signaler une erreur de physique » dans Réglages ou sur toute page d'exercice. Le nom de l'exercice et la version physique sont ajoutés automatiquement."
+   ],
+   [
+    "Confidentialité",
+    "Pas de publicité, pas de compte, pas de suivi. Lisez la politique de confidentialité complète : <a href=\"privacy.html\">Politique de confidentialité</a>."
+   ]
+  ]
+ },
+ "it": {
+  "title": "Aiuto e contatti",
+  "date": "Di solito rispondiamo entro due giorni lavorativi.",
+  "s": [
+   [
+    "Contattaci",
+    "Email: {EMAIL}. Indicaci il modello del dispositivo, quale esercizio stavi guardando e cosa è successo."
+   ],
+   [
+    "Cosa è gratuito?",
+    "Tre esercizi (“Stop”, “Retro: riportala indietro”, “Stop nel taglio: la regola dei 90°”), le sei animazioni dei concetti, tutti gli esercizi della prima sessione (Settimana 1, Sessione 1), dieci lezioni nella Libreria e una partita gratuita a 8-ball ogni giorno. Cueline Pro sblocca tutti gli esercizi, partite illimitate e un nuovo piano settimanale."
+   ],
+   [
+    "Come funziona l'abbonamento?",
+    "Cueline Pro è un abbonamento a rinnovo automatico: annuale con 7 giorni di prova gratuita (dove disponibile) o mensile. Il prezzo è mostrato nella tua valuta prima dell'acquisto. Annulla in qualsiasi momento nelle impostazioni dell'App Store; mantieni l'accesso fino alla fine del periodo pagato."
+   ],
+   [
+    "Come ripristino un acquisto?",
+    "Apri “Impostazioni” nell'app e tocca “Ripristina acquisti”. Usa lo stesso account Apple dell'acquisto."
+   ],
+   [
+    "Come cambio il mio piano?",
+    "Apri Impostazioni e rifai il quiz: livello, obiettivi, dimensioni del tavolo, giorni di allenamento o durata della sessione. Le tue settimane future useranno le nuove risposte; questa settimana cambia solo se non ti sei ancora allenato."
+   ],
+   [
+    "Le animazioni usano fisica reale?",
+    "Sì. Ogni colpo è simulato con un modello fisico del biliardo (attrito di scivolamento e rotolamento, regole dei 90° e 30°, throw, squirt, rimbalzo sulla sponda). Condizioni tipiche del tavolo; il tuo tavolo potrebbe variare."
+   ],
+   [
+    "Se un colpo sembra sbagliato",
+    "Usa “Segnala un errore di fisica” in Impostazioni o su qualsiasi pagina di esercizio. Il nome dell'esercizio e la versione fisica vengono aggiunti automaticamente."
+   ],
+   [
+    "Privacy",
+    "Nessuna pubblicità, nessun account, nessun tracciamento. Leggi l'informativa sulla privacy completa: <a href=\"privacy.html\">Informativa sulla privacy</a>."
+   ]
+  ]
+ },
+ "pt-BR": {
+  "title": "Ajuda e contato",
+  "date": "Normalmente respondemos em até dois dias úteis.",
+  "s": [
+   [
+    "Fale conosco",
+    "E-mail: {EMAIL}. Informe o modelo do seu dispositivo, qual exercício estava vendo e o que aconteceu."
+   ],
+   [
+    "O que é grátis?",
+    "Três exercícios (“Bola parada”, “Puxada: traga de volta”, “Bola parada no corte: a regra dos 90°”), as seis animações de conceitos, todos os exercícios da sua primeira sessão (Semana 1, Sessão 1), dez lições na Biblioteca e um jogo de 8-ball grátis por dia. O Cueline Pro libera todos os exercícios, jogos ilimitados e um novo plano semanal."
+   ],
+   [
+    "Como funciona a assinatura?",
+    "O Cueline Pro é uma assinatura com renovação automática: anual com 7 dias de teste grátis (onde disponível) ou mensal. O preço é exibido na sua moeda antes da compra. Cancele a qualquer momento nos ajustes da App Store; você mantém o acesso até o fim do período pago."
+   ],
+   [
+    "Como restauro uma compra?",
+    "Abra “Ajustes” no app e toque em “Restaurar compras”. Use a mesma conta Apple da compra."
+   ],
+   [
+    "Como altero meu plano?",
+    "Abra Ajustes e refaça o quiz: nível, objetivos, tamanho da mesa, dias de treino ou duração da sessão. Suas semanas futuras usarão as novas respostas; esta semana só muda se você ainda não treinou."
+   ],
+   [
+    "As animações usam física real?",
+    "Sim. Cada tacada é simulada com um modelo de física de bilhar (atrito de deslizamento e rolamento, regras de 90° e 30°, throw, squirt, rebote na tabela). Condições típicas de mesa; sua mesa pode variar."
+   ],
+   [
+    "Se uma tacada parecer errada",
+    "Use “Relatar um erro de física” em Ajustes ou em qualquer página de exercício. O nome do exercício e a versão da física são adicionados automaticamente."
+   ],
+   [
+    "Privacidade",
+    "Sem anúncios, sem contas, sem rastreamento. Leia a política de privacidade completa: <a href=\"privacy.html\">Política de Privacidade</a>."
+   ]
+  ]
+ },
+ "pt-PT": {
+  "title": "Ajuda e contacto",
+  "date": "Normalmente respondemos em até dois dias úteis.",
+  "s": [
+   [
+    "Contacte-nos",
+    "E-mail: {EMAIL}. Indique o modelo do dispositivo, qual exercício estava a ver e o que aconteceu."
+   ],
+   [
+    "O que é gratuito?",
+    "Três exercícios (“Bola parada”, “Puxada: traga de volta”, “Bola parada no corte: a regra dos 90°”), as seis animações de conceitos, todos os exercícios da primeira sessão (Semana 1, Sessão 1), dez lições na Biblioteca e um jogo de 8-ball gratuito por dia. O Cueline Pro desbloqueia todos os exercícios, jogos ilimitados e um novo plano semanal."
+   ],
+   [
+    "Como funciona a subscrição?",
+    "O Cueline Pro é uma subscrição com renovação automática: anual com 7 dias de teste gratuito (onde disponível) ou mensal. O preço é apresentado na sua moeda antes da compra. Cancele a qualquer momento nas definições da App Store; mantém o acesso até ao fim do período pago."
+   ],
+   [
+    "Como restauro uma compra?",
+    "Abra “Definições” na app e toque em “Restaurar compras”. Utilize a mesma conta Apple da compra."
+   ],
+   [
+    "Como altero o meu plano?",
+    "Abra Definições e refaça o questionário: nível, objectivos, tamanho da mesa, dias de treino ou duração da sessão. As semanas futuras utilizam as novas respostas; esta semana só muda se ainda não treinou."
+   ],
+   [
+    "As animações usam física real?",
+    "Sim. Cada tacada é simulada com um modelo de física de bilhar (atrito de deslizamento e rolamento, regras de 90° e 30°, throw, squirt, ressalto na tabela). Condições típicas de mesa; a sua mesa pode variar."
+   ],
+   [
+    "Se uma tacada parecer errada",
+    "Utilize “Comunicar um erro de física” em Definições ou em qualquer página de exercício. O nome do exercício e a versão da física são adicionados automaticamente."
+   ],
+   [
+    "Privacidade",
+    "Sem anúncios, sem contas, sem rastreamento. Leia a política de privacidade completa: <a href=\"privacy.html\">Política de Privacidade</a>."
+   ]
+  ]
+ },
+ "nl": {
+  "title": "Hulp en contact",
+  "date": "We reageren meestal binnen twee werkdagen.",
+  "s": [
+   [
+    "Neem contact op",
+    "E-mail: {EMAIL}. Vermeld je apparaatmodel, welke oefening je bekeek en wat er gebeurde."
+   ],
+   [
+    "Wat is gratis?",
+    "Drie oefeningen (“Stopstoot”, “Trekstoot: haal hem terug”, “Stopstoot in de snit: de 90°-regel”), de zes conceptanimaties, alle oefeningen van je eerste sessie (Week 1, Sessie 1), tien lessen in de Bibliotheek en dagelijks één gratis 8-ball spel. Cueline Pro ontgrendelt alle oefeningen, onbeperkte spellen en een nieuw weekplan."
+   ],
+   [
+    "Hoe werkt het abonnement?",
+    "Cueline Pro is een automatisch verlengend abonnement: jaarlijks met 7 dagen gratis proefperiode (indien beschikbaar) of maandelijks. De prijs wordt voor aankoop in je valuta getoond. Annuleer op elk moment in je App Store-instellingen; je behoudt toegang tot het einde van de betaalde periode."
+   ],
+   [
+    "Hoe herstel ik een aankoop?",
+    "Open “Instellingen” in de app en tik op “Herstel aankopen”. Gebruik het Apple-account waarmee je hebt gekocht."
+   ],
+   [
+    "Hoe wijzig ik mijn plan?",
+    "Open Instellingen en doe de quiz opnieuw: niveau, doelen, tafelgrootte, trainingsdagen of sessieduur. Je toekomstige weken gebruiken de nieuwe antwoorden; deze week verandert alleen als je nog niet hebt getraind."
+   ],
+   [
+    "Zijn de animaties echte fysica?",
+    "Ja. Elke stoot wordt gesimuleerd met een biljartfysicamodel (glij- en rolwrijving, 90°- en 30°-regel, throw, squirt, bandstuit). Typische tafelomstandigheden; jouw tafel kan afwijken."
+   ],
+   [
+    "Als een stoot er verkeerd uitziet",
+    "Gebruik “Meld een fout in de fysica” in Instellingen of op elke oefenpagina. De oefennaam en fysicaversie worden automatisch toegevoegd."
+   ],
+   [
+    "Privacy",
+    "Geen advertenties, geen accounts, geen tracking. Lees het volledige privacybeleid: <a href=\"privacy.html\">Privacybeleid</a>."
+   ]
+  ]
+ },
+ "sv": {
+  "title": "Hjälp och kontakt",
+  "date": "Vi svarar vanligtvis inom två arbetsdagar.",
+  "s": [
+   [
+    "Kontakta oss",
+    "E-post: {EMAIL}. Ange din enhetsmodell, vilken övning du tittade på och vad som hände."
+   ],
+   [
+    "Vad är gratis?",
+    "Tre övningar (”Stoppstöt”, ”Dragstöt: dra den tillbaka”, ”Stoppstöt i snitt: 90°-regeln”), de sex konceptanimationerna, alla övningar i din första session (Vecka 1, Session 1), tio lektioner i Bibliotek och ett gratis 8-bollspel varje dag. Cueline Pro låser upp alla övningar, obegränsade spel och en ny veckoplan."
+   ],
+   [
+    "Hur fungerar prenumerationen?",
+    "Cueline Pro är en automatiskt förnyande prenumeration: årsvis med 7 dagars gratis provperiod (där tillgängligt) eller månadsvis. Priset visas i din valuta före köp. Avsluta när som helst i App Store-inställningar; du behåller åtkomst till slutet av den betalda perioden."
+   ],
+   [
+    "Hur återställer jag ett köp?",
+    "Öppna ”Inställningar” i appen och tryck på ”Återställ köp”. Använd samma Apple-konto som vid köpet."
+   ],
+   [
+    "Hur ändrar jag min plan?",
+    "Öppna Inställningar och gör om quizet: nivå, mål, bordsstorlek, träningsdagar eller sessionslängd. Dina framtida veckor använder de nya svaren; den här veckan ändras bara om du inte har tränat än."
+   ],
+   [
+    "Är animationerna riktig fysik?",
+    "Ja. Varje stöt simuleras med en biljardfysikmodell (glid- och rullfriktioner, 90°- och 30°-regeln, throw, squirt, bandrekyl). Typiska bordförhållanden; ditt bord kan variera."
+   ],
+   [
+    "Om en stöt ser fel ut",
+    "Använd ”Rapportera ett fysikfel” i Inställningar eller på valfri övningssida. Övningsnamn och fysikversion läggs till automatiskt."
+   ],
+   [
+    "Integritet",
+    "Inga annonser, inga konton, ingen spårning. Läs hela integritetspolicyn: <a href=\"privacy.html\">Integritetspolicy</a>."
+   ]
+  ]
+ },
+ "da": {
+  "title": "Hjælp og kontakt",
+  "date": "Vi svarer normalt inden for to hverdage.",
+  "s": [
+   [
+    "Kontakt os",
+    "E-mail: {EMAIL}. Fortæl os din enhedsmodel, hvilken øvelse du kiggede på, og hvad der skete."
+   ],
+   [
+    "Hvad er gratis?",
+    "Tre øvelser (“Stopslag”, “Trækstød: hent den tilbage”, “Stopslag i skæring: 90°-reglen”), de seks konceptanimationer, alle øvelser i din første session (Uge 1, Session 1), ti lektioner i Bibliotek og ét gratis 8-bold spil hver dag. Cueline Pro låser alle øvelser op, ubegrænsede spil og en ny ugeplan."
+   ],
+   [
+    "Hvordan fungerer abonnementet?",
+    "Cueline Pro er et automatisk fornyende abonnement: årligt med 7 dages gratis prøveperiode (hvor tilgængelig) eller månedligt. Prisen vises i din valuta før køb. Opsig når som helst i App Store-indstillinger; du beholder adgang til slutningen af den betalte periode."
+   ],
+   [
+    "Hvordan gendanner jeg et køb?",
+    "Åbn “Indstillinger” i appen, og tryk på “Gendan køb”. Brug den samme Apple-konto som ved købet."
+   ],
+   [
+    "Hvordan ændrer jeg min plan?",
+    "Åbn Indstillinger og tag quizzen igen: niveau, mål, bordstørrelse, træningsdage eller sessionslængde. Dine fremtidige uger bruger de nye svar; denne uge ændres kun, hvis du ikke har trænet endnu."
+   ],
+   [
+    "Er animationerne rigtig fysik?",
+    "Ja. Hvert stød simuleres med en billardfysikmodel (glide- og rullefriktion, 90°- og 30°-reglen, throw, squirt, bandrekyl). Typiske bordforhold; dit bord kan variere."
+   ],
+   [
+    "Hvis et stød ser forkert ud",
+    "Brug “Rapporter en fysikfejl” i Indstillinger eller på en øvelsesside. Øvelsesnavn og fysikversion tilføjes automatisk."
+   ],
+   [
+    "Privatliv",
+    "Ingen reklamer, ingen konti, ingen sporing. Læs den fulde privatlivspolitik: <a href=\"privacy.html\">Privatlivspolitik</a>."
+   ]
+  ]
+ },
+ "nb": {
+  "title": "Hjelp og kontakt",
+  "date": "Vi svarer vanligvis innen to virkedager.",
+  "s": [
+   [
+    "Kontakt oss",
+    "E-post: {EMAIL}. Oppgi enhetsmodellen din, hvilken øvelse du så på og hva som skjedde."
+   ],
+   [
+    "Hva er gratis?",
+    "Tre øvelser (“Stoppstøt”, “Trekkstøt: hent den tilbake”, “Stoppstøt i skjæring: 90°-regelen”), de seks konseptanimasjonene, alle øvelser i din første økt (Uke 1, Økt 1), ti leksjoner i Bibliotek og ett gratis 8-ball-spill hver dag. Cueline Pro låser opp alle øvelser, ubegrensede spill og en ny ukeplan."
+   ],
+   [
+    "Hvordan fungerer abonnementet?",
+    "Cueline Pro er et automatisk fornyende abonnement: årlig med 7 dagers gratis prøveperiode (der tilgjengelig) eller månedlig. Prisen vises i din valuta før kjøp. Avbestill når som helst i App Store-innstillinger; du beholder tilgang til slutten av den betalte perioden."
+   ],
+   [
+    "Hvordan gjenoppretter jeg et kjøp?",
+    "Åpne “Innstillinger” i appen og trykk på “Gjenopprett kjøp”. Bruk samme Apple-konto som ved kjøpet."
+   ],
+   [
+    "Hvordan endrer jeg planen min?",
+    "Åpne Innstillinger og ta quizen på nytt: nivå, mål, bordstørrelse, treningsdager eller øktlengde. Fremtidige uker bruker de nye svarene; denne uken endres bare hvis du ikke har trent ennå."
+   ],
+   [
+    "Er animasjonene ekte fysikk?",
+    "Ja. Hvert støt simuleres med en biljardfysikkmodell (gli- og rullefriksjon, 90°- og 30°-regelen, throw, squirt, banderekyl). Typiske bordforhold; bordet ditt kan variere."
+   ],
+   [
+    "Hvis et støt ser feil ut",
+    "Bruk “Rapporter en fysikkfeil” i Innstillinger eller på en øvelsesside. Øvelsesnavn og fysikkversjon legges til automatisk."
+   ],
+   [
+    "Personvern",
+    "Ingen annonser, ingen kontoer, ingen sporing. Les hele personvernerklæringen: <a href=\"privacy.html\">Personvernerklæring</a>."
+   ]
+  ]
+ },
+ "fi": {
+  "title": "Ohje ja yhteystiedot",
+  "date": "Vastaamme yleensä kahden arkipäivän kuluessa.",
+  "s": [
+   [
+    "Ota yhteyttä",
+    "Sähköposti: {EMAIL}. Kerro laitteesi malli, mitä harjoitusta katsoit ja mitä tapahtui."
+   ],
+   [
+    "Mikä on ilmaista?",
+    "Kolme harjoitusta (”Stop-lyönti”, ”Vetolyönti: tuo se takaisin”, ”Stop-lyönti leikkauksessa: 90° sääntö”), kuusi konseptianimaatiota, kaikki ensimmäisen istunnon harjoitukset (Viikko 1, Istunto 1), kymmenen oppituntia Kirjastossa ja yksi ilmainen 8-pallo-peli joka päivä. Cueline Pro avaa kaikki harjoitukset, rajattomat pelit ja uuden viikkosuunnitelman."
+   ],
+   [
+    "Miten tilaus toimii?",
+    "Cueline Pro on automaattisesti uusiutuva tilaus: vuosittain 7 päivän ilmaisella kokeilujaksolla (missä saatavilla) tai kuukausittain. Hinta näytetään paikallisessa valuutassasi ennen ostoa. Peru milloin tahansa App Storen asetuksista; pääsy säilyy maksetun jakson loppuun."
+   ],
+   [
+    "Miten palautan ostoksen?",
+    "Avaa sovelluksessa ”Asetukset” ja napauta ”Palauta ostokset”. Käytä samaa Apple-tiliä, jolla ostit."
+   ],
+   [
+    "Miten vaihdan suunnitelmani?",
+    "Avaa asetukset ja tee testi uudelleen: taso, tavoitteet, pöydän koko, harjoituspäivät tai istunnon kesto. Tulevat viikot käyttävät uusia vastauksia; tämä viikko muuttuu vain, jos et ole vielä harjoitellut."
+   ],
+   [
+    "Ovatko animaatiot oikeaa fysiikkaa?",
+    "Kyllä. Jokainen lyönti simuloidaan biljardifysiikkamallilla (liu'un ja vierimisen kitka, 90° ja 30° säännöt, throw, squirt, reunakimmoke). Tyypilliset pöytäolosuhteet; oma pöytäsi voi poiketa."
+   ],
+   [
+    "Jos lyönti näyttää väärältä",
+    "Käytä ”Ilmoita fysiikkavirheestä” asetuksissa tai harjoitussivulla. Harjoituksen nimi ja fysiikkaversio lisätään automaattisesti."
+   ],
+   [
+    "Tietosuoja",
+    "Ei mainoksia, ei tilejä, ei seurantaa. Lue koko tietosuojakäytäntö: <a href=\"privacy.html\">Tietosuojakäytäntö</a>."
+   ]
+  ]
+ },
+ "pl": {
+  "title": "Pomoc i kontakt",
+  "date": "Zwykle odpowiadamy w ciągu dwóch dni roboczych.",
+  "s": [
+   [
+    "Skontaktuj się",
+    "E-mail: {EMAIL}. Podaj model urządzenia, które ćwiczenie przeglądałeś i co się stało."
+   ],
+   [
+    "Co jest za darmo?",
+    "Trzy ćwiczenia („Uderzenie zatrzymujące”, „Cofnięcie: przywróć ją”, „Uderzenie zatrzymujące w cięciu: zasada 90°”), sześć animacji konceptów, wszystkie ćwiczenia z pierwszej sesji (Tydzień 1, Sesja 1), dziesięć lekcji w Bibliotece i jedna darmowa gra w 8-bile każdego dnia. Cueline Pro odblokowuje wszystkie ćwiczenia, nieograniczone gry i nowy tygodniowy plan."
+   ],
+   [
+    "Jak działa subskrypcja?",
+    "Cueline Pro to automatycznie odnawialna subskrypcja: roczna z 7-dniowym bezpłatnym okresem próbnym (gdzie dostępne) lub miesięczna. Cena wyświetlana jest w Twojej walucie przed zakupem. Anuluj w dowolnym momencie w ustawieniach App Store; dostęp zachowujesz do końca opłaconego okresu."
+   ],
+   [
+    "Jak przywrócić zakup?",
+    "Otwórz „Ustawienia” w aplikacji i dotknij „Przywróć zakupy”. Użyj konta Apple, na którym dokonano zakupu."
+   ],
+   [
+    "Jak zmienić plan?",
+    "Otwórz Ustawienia i powtórz quiz: poziom, cele, rozmiar stołu, dni treningowe lub czas sesji. Przyszłe tygodnie wykorzystają nowe odpowiedzi; ten tydzień zmieni się tylko wtedy, gdy nie było jeszcze treningu."
+   ],
+   [
+    "Czy animacje to prawdziwa fizyka?",
+    "Tak. Każde uderzenie jest symulowane modelem fizyki bilardowej (tarcie poślizgu i toczenia, reguły 90° i 30°, throw, squirt, odbicie od bandy). Typowe warunki stołu; Twój stół może się różnić."
+   ],
+   [
+    "Jeśli uderzenie wygląda źle",
+    "Użyj „Zgłoś błąd fizyki” w Ustawieniach lub na stronie ćwiczenia. Nazwa ćwiczenia i wersja fizyki dodawane są automatycznie."
+   ],
+   [
+    "Prywatność",
+    "Bez reklam, bez kont, bez śledzenia. Przeczytaj pełną politykę prywatności: <a href=\"privacy.html\">Polityka prywatności</a>."
+   ]
+  ]
+ },
+ "cs": {
+  "title": "Nápověda a kontakt",
+  "date": "Obvykle odpovídáme do dvou pracovních dnů.",
+  "s": [
+   [
+    "Kontaktujte nás",
+    "E-mail: {EMAIL}. Uveďte model zařízení, které cvičení jste prohlíželi a co se stalo."
+   ],
+   [
+    "Co je zdarma?",
+    "Tři cvičení („Stop shot“, „Draw: Stáhni ji zpět“, „Střih se stunem: Pravidlo 90°“), šest animací konceptů, všechna cvičení první lekce (Týden 1, Lekce 1), deset lekcí v Knihovně a jedna hra 8-ball zdarma každý den. Cueline Pro odemkne všechna cvičení, neomezené hry a nový týdenní plán."
+   ],
+   [
+    "Jak funguje předplatné?",
+    "Cueline Pro je automaticky obnovované předplatné: roční se 7denním bezplatným zkušebním obdobím (kde je k dispozici) nebo měsíční. Cena se zobrazí ve vaší měně před nákupem. Zrušte kdykoli v nastavení App Store; přístup si ponecháte do konce zaplaceného období."
+   ],
+   [
+    "Jak obnovím nákup?",
+    "Otevřete v aplikaci „Nastavení“ a klepněte na „Obnovit nákupy“. Použijte účet Apple, kterým jste nakoupili."
+   ],
+   [
+    "Jak změním plán?",
+    "Otevřete Nastavení a opakujte kvíz: úroveň, cíle, velikost stolu, tréninkové dny nebo délka lekce. Budoucí týdny použijí nové odpovědi; tento týden se změní, jen pokud jste ještě netrénovali."
+   ],
+   [
+    "Jsou animace skutečná fyzika?",
+    "Ano. Každý úder je simulován modelem kulečníkové fyziky (kluzné a valivé tření, pravidla 90° a 30°, throw, squirt, odraz od mantinelu). Typické podmínky stolu; váš stůl se může lišit."
+   ],
+   [
+    "Pokud úder vypadá špatně",
+    "Použijte „Nahlásit problém s fyzikou“ v Nastavení nebo na stránce cvičení. Název cvičení a verze fyziky se přidají automaticky."
+   ],
+   [
+    "Soukromí",
+    "Žádné reklamy, žádné účty, žádné sledování. Přečtěte si úplné zásady ochrany osobních údajů: <a href=\"privacy.html\">Zásady ochrany osobních údajů</a>."
+   ]
+  ]
+ },
+ "sk": {
+  "title": "Pomoc a kontakt",
+  "date": "Zvyčajne odpovieme do dvoch pracovných dní.",
+  "s": [
+   [
+    "Kontaktujte nás",
+    "E-mail: {EMAIL}. Uveďte model zariadenia, ktoré cvičenie ste prezerali a čo sa stalo."
+   ],
+   [
+    "Čo je zadarmo?",
+    "Tri cvičenia („Stun úder“, „Spätný efekt: Stiahni ju späť“, „Stunový rez: pravidlo 90°“), šesť animácií konceptov, všetky cvičenia prvej lekcie (Týždeň 1, Lekcia 1), desať lekcií v Knižnici a jedna hra 8-ball zadarmo každý deň. Cueline Pro odomkne všetky cvičenia, neobmedzené hry a nový týždenný plán."
+   ],
+   [
+    "Ako funguje predplatné?",
+    "Cueline Pro je automaticky obnovované predplatné: ročné so 7-dňovým bezplatným skúšobným obdobím (kde je k dispozícii) alebo mesačné. Cena sa zobrazí vo vašej mene pred nákupom. Zrušte kedykoľvek v nastaveniach App Store; prístup si ponecháte do konca zaplateného obdobia."
+   ],
+   [
+    "Ako obnovím nákup?",
+    "Otvorte v aplikácii „Nastavenia“ a klepnite na „Obnoviť nákupy“. Použite účet Apple, ktorým ste nakúpili."
+   ],
+   [
+    "Ako zmením plán?",
+    "Otvorte Nastavenia a zopakujte kvíz: úroveň, ciele, veľkosť stola, tréningové dni alebo dĺžka lekcie. Budúce týždne použijú nové odpovede; tento týždeň sa zmení, len ak ste ešte netrénovali."
+   ],
+   [
+    "Sú animácie skutočná fyzika?",
+    "Áno. Každý úder je simulovaný modelom biliardovej fyziky (klzné a valivé trenie, pravidlá 90° a 30°, throw, squirt, odraz od mantinelu). Typické podmienky stola; váš stôl sa môže líšiť."
+   ],
+   [
+    "Ak úder vyzerá nesprávne",
+    "Použite „Nahlásiť problém s fyzikou“ v Nastaveniach alebo na stránke cvičenia. Názov cvičenia a verzia fyziky sa pridajú automaticky."
+   ],
+   [
+    "Súkromie",
+    "Žiadne reklamy, žiadne účty, žiadne sledovanie. Prečítajte si úplné zásady ochrany osobných údajov: <a href=\"privacy.html\">Zásady ochrany osobných údajov</a>."
+   ]
+  ]
+ },
+ "hu": {
+  "title": "Súgó és kapcsolat",
+  "date": "Általában két munkanapon belül válaszolunk.",
+  "s": [
+   [
+    "Lépjen kapcsolatba",
+    "E-mail: {EMAIL}. Adja meg készülékmodelljét, melyik gyakorlatot nézte és mi történt."
+   ],
+   [
+    "Mi ingyenes?",
+    "Három gyakorlat („Stop shot”, „Draw: Húzd vissza”, „Vágás stunnal: A 90°-os szabály”), hat koncepcióanimáció, az első foglalkozás összes gyakorlata (1. hét, 1. foglalkozás), tíz lecke a Könyvtárban és naponta egy ingyenes 8-labdás játék. A Cueline Pro minden gyakorlatot, korlátlan játékot és új heti tervet old fel."
+   ],
+   [
+    "Hogyan működik az előfizetés?",
+    "A Cueline Pro automatikusan megújuló előfizetés: éves 7 napos ingyenes próbaidőszakkal (ahol elérhető) vagy havi. Az ár a vásárlás előtt a helyi pénznemben jelenik meg. Mondja le bármikor az App Store beállításaiban; a hozzáférés a fizetett időszak végéig megmarad."
+   ],
+   [
+    "Hogyan állítom vissza a vásárlást?",
+    "Nyissa meg az alkalmazásban a „Beállítások” képernyőt, és koppintson erre: „Vásárlások visszaállítása”. Azt az Apple-fiókot használja, amellyel vásárolt."
+   ],
+   [
+    "Hogyan változtatom meg a tervemet?",
+    "Nyissa meg a Beállításokat és ismételje meg a kvízt: szint, célok, asztalméret, edzésnapok vagy foglalkozás időtartama. A jövőbeli hetek az új válaszokat használják; ez a hét csak akkor változik, ha még nem edzett."
+   ],
+   [
+    "Az animációk valódi fizika?",
+    "Igen. Minden ütést biliárdfizikai modellel szimulálunk (csúszási és gördülési súrlódás, 90° és 30° szabály, throw, squirt, bandavisszapattanás). Tipikus asztalkörülmények; az Ön asztala eltérhet."
+   ],
+   [
+    "Ha egy ütés rosszul néz ki",
+    "Használja a „Fizikai hiba jelentése” funkciót a Beállításokban vagy bármely gyakorlat oldalán. A gyakorlat neve és a fizika verziója automatikusan hozzáadódik."
+   ],
+   [
+    "Adatvédelem",
+    "Nincs hirdetés, nincs fiók, nincs nyomkövetés. Olvassa el a teljes adatvédelmi szabályzatot: <a href=\"privacy.html\">Adatvédelmi szabályzat</a>."
+   ]
+  ]
+ },
+ "ro": {
+  "title": "Ajutor și contact",
+  "date": "Răspundem de obicei în două zile lucrătoare.",
+  "s": [
+   [
+    "Contactați-ne",
+    "E-mail: {EMAIL}. Specificați modelul dispozitivului, ce exercițiu vizionați și ce s-a întâmplat."
+   ],
+   [
+    "Ce este gratuit?",
+    "Trei exerciții („Lovitura stop”, „Efect de jos: trage-o înapoi”, „Tăietură stun: regula de 90°”), șase animații de concepte, toate exercițiile primei sesiuni (Săptămâna 1, Sesiunea 1), zece lecții în Bibliotecă și un joc gratuit de 8-bile în fiecare zi. Cueline Pro deblochează toate exercițiile, jocuri nelimitate și un nou plan săptămânal."
+   ],
+   [
+    "Cum funcționează abonamentul?",
+    "Cueline Pro este un abonament cu reînnoire automată: anual cu 7 zile de probă gratuită (unde este disponibil) sau lunar. Prețul este afișat în moneda dvs. înainte de cumpărare. Anulați oricând din setările App Store; păstrați accesul până la sfârșitul perioadei plătite."
+   ],
+   [
+    "Cum restaurez o achiziție?",
+    "Deschideți „Setări” în aplicație și atingeți „Restabilește achizițiile”. Folosiți contul Apple cu care ați cumpărat."
+   ],
+   [
+    "Cum îmi schimb planul?",
+    "Deschideți Setări și refaceți chestionarul: nivel, obiective, dimensiune masă, zile de antrenament sau durată sesiune. Săptămânile viitoare vor folosi noile răspunsuri; săptămâna aceasta se schimbă doar dacă nu v-ați antrenat încă."
+   ],
+   [
+    "Animațiile sunt fizică reală?",
+    "Da. Fiecare lovitură este simulată cu un model de fizică a biliardului (frecare de alunecare și rostogolire, regulile de 90° și 30°, throw, squirt, ricoșeu de pe bandă). Condiții tipice de masă; masa dvs. poate varia."
+   ],
+   [
+    "Dacă o lovitură pare greșită",
+    "Folosiți „Raportează o problemă de fizică” în Setări sau pe orice pagină de exercițiu. Numele exercițiului și versiunea fizicii se adaugă automat."
+   ],
+   [
+    "Confidențialitate",
+    "Fără reclame, fără conturi, fără urmărire. Citiți politica completă de confidențialitate: <a href=\"privacy.html\">Politica de confidențialitate</a>."
+   ]
+  ]
+ },
+ "hr": {
+  "title": "Pomoć i kontakt",
+  "date": "Obično odgovaramo u roku od dva radna dana.",
+  "s": [
+   [
+    "Kontaktirajte nas",
+    "E-pošta: {EMAIL}. Navedite model uređaja, koju vježbu ste pregledavali i što se dogodilo."
+   ],
+   [
+    "Što je besplatno?",
+    "Tri vježbe („Zaustavni udarac”, „Donji efekt: povuci je natrag”, „Stun udarac u rezu: pravilo 90°”), šest animacija koncepata, sve vježbe prve sesije (Tjedan 1, Sesija 1), deset lekcija u Biblioteci i jedna besplatna igra 8-kugli svaki dan. Cueline Pro otključava sve vježbe, neograničene igre i novi tjedni plan."
+   ],
+   [
+    "Kako funkcionira pretplata?",
+    "Cueline Pro je automatski obnovljiva pretplata: godišnja sa 7 dana besplatnog probnog razdoblja (gdje je dostupno) ili mjesečna. Cijena se prikazuje u vašoj valuti prije kupnje. Otkažite bilo kada u postavkama App Storea; pristup zadržavate do kraja plaćenog razdoblja."
+   ],
+   [
+    "Kako vratim kupnju?",
+    "Otvorite „Postavke” u aplikaciji i dodirnite „Obnovi kupnje”. Koristite Apple račun kojim ste kupili."
+   ],
+   [
+    "Kako promijenim plan?",
+    "Otvorite Postavke i ponovite kviz: razina, ciljevi, veličina stola, dani treninga ili trajanje sesije. Budući tjedni koriste nove odgovore; ovaj tjedan mijenja se samo ako još niste trenirali."
+   ],
+   [
+    "Jesu li animacije stvarna fizika?",
+    "Da. Svaki udarac simuliran je modelom biljarske fizike (klizno i kotrljajuće trenje, pravila 90° i 30°, throw, squirt, odskakivanje od ograde). Tipični uvjeti stola; vaš stol može varirati."
+   ],
+   [
+    "Ako udarac izgleda pogrešno",
+    "Koristite „Prijavi problem s fizikom” u Postavkama ili na stranici vježbe. Naziv vježbe i verzija fizike dodaju se automatski."
+   ],
+   [
+    "Privatnost",
+    "Bez oglasa, bez računa, bez praćenja. Pročitajte cjelokupnu politiku privatnosti: <a href=\"privacy.html\">Politika privatnosti</a>."
+   ]
+  ]
+ },
+ "el": {
+  "title": "Βοήθεια και επικοινωνία",
+  "date": "Συνήθως απαντάμε εντός δύο εργάσιμων ημερών.",
+  "s": [
+   [
+    "Επικοινωνήστε μαζί μας",
+    "Email: {EMAIL}. Αναφέρετε το μοντέλο της συσκευής σας, ποια άσκηση βλέπατε και τι συνέβη."
+   ],
+   [
+    "Τι είναι δωρεάν;",
+    "Τρεις ασκήσεις («Χτύπημα στοπ», «Χτύπημα με πίσω εφέ: Τράβηξέ την πίσω», «Στοπ στο κόψιμο: Ο κανόνας των 90°»), έξι κινούμενα σχέδια εννοιών, όλες οι ασκήσεις της πρώτης συνεδρίας (Εβδομάδα 1, Συνεδρία 1), δέκα μαθήματα στη Βιβλιοθήκη και ένα δωρεάν παιχνίδι 8-μπάλες κάθε μέρα. Το Cueline Pro ξεκλειδώνει όλες τις ασκήσεις, απεριόριστα παιχνίδια και νέο εβδομαδιαίο πλάνο."
+   ],
+   [
+    "Πώς λειτουργεί η συνδρομή;",
+    "Το Cueline Pro είναι συνδρομή αυτόματης ανανέωσης: ετήσια με 7 ημέρες δωρεάν δοκιμή (όπου διαθέσιμη) ή μηνιαία. Η τιμή εμφανίζεται στο νόμισμά σας πριν την αγορά. Ακυρώστε ανά πάσα στιγμή στις ρυθμίσεις App Store· η πρόσβαση διατηρείται έως το τέλος της πληρωμένης περιόδου."
+   ],
+   [
+    "Πώς επαναφέρω μια αγορά;",
+    "Ανοίξτε «Ρυθμίσεις» στην εφαρμογή και πατήστε «Επαναφορά αγορών». Χρησιμοποιήστε τον λογαριασμό Apple της αγοράς."
+   ],
+   [
+    "Πώς αλλάζω το πλάνο μου;",
+    "Ανοίξτε τις Ρυθμίσεις και επαναλάβετε το κουίζ: επίπεδο, στόχοι, μέγεθος τραπεζιού, ημέρες προπόνησης ή διάρκεια συνεδρίας. Οι μελλοντικές εβδομάδες χρησιμοποιούν τις νέες απαντήσεις· αυτή η εβδομάδα αλλάζει μόνο αν δεν έχετε προπονηθεί ακόμα."
+   ],
+   [
+    "Είναι τα κινούμενα σχέδια πραγματική φυσική;",
+    "Ναι. Κάθε χτύπημα προσομοιώνεται με μοντέλο φυσικής μπιλιάρδου (τριβή ολίσθησης και κύλισης, κανόνες 90° και 30°, throw, squirt, αναπήδηση από μπάντα). Τυπικές συνθήκες τραπεζιού· το τραπέζι σας μπορεί να διαφέρει."
+   ],
+   [
+    "Αν ένα χτύπημα φαίνεται λάθος",
+    "Χρησιμοποιήστε «Ανάφερε πρόβλημα φυσικής» στις Ρυθμίσεις ή σε οποιαδήποτε σελίδα άσκησης. Το όνομα της άσκησης και η έκδοση φυσικής προστίθενται αυτόματα."
+   ],
+   [
+    "Απόρρητο",
+    "Χωρίς διαφημίσεις, χωρίς λογαριασμούς, χωρίς παρακολούθηση. Διαβάστε την πλήρη πολιτική απορρήτου: <a href=\"privacy.html\">Πολιτική Απορρήτου</a>."
+   ]
+  ]
+ },
+ "ru": {
+  "title": "Помощь и контакты",
+  "date": "Обычно мы отвечаем в течение двух рабочих дней.",
+  "s": [
+   [
+    "Свяжитесь с нами",
+    "Email: {EMAIL}. Укажите модель устройства, какое упражнение вы просматривали и что произошло."
+   ],
+   [
+    "Что бесплатно?",
+    "Три упражнения («Стоп-удар», «Оттяжка: верни биток назад», «Стоп-удар на резке: правило 90°»), шесть анимаций концептов, все упражнения первой сессии (Неделя 1, Сессия 1), десять уроков в Библиотеке и одна бесплатная игра в восьмёрку каждый день. Cueline Pro открывает все упражнения, безлимитные игры и новый еженедельный план."
+   ],
+   [
+    "Как работает подписка?",
+    "Cueline Pro — подписка с автопродлением: годовая с 7-дневным пробным периодом (где доступно) или ежемесячная. Цена отображается в вашей валюте перед покупкой. Отмените в любое время в настройках App Store; доступ сохраняется до конца оплаченного периода."
+   ],
+   [
+    "Как восстановить покупку?",
+    "Откройте в приложении «Настройки» и нажмите «Восстановить покупки». Используйте тот же аккаунт Apple, с которого была покупка."
+   ],
+   [
+    "Как изменить план?",
+    "Откройте Настройки и пройдите тест заново: уровень, цели, размер стола, дни тренировок или длительность сессии. Будущие недели будут использовать новые ответы; текущая неделя изменится, только если вы ещё не тренировались."
+   ],
+   [
+    "Анимации — это настоящая физика?",
+    "Да. Каждый удар симулируется моделью бильярдной физики (трение скольжения и качения, правила 90° и 30°, отклонение, отброс, отскок от борта). Типичные условия стола; ваш стол может отличаться."
+   ],
+   [
+    "Если удар выглядит неправильно",
+    "Используйте «Сообщить о проблеме с физикой» в Настройках или на странице упражнения. Название упражнения и версия физики добавляются автоматически."
+   ],
+   [
+    "Конфиденциальность",
+    "Без рекламы, без аккаунтов, без отслеживания. Полная политика конфиденциальности: <a href=\"privacy.html\">Политика конфиденциальности</a>."
+   ]
+  ]
+ },
+ "uk": {
+  "title": "Допомога та контакти",
+  "date": "Зазвичай відповідаємо протягом двох робочих днів.",
+  "s": [
+   [
+    "Зв'яжіться з нами",
+    "Email: {EMAIL}. Вкажіть модель пристрою, яку вправу ви переглядали та що сталося."
+   ],
+   [
+    "Що безкоштовно?",
+    "Три вправи («Стоп-удар», «Відтяжка: поверни назад», «Стоп-різ: правило 90°»), шість анімацій концептів, усі вправи першої сесії (Тиждень 1, Сесія 1), десять уроків у Бібліотеці та одна безкоштовна гра у вісімку щодня. Cueline Pro відкриває всі вправи, безлімітні ігри та новий щотижневий план."
+   ],
+   [
+    "Як працює підписка?",
+    "Cueline Pro — підписка з автоматичним поновленням: річна з 7-денним безкоштовним пробним періодом (де доступно) або щомісячна. Ціна відображається у вашій валюті перед покупкою. Скасуйте будь-коли в налаштуваннях App Store; доступ зберігається до кінця оплаченого періоду."
+   ],
+   [
+    "Як відновити покупку?",
+    "Відкрийте в додатку «Налаштування» і натисніть «Відновити покупки». Використовуйте той самий обліковий запис Apple, що й для покупки."
+   ],
+   [
+    "Як змінити план?",
+    "Відкрийте Налаштування і пройдіть тест знову: рівень, цілі, розмір столу, дні тренувань або тривалість сесії. Майбутні тижні використовуватимуть нові відповіді; цей тиждень зміниться, лише якщо ви ще не тренувалися."
+   ],
+   [
+    "Анімації — справжня фізика?",
+    "Так. Кожен удар симулюється моделлю більярдної фізики (тертя ковзання і кочення, правила 90° і 30°, відхилення, зсув, відскок від борту). Типові умови столу; ваш стіл може відрізнятися."
+   ],
+   [
+    "Якщо удар виглядає неправильно",
+    "Використайте «Повідомити про помилку фізики» в Налаштуваннях або на сторінці вправи. Назва вправи та версія фізики додаються автоматично."
+   ],
+   [
+    "Конфіденційність",
+    "Без реклами, без облікових записів, без відстеження. Повна політика конфіденційності: <a href=\"privacy.html\">Політика конфіденційності</a>."
+   ]
+  ]
+ },
+ "ca": {
+  "title": "Ajuda i contacte",
+  "date": "Normalment responem en dos dies laborables.",
+  "s": [
+   [
+    "Contacteu-nos",
+    "Correu: {EMAIL}. Indiqueu el model del dispositiu, quin exercici estàveu mirant i què ha passat."
+   ],
+   [
+    "Què és gratuït?",
+    "Tres exercicis (“Cop parat”, “Retrocés: fes-la tornar”, “Tall parat: la regla dels 90°”), les sis animacions de conceptes, tots els exercicis de la primera sessió (Setmana 1, Sessió 1), deu lliçons a la Biblioteca i una partida de 8 boles gratuïta cada dia. Cueline Pro desbloqueja tots els exercicis, partides il·limitades i un nou pla setmanal."
+   ],
+   [
+    "Com funciona la subscripció?",
+    "Cueline Pro és una subscripció de renovació automàtica: anual amb 7 dies de prova gratuïta (on estigui disponible) o mensual. El preu es mostra en la vostra moneda abans de comprar. Cancel·leu en qualsevol moment a la configuració de l'App Store; conserveu l'accés fins al final del període pagat."
+   ],
+   [
+    "Com restauro una compra?",
+    "Obriu “Ajustos” a l'app i toqueu “Restaura les compres”. Useu el mateix compte d'Apple de la compra."
+   ],
+   [
+    "Com canvio el meu pla?",
+    "Obriu Configuració i refeu el qüestionari: nivell, objectius, mida de taula, dies d'entrenament o durada de sessió. Les setmanes futures usaran les noves respostes; aquesta setmana només canvia si encara no heu entrenat."
+   ],
+   [
+    "Les animacions són física real?",
+    "Sí. Cada tir se simula amb un model de física de billar (fricció de lliscament i rodament, regles de 90° i 30°, throw, squirt, rebot de banda). Condicions típiques de taula; la vostra taula pot variar."
+   ],
+   [
+    "Si un tir sembla incorrecte",
+    "Useu “Informa d'un problema de física” a Configuració o a qualsevol pàgina d'exercici. El nom de l'exercici i la versió de física s'afegeixen automàticament."
+   ],
+   [
+    "Privadesa",
+    "Sense anuncis, sense comptes, sense seguiment. Llegiu la política de privadesa completa: <a href=\"privacy.html\">Política de privadesa</a>."
+   ]
+  ]
+ },
+ "ja": {
+  "title": "ヘルプ・お問い合わせ",
+  "date": "通常2営業日以内にご返信いたします。",
+  "s": [
+   [
+    "お問い合わせ",
+    "メール：{EMAIL}。お使いのデバイスモデル、どのドリルを見ていたか、何が起きたかをお知らせください。"
+   ],
+   [
+    "無料で使える機能は？",
+    "3つのドリル（「ストップショット」、「ドローショット：引き戻す」、「ストップカット：90度ルール」）、6つのコンセプトアニメーション、最初のセッション（第1週・セッション1）の全ドリル、ライブラリの10レッスン、毎日1回の無料エイトボールゲーム。Cueline Proで全ドリル、無制限のゲーム、毎週の新プランが解放されます。"
+   ],
+   [
+    "サブスクリプションの仕組みは？",
+    "Cueline Proは自動更新サブスクリプションです。年額プラン（利用可能な地域では7日間の無料トライアル付き）または月額プラン。価格は購入前にお使いの通貨で表示されます。App Store設定からいつでもキャンセル可能。支払い期間の終了までアクセスが維持されます。"
+   ],
+   [
+    "購入を復元するには？",
+    "アプリの「設定」を開き、「購入を復元」をタップしてください。購入時と同じAppleアカウントを使用してください。"
+   ],
+   [
+    "プランを変更するには？",
+    "設定を開いてクイズをやり直してください：レベル、目標、テーブルサイズ、トレーニング日数、セッション時間。今後の週は新しい回答が反映されます。今週のプランは、まだ練習していない場合のみ変わります。"
+   ],
+   [
+    "アニメーションは本物の物理？",
+    "はい。すべてのショットはビリヤード物理モデルでシミュレーションされています（滑りと転がりの摩擦、90°・30°ルール、スロー、スクワート、クッション反発）。標準的なテーブル条件です。お使いのテーブルでは異なる場合があります。"
+   ],
+   [
+    "ショットが間違っているように見える場合",
+    "設定またはドリルページで「物理の問題を報告」を使用してください。ドリル名と物理バージョンが自動的に追加されます。"
+   ],
+   [
+    "プライバシー",
+    "広告なし、アカウント不要、トラッキングなし。プライバシーポリシーの全文はこちら：<a href=\"privacy.html\">プライバシーポリシー</a>。"
+   ]
+  ]
+ },
+ "ko": {
+  "title": "도움말 및 문의",
+  "date": "보통 영업일 기준 2일 이내에 답변드립니다.",
+  "s": [
+   [
+    "문의하기",
+    "이메일: {EMAIL}. 기기 모델, 어떤 드릴을 보고 있었는지, 무슨 일이 있었는지 알려주세요."
+   ],
+   [
+    "무료로 이용 가능한 것은?",
+    "3가지 드릴(“스톱 샷”, “끌어치기: 뒤로 당기기”, “스턴 커트: 90° 법칙”), 6가지 개념 애니메이션, 첫 세션(1주차, 세션 1)의 모든 드릴, 라이브러리의 10개 레슨, 매일 무료 에이트볼 게임 1회. Cueline Pro로 모든 드릴, 무제한 게임, 매주 새로운 플랜을 이용하세요."
+   ],
+   [
+    "구독은 어떻게 작동하나요?",
+    "Cueline Pro는 자동 갱신 구독입니다: 연간(가능한 지역에서 7일 무료 체험 포함) 또는 월간. 가격은 구매 전 현지 통화로 표시됩니다. App Store 설정에서 언제든 취소 가능하며, 결제 기간 종료까지 이용할 수 있습니다."
+   ],
+   [
+    "구매를 복원하려면?",
+    "앱에서 “설정”을 열고 “구매 복원”을 탭하세요. 구매할 때 사용한 Apple 계정을 사용하세요."
+   ],
+   [
+    "플랜을 변경하려면?",
+    "설정을 열고 퀴즈를 다시 풀어보세요: 레벨, 목표, 테이블 크기, 훈련 일수, 세션 시간. 향후 주차에 새 답변이 반영됩니다. 이번 주는 아직 훈련하지 않은 경우에만 바뀝니다."
+   ],
+   [
+    "애니메이션은 실제 물리인가요?",
+    "네. 모든 샷은 당구 물리 모델로 시뮬레이션됩니다(미끄럼·굴림 마찰, 90°·30° 규칙, 스로우, 스쿼트, 쿠션 반발). 일반적인 테이블 조건이며 실제 테이블과 다를 수 있습니다."
+   ],
+   [
+    "샷이 잘못된 것 같으면",
+    "설정 또는 드릴 페이지에서 “물리 오류 신고”를 사용하세요. 드릴 이름과 물리 버전이 자동으로 추가됩니다."
+   ],
+   [
+    "개인정보",
+    "광고 없음, 계정 없음, 추적 없음. 전체 개인정보 보호정책: <a href=\"privacy.html\">개인정보 보호정책</a>."
+   ]
+  ]
+ },
+ "zh-Hans": {
+  "title": "帮助与联系",
+  "date": "我们通常在两个工作日内回复。",
+  "s": [
+   [
+    "联系我们",
+    "邮箱：{EMAIL}。请告诉我们您的设备型号、正在查看的练习以及发生了什么。"
+   ],
+   [
+    "哪些是免费的？",
+    "三项练习（“定杆击球”、“低杆击球：把它拉回来”、“定杆切球：90°法则”）、六个概念动画、第一次训练课的所有练习（第1周第1课）、练习库中的十节课程，以及每天一次免费八球游戏。Cueline Pro 解锁所有练习、无限游戏和每周新计划。"
+   ],
+   [
+    "订阅如何运作？",
+    "Cueline Pro 是自动续订订阅：年度计划（可用地区提供7天免费试用）或月度计划。购买前以当地货币显示价格。随时在 App Store 设置中取消；在付费期结束前保留访问权限。"
+   ],
+   [
+    "如何恢复购买？",
+    "在应用内打开“设置”，点击“恢复购买”。请使用购买时的同一 Apple 账户。"
+   ],
+   [
+    "如何更改计划？",
+    "打开设置并重新进行测验：等级、目标、球台尺寸、训练天数或课程时长。未来几周将使用新答案；本周仅在您尚未训练时才会改变。"
+   ],
+   [
+    "动画是真实物理吗？",
+    "是的。每次击球都通过台球物理模型模拟（滑动和滚动摩擦、90°和30°规则、偏转、偏移、库边反弹）。基于典型球台条件，您的球台可能有所不同。"
+   ],
+   [
+    "如果击球看起来不对",
+    "在设置或任何练习页面中使用“报告物理问题”。练习名称和物理版本会自动添加。"
+   ],
+   [
+    "隐私",
+    "无广告、无账户、无追踪。阅读完整隐私政策：<a href=\"privacy.html\">隐私政策</a>。"
+   ]
+  ]
+ },
+ "zh-Hant": {
+  "title": "幫助與聯繫",
+  "date": "我們通常在兩個工作日內回覆。",
+  "s": [
+   [
+    "聯絡我們",
+    "電子郵件：{EMAIL}。請告訴我們您的裝置型號、正在查看的練習以及發生了什麼。"
+   ],
+   [
+    "哪些是免費的？",
+    "三項練習（「定桿球」、「拉桿球：把它拉回來」、「定桿切球：90 度法則」）、六個概念動畫、第一次訓練課的所有練習（第1週第1課）、練習庫中的十堂課程，以及每天一次免費八球遊戲。Cueline Pro 解鎖所有練習、無限遊戲和每週新計畫。"
+   ],
+   [
+    "訂閱如何運作？",
+    "Cueline Pro 是自動續訂訂閱：年度方案（可用地區提供7天免費試用）或月度方案。購買前以當地貨幣顯示價格。隨時在 App Store 設定中取消；在付費期結束前保留存取權限。"
+   ],
+   [
+    "如何恢復購買？",
+    "在 App 內開啟「設定」，點選「恢復購買項目」。請使用購買時的同一個 Apple 帳號。"
+   ],
+   [
+    "如何更改計畫？",
+    "開啟設定並重新進行測驗：等級、目標、球檯尺寸、訓練天數或課程時長。未來幾週將使用新答案；本週只有在您尚未訓練時才會改變。"
+   ],
+   [
+    "動畫是真實物理嗎？",
+    "是的。每次擊球都透過撞球物理模型模擬（滑動和滾動摩擦、90°和30°規則、偏轉、偏移、庫邊反彈）。基於典型球檯條件，您的球檯可能有所不同。"
+   ],
+   [
+    "如果擊球看起來不對",
+    "在設定或任何練習頁面中使用「回報物理問題」。練習名稱和物理版本會自動加入。"
+   ],
+   [
+    "隱私",
+    "無廣告、無帳戶、無追蹤。閱讀完整隱私政策：<a href=\"privacy.html\">隱私政策</a>。"
+   ]
+  ]
+ },
+ "id": {
+  "title": "Bantuan & Kontak",
+  "date": "Kami biasanya membalas dalam dua hari kerja.",
+  "s": [
+   [
+    "Hubungi kami",
+    "Email: {EMAIL}. Beri tahu kami model perangkat Anda, latihan apa yang sedang dilihat, dan apa yang terjadi."
+   ],
+   [
+    "Apa yang gratis?",
+    "Tiga latihan (“Pukulan Stop”, “Draw Shot: Tarik Kembali”, “Cut Stun: Aturan 90°”), enam animasi konsep, semua latihan sesi pertama (Minggu 1, Sesi 1), sepuluh pelajaran di Perpustakaan, dan satu permainan 8-bola gratis setiap hari. Cueline Pro membuka semua latihan, permainan tanpa batas, dan rencana mingguan baru."
+   ],
+   [
+    "Bagaimana langganan bekerja?",
+    "Cueline Pro adalah langganan yang diperpanjang otomatis: tahunan dengan uji coba gratis 7 hari (jika tersedia) atau bulanan. Harga ditampilkan dalam mata uang Anda sebelum membeli. Batalkan kapan saja di pengaturan App Store; akses tetap sampai akhir periode yang dibayar."
+   ],
+   [
+    "Bagaimana memulihkan pembelian?",
+    "Buka “Pengaturan” di aplikasi dan ketuk “Pulihkan pembelian”. Gunakan akun Apple yang sama dengan saat membeli."
+   ],
+   [
+    "Bagaimana mengubah rencana?",
+    "Buka Pengaturan dan ulangi kuis: level, tujuan, ukuran meja, hari latihan, atau durasi sesi. Minggu mendatang menggunakan jawaban baru; minggu ini hanya berubah jika Anda belum berlatih."
+   ],
+   [
+    "Apakah animasinya fisika nyata?",
+    "Ya. Setiap pukulan disimulasikan dengan model fisika biliar (gesekan luncur dan guling, aturan 90° dan 30°, throw, squirt, pantulan bantalan). Kondisi meja tipikal; meja Anda mungkin berbeda."
+   ],
+   [
+    "Jika pukulan terlihat salah",
+    "Gunakan “Laporkan masalah fisika” di Pengaturan atau di halaman latihan mana pun. Nama latihan dan versi fisika ditambahkan secara otomatis."
+   ],
+   [
+    "Privasi",
+    "Tanpa iklan, tanpa akun, tanpa pelacakan. Baca kebijakan privasi lengkap: <a href=\"privacy.html\">Kebijakan Privasi</a>."
+   ]
+  ]
+ },
+ "ms": {
+  "title": "Bantuan & Hubungi",
+  "date": "Kami biasanya membalas dalam dua hari bekerja.",
+  "s": [
+   [
+    "Hubungi kami",
+    "E-mel: {EMAIL}. Beritahu kami model peranti anda, latihan yang sedang dilihat dan apa yang berlaku."
+   ],
+   [
+    "Apa yang percuma?",
+    "Tiga latihan (“Pukulan Stun”, “Draw Shot: Tarik Balik”, “Stun Cut: Peraturan 90°”), enam animasi konsep, semua latihan sesi pertama (Minggu 1, Sesi 1), sepuluh pelajaran di Pustaka dan satu permainan 8-bola percuma setiap hari. Cueline Pro membuka semua latihan, permainan tanpa had dan pelan mingguan baharu."
+   ],
+   [
+    "Bagaimana langganan berfungsi?",
+    "Cueline Pro ialah langganan pembaharuan automatik: tahunan dengan percubaan percuma 7 hari (di mana tersedia) atau bulanan. Harga dipaparkan dalam mata wang anda sebelum membeli. Batalkan pada bila-bila masa di tetapan App Store; akses kekal sehingga akhir tempoh berbayar."
+   ],
+   [
+    "Bagaimana memulihkan pembelian?",
+    "Buka “Tetapan” dalam aplikasi dan ketik “Pulihkan pembelian”. Gunakan akaun Apple yang sama semasa membeli."
+   ],
+   [
+    "Bagaimana menukar pelan?",
+    "Buka Tetapan dan ulang kuiz: tahap, matlamat, saiz meja, hari latihan atau tempoh sesi. Minggu hadapan menggunakan jawapan baharu; minggu ini hanya berubah jika anda belum berlatih."
+   ],
+   [
+    "Adakah animasi fizik sebenar?",
+    "Ya. Setiap pukulan disimulasikan dengan model fizik biliard (geseran gelincir dan guling, peraturan 90° dan 30°, throw, squirt, lantunan kusyen). Keadaan meja biasa; meja anda mungkin berbeza."
+   ],
+   [
+    "Jika pukulan kelihatan salah",
+    "Gunakan “Laporkan isu fizik” di Tetapan atau di mana-mana halaman latihan. Nama latihan dan versi fizik ditambah secara automatik."
+   ],
+   [
+    "Privasi",
+    "Tiada iklan, tiada akaun, tiada penjejakan. Baca dasar privasi penuh: <a href=\"privacy.html\">Dasar Privasi</a>."
+   ]
+  ]
+ },
+ "vi": {
+  "title": "Trợ giúp & Liên hệ",
+  "date": "Chúng tôi thường phản hồi trong hai ngày làm việc.",
+  "s": [
+   [
+    "Liên hệ",
+    "Email: {EMAIL}. Vui lòng cho chúng tôi biết mẫu thiết bị, bài tập nào bạn đang xem và điều gì đã xảy ra."
+   ],
+   [
+    "Những gì miễn phí?",
+    "Ba bài tập (“Đánh dừng”, “Đánh lùi: Kéo bi về”, “Cắt bi dừng: Quy tắc 90°”), sáu hoạt hình khái niệm, tất cả bài tập trong buổi đầu tiên (Tuần 1, Buổi 1), mười bài học trong Thư viện và một trận 8-bóng miễn phí mỗi ngày. Cueline Pro mở khóa tất cả bài tập, trò chơi không giới hạn và kế hoạch hàng tuần mới."
+   ],
+   [
+    "Đăng ký hoạt động thế nào?",
+    "Cueline Pro là đăng ký tự động gia hạn: hàng năm với 7 ngày dùng thử miễn phí (nơi có sẵn) hoặc hàng tháng. Giá hiển thị bằng đơn vị tiền tệ của bạn trước khi mua. Hủy bất cứ lúc nào trong cài đặt App Store; bạn giữ quyền truy cập đến hết kỳ đã thanh toán."
+   ],
+   [
+    "Làm sao khôi phục giao dịch mua?",
+    "Mở “Cài đặt” trong ứng dụng và nhấn “Khôi phục giao dịch mua”. Dùng đúng tài khoản Apple đã mua."
+   ],
+   [
+    "Làm sao thay đổi kế hoạch?",
+    "Mở Cài đặt và làm lại bài kiểm tra: trình độ, mục tiêu, kích thước bàn, ngày tập luyện hoặc thời lượng buổi. Các tuần tới sử dụng câu trả lời mới; tuần này chỉ thay đổi nếu bạn chưa tập buổi nào."
+   ],
+   [
+    "Hoạt hình có phải vật lý thực không?",
+    "Có. Mỗi cú đánh được mô phỏng bằng mô hình vật lý bi-a (ma sát trượt và lăn, quy tắc 90° và 30°, throw, squirt, nảy viền). Điều kiện bàn tiêu chuẩn; bàn của bạn có thể khác."
+   ],
+   [
+    "Nếu cú đánh trông sai",
+    "Sử dụng “Báo lỗi vật lý” trong Cài đặt hoặc trên trang bài tập. Tên bài tập và phiên bản vật lý được thêm tự động."
+   ],
+   [
+    "Quyền riêng tư",
+    "Không quảng cáo, không tài khoản, không theo dõi. Đọc chính sách quyền riêng tư đầy đủ: <a href=\"privacy.html\">Chính sách Quyền riêng tư</a>."
+   ]
+  ]
+ },
+ "th": {
+  "title": "ช่วยเหลือและติดต่อ",
+  "date": "เราตอบกลับภายในสองวันทำการ",
+  "s": [
+   [
+    "ติดต่อเรา",
+    "อีเมล: {EMAIL} กรุณาแจ้งรุ่นอุปกรณ์ แบบฝึกหัดที่คุณกำลังดู และเกิดอะไรขึ้น"
+   ],
+   [
+    "อะไรฟรีบ้าง?",
+    "แบบฝึกหัดสามรายการ (“ช็อตหยุด”, “ช็อตดึง: ดึงกลับ”, “ช็อตตัดสตั้น: กฎ 90°”) แอนิเมชันแนวคิดหกรายการ แบบฝึกหัดทั้งหมดในเซสชันแรก (สัปดาห์ 1 เซสชัน 1) บทเรียนสิบบทในคลัง และเกม 8 ลูกฟรีวันละหนึ่งเกม Cueline Pro ปลดล็อกแบบฝึกหัดทั้งหมด เกมไม่จำกัด และแผนรายสัปดาห์ใหม่"
+   ],
+   [
+    "สมัครสมาชิกทำงานอย่างไร?",
+    "Cueline Pro เป็นการสมัครสมาชิกต่ออายุอัตโนมัติ: รายปีพร้อมทดลองใช้ฟรี 7 วัน (ที่มีให้บริการ) หรือรายเดือน ราคาจะแสดงในสกุลเงินของคุณก่อนซื้อ ยกเลิกได้ทุกเมื่อในการตั้งค่า App Store คุณยังใช้งานได้จนสิ้นสุดรอบที่ชำระเงินแล้ว"
+   ],
+   [
+    "กู้คืนการซื้อได้อย่างไร?",
+    "เปิด “การตั้งค่า” ในแอปแล้วแตะ “กู้คืนการซื้อ” ใช้บัญชี Apple เดียวกับที่ซื้อ"
+   ],
+   [
+    "เปลี่ยนแผนได้อย่างไร?",
+    "เปิดการตั้งค่าแล้วทำแบบทดสอบใหม่: ระดับ เป้าหมาย ขนาดโต๊ะ วันฝึกซ้อม หรือระยะเวลาเซสชัน สัปดาห์ต่อไปจะใช้คำตอบใหม่ สัปดาห์นี้จะเปลี่ยนเฉพาะเมื่อคุณยังไม่ได้ฝึก"
+   ],
+   [
+    "แอนิเมชันเป็นฟิสิกส์จริงหรือ?",
+    "ใช่ ทุกช็อตจำลองด้วยโมเดลฟิสิกส์บิลเลียด (แรงเสียดทานการเลื่อนและกลิ้ง กฎ 90° และ 30° throw squirt การเด้งจากขอบ) สภาพโต๊ะมาตรฐาน โต๊ะของคุณอาจแตกต่าง"
+   ],
+   [
+    "หากช็อตดูผิดปกติ",
+    "ใช้“รายงานปัญหาฟิสิกส์”ในการตั้งค่าหรือหน้าแบบฝึกหัดใดก็ได้ ชื่อแบบฝึกหัดและเวอร์ชันฟิสิกส์จะถูกเพิ่มอัตโนมัติ"
+   ],
+   [
+    "ความเป็นส่วนตัว",
+    "ไม่มีโฆษณา ไม่มีบัญชี ไม่มีการติดตาม อ่านนโยบายความเป็นส่วนตัวฉบับเต็ม: <a href=\"privacy.html\">นโยบายความเป็นส่วนตัว</a>"
+   ]
+  ]
+ },
+ "hi": {
+  "title": "सहायता और संपर्क",
+  "date": "हम आमतौर पर दो कार्य दिवसों में जवाब देते हैं।",
+  "s": [
+   [
+    "संपर्क करें",
+    "ईमेल: {EMAIL}. कृपया अपना डिवाइस मॉडल, कौन सा ड्रिल देख रहे थे और क्या हुआ बताएं।"
+   ],
+   [
+    "क्या मुफ्त है?",
+    "तीन ड्रिल (“स्टॉप शॉट”, “ड्रॉ शॉट: पीछे खींचो”, “स्टन कट: 90° नियम”), छह कॉन्सेप्ट एनिमेशन, पहले सत्र की सभी ड्रिल (सप्ताह 1, सत्र 1), लाइब्रेरी में दस पाठ और हर दिन एक मुफ्त 8-बॉल गेम। Cueline Pro सभी ड्रिल, असीमित गेम और नई साप्ताहिक योजना अनलॉक करता है।"
+   ],
+   [
+    "सदस्यता कैसे काम करती है?",
+    "Cueline Pro एक ऑटो-रिन्यूइंग सदस्यता है: वार्षिक 7-दिन के मुफ्त ट्रायल के साथ (जहां उपलब्ध) या मासिक। कीमत खरीदने से पहले आपकी मुद्रा में दिखाई जाती है। App Store सेटिंग्स में कभी भी रद्द करें; भुगतान अवधि के अंत तक पहुंच बनी रहती है।"
+   ],
+   [
+    "खरीदारी कैसे पुनर्स्थापित करें?",
+    "ऐप में “सेटिंग्स” खोलें और “ख़रीदारी रिस्टोर करो” पर टैप करें। वही Apple खाता इस्तेमाल करें जिससे खरीदा था।"
+   ],
+   [
+    "योजना कैसे बदलें?",
+    "सेटिंग्स खोलें और क्विज़ दोबारा लें: स्तर, लक्ष्य, टेबल का आकार, प्रशिक्षण के दिन या सत्र की अवधि। भविष्य के सप्ताह नए उत्तरों का उपयोग करेंगे; यह सप्ताह तभी बदलेगा जब आपने अभी तक अभ्यास न किया हो।"
+   ],
+   [
+    "क्या एनिमेशन असली भौतिकी हैं?",
+    "हां। हर शॉट बिलियर्ड्स भौतिकी मॉडल से सिमुलेट किया जाता है (स्लाइडिंग और रोलिंग घर्षण, 90° और 30° नियम, थ्रो, स्क्वर्ट, कुशन रिबाउंड)। सामान्य टेबल स्थितियां; आपकी टेबल भिन्न हो सकती है।"
+   ],
+   [
+    "यदि कोई शॉट गलत दिखे",
+    "सेटिंग्स में या किसी ड्रिल पेज पर “भौतिकी की समस्या रिपोर्ट करो” का उपयोग करें। ड्रिल का नाम और भौतिकी संस्करण स्वचालित रूप से जोड़ा जाता है।"
+   ],
+   [
+    "गोपनीयता",
+    "कोई विज्ञापन नहीं, कोई खाता नहीं, कोई ट्रैकिंग नहीं। पूर्ण गोपनीयता नीति पढ़ें: <a href=\"privacy.html\">गोपनीयता नीति</a>।"
+   ]
+  ]
+ },
+ "ar-SA": {
+  "title": "المساعدة والتواصل",
+  "date": "نرد عادةً خلال يومَي عمل.",
+  "s": [
+   [
+    "تواصل معنا",
+    "البريد الإلكتروني: {EMAIL}. يُرجى إخبارنا بطراز جهازك والتمرين الذي كنت تشاهده وما حدث."
+   ],
+   [
+    "ما المجاني؟",
+    "ثلاثة تمارين (“ضربة الستَن”، “ضربة السحب: اسحبها إلى الخلف”، “قطع الستَن: قاعدة 90°”)، وست رسوم متحركة للمفاهيم، وجميع تمارين جلستك الأولى (الأسبوع 1، الجلسة 1)، وعشرة دروس في المكتبة، ولعبة 8-كرات مجانية كل يوم. Cueline Pro يفتح جميع التمارين والألعاب غير المحدودة وخطة أسبوعية جديدة."
+   ],
+   [
+    "كيف يعمل الاشتراك؟",
+    "Cueline Pro اشتراك يتجدد تلقائيًا: سنوي مع فترة تجريبية مجانية 7 أيام (حيث متاح) أو شهري. يُعرض السعر بعملتك المحلية قبل الشراء. ألغِ في أي وقت من إعدادات App Store؛ يبقى الوصول حتى نهاية الفترة المدفوعة."
+   ],
+   [
+    "كيف أستعيد عملية شراء؟",
+    "افتح “الإعدادات” في التطبيق وانقر على “استعادة المشتريات”. استخدم حساب Apple نفسه الذي اشتريت به."
+   ],
+   [
+    "كيف أغيّر خطتي؟",
+    "افتح الإعدادات وأعِد الاختبار: المستوى، الأهداف، حجم الطاولة، أيام التدريب أو مدة الجلسة. ستستخدم الأسابيع القادمة الإجابات الجديدة؛ ولا يتغير هذا الأسبوع إلا إذا لم تتدرب بعد."
+   ],
+   [
+    "هل الرسوم المتحركة فيزياء حقيقية؟",
+    "نعم. كل ضربة تُحاكى بنموذج فيزياء البلياردو (احتكاك الانزلاق والدوران، قاعدتا 90° و30°، الانحراف، الإزاحة، ارتداد الحافة). ظروف طاولة نموذجية؛ قد تختلف طاولتك."
+   ],
+   [
+    "إذا بدت ضربة خاطئة",
+    "استخدم “أبلغ عن مشكلة فيزيائية” في الإعدادات أو في أي صفحة تمرين. يُضاف اسم التمرين وإصدار الفيزياء تلقائيًا."
+   ],
+   [
+    "الخصوصية",
+    "لا إعلانات، لا حسابات، لا تتبع. اقرأ سياسة الخصوصية الكاملة: <a href=\"privacy.html\">سياسة الخصوصية</a>."
+   ]
+  ]
+ },
+ "he": {
+  "title": "עזרה ויצירת קשר",
+  "date": "אנו משיבים בדרך כלל תוך שני ימי עסקים.",
+  "s": [
+   [
+    "צרו קשר",
+    "דוא\"ל: {EMAIL}. ציינו את דגם המכשיר, איזה תרגיל צפיתם בו ומה קרה."
+   ],
+   [
+    "מה חינם?",
+    "שלושה תרגילים (“בעיטת סטון”, “בעיטת דראו: משוך אותו אחורה”, “קאט סטון: חוק 90°”), שש אנימציות מושגים, כל התרגילים במפגש הראשון (שבוע 1, מפגש 1), עשרה שיעורים בספרייה ומשחק 8-כדורים חינמי אחד בכל יום. Cueline Pro פותח את כל התרגילים, משחקים ללא הגבלה ותוכנית שבועית חדשה."
+   ],
+   [
+    "איך המנוי עובד?",
+    "Cueline Pro הוא מנוי מתחדש אוטומטית: שנתי עם 7 ימי ניסיון חינם (במקום שזמין) או חודשי. המחיר מוצג במטבע שלכם לפני הרכישה. בטלו בכל עת בהגדרות App Store; הגישה נשמרת עד סוף התקופה ששולמה."
+   ],
+   [
+    "איך לשחזר רכישה?",
+    "פתחו את “הגדרות” באפליקציה והקישו על “שחזר רכישות”. השתמשו בחשבון Apple שבו רכשתם."
+   ],
+   [
+    "איך לשנות את התוכנית?",
+    "פתחו הגדרות ומלאו מחדש את השאלון: רמה, מטרות, גודל שולחן, ימי אימון או אורך מפגש. שבועות עתידיים ישתמשו בתשובות החדשות; השבוע הנוכחי ישתנה רק אם עוד לא התאמנתם."
+   ],
+   [
+    "האם האנימציות הן פיזיקה אמיתית?",
+    "כן. כל מכה מדומה במודל פיזיקת ביליארד (חיכוך החלקה וגלגול, כללי 90° ו-30°, throw, squirt, קפיצה מהמסגרת). תנאי שולחן טיפוסיים; השולחן שלכם עשוי להיות שונה."
+   ],
+   [
+    "אם מכה נראית שגויה",
+    "השתמשו ב“דווח על בעיה בפיזיקה” בהגדרות או בכל עמוד תרגיל. שם התרגיל וגרסת הפיזיקה מתווספים אוטומטית."
+   ],
+   [
+    "פרטיות",
+    "ללא פרסומות, ללא חשבונות, ללא מעקב. קראו את מדיניות הפרטיות המלאה: <a href=\"privacy.html\">מדיניות פרטיות</a>."
+   ]
+  ]
+ }
 };
 renderPage(P);
 </script>
