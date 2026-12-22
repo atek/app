@@ -1,0 +1,5 @@
+:root{color-scheme:dark}
+body{background:#04050c;color:#eef0ff;font:17px/1.6 ui-rounded,-apple-system,system-ui,sans-serif;max-width:680px;margin:0 auto;padding:40px 20px}
+a{color:#ff5d8f}h1{font-size:30px;line-height:1.15}h2{font-size:19px;margin-top:28px}p,li{color:#c9cbe6}
+.brand{letter-spacing:.3em;color:#a3a8c8;font-size:13px}.fine{font-size:14px}
+.icon{width:96px;height:96px;border-radius:22px}
