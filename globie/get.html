@@ -50,13 +50,14 @@ footer a { color: #b9bdea; display: inline-block; padding: 8px; }
 @keyframes sway { 0%, 100% { transform: rotate(-2.5deg); } 50% { transform: rotate(2.5deg); } }
 @media (prefers-reduced-motion: reduce) { .icon { animation: none; } .flake { display: none; } }
 </style>
+<script data-goatcounter="https://globie.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
 </head>
 <body>
 <main>
   <img class="icon" src="icon.png" alt="" width="148" height="148">
   <h1 data-t="title">Your snow globe is waiting</h1>
   <p data-t="text">Pick a photo, shake your iPhone and send it as a video Christmas card.</p>
-  <a class="button" href="https://apps.apple.com/app/id6838087427" data-t="button">Open in the App Store</a>
+  <a class="button" href="https://apps.apple.com/app/id6838087427" data-goatcounter-click="appstore-direct" data-goatcounter-title="App Store button" data-t="button">Open in the App Store</a>
   <p class="note" data-t="note">You’ll be taken to the App Store. Free to try, for iPhone with iOS 17 or later.</p>
   <footer>
     <a href="privacy.html" data-t="privacy">Privacy Policy</a>
@@ -64,6 +65,13 @@ footer a { color: #b9bdea; display: inline-block; padding: 8px; }
   </footer>
 </main>
 <script>
+  // ?src=meta_video -> click event "appstore-meta_video" + Apple campaign link (ct)
+  var PT = "128116536";  // App Store Connect provider token
+  var src = (new URLSearchParams(location.search).get("src") || "").replace(/[^A-Za-z0-9_-]/g, "").slice(0, 30) || "direct";
+  var store = document.querySelector("a.button");
+  store.dataset.goatcounterClick = "appstore-" + src;
+  if (PT) store.href += "?pt=" + PT + "&ct=" + src + "&mt=8";
+
   var nl = {
     title: "Je sneeuwbol staat klaar",
     text: "Kies een foto, schud je iPhone en verstuur hem als kerstkaart in video.",
